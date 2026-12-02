@@ -8,12 +8,12 @@
   var form = box.querySelector('[data-prereg]'), input = form.querySelector('input[type=email]'), hp = form.querySelector('.pr-hp'), btn = form.querySelector('button');
   var news = box.querySelector('[data-pr-news]'), msg = box.querySelector('[data-pr-msg]'), gWrap = box.querySelector('[data-pr-google]'), gBtn = box.querySelector('[data-pr-gbtn]'), count = box.querySelector('[data-pr-count]');
   var STR = {
-    en: { sending: 'Saving your spot…', done: 'You’re on the list! We’ll email you when LA opens up.', already: 'You’re already on the list. We’ll be in touch!',
-      gDone: function (e) { return 'You’re on the list with ' + e + '. See you in LA!'; }, bad: 'That email doesn’t look right. Check it and try again.',
+    en: { sending: 'Saving your spot…', done: 'You’re on the list! We’ll email you when Santa Monica Date Night opens.', already: 'You’re already on the list. We’ll be in touch!',
+      gDone: function (e) { return 'You’re on the list with ' + e + '. See you in Santa Monica!'; }, bad: 'That email doesn’t look right. Check it and try again.',
       wait: 'Too many tries from here. Wait a few minutes and try again.', net: 'Couldn’t reach the game server. Check your connection and try again.',
       google: 'Google couldn’t confirm that. Try again, or use your email.', n: function (n) { return n.toLocaleString('en') + ' people have pre-registered.'; } },
-    zh: { sending: '正在为你预约…', done: '预约成功！洛杉矶开放时我们会发邮件通知你。', already: '你已经预约过啦，到时候见！',
-      gDone: function (e) { return '已用 ' + e + ' 预约成功，洛杉矶见！'; }, bad: '邮箱格式好像不对，检查一下再试。',
+    zh: { sending: '正在为你预约…', done: '预约成功！《圣莫尼卡约会之夜》开放时我们会发邮件通知你。', already: '你已经预约过啦，到时候见！',
+      gDone: function (e) { return '已用 ' + e + ' 预约成功，圣莫尼卡见！'; }, bad: '邮箱格式好像不对，检查一下再试。',
       wait: '尝试太频繁了，请过几分钟再试。', net: '连不上游戏服务器，请检查网络后再试。',
       google: 'Google 验证没有通过，请再试一次或改用邮箱。', n: function (n) { return '已有 ' + n.toLocaleString('zh') + ' 人预约。'; } }
   };

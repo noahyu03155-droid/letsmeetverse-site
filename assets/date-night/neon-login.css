@@ -1,0 +1,16 @@
+:root{--night:#14072a;--pink:#ff4fd8;--cyan:#3ff0ff;--gold:#ffd35c}
+body{margin:0;background:var(--night)}
+.lg a{color:var(--cyan)}
+.lg input:focus,.lg a:focus-visible,.lg button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.disp{font-family:'Baloo 2',system-ui,sans-serif;font-weight:800;letter-spacing:-0.5px;line-height:.95}
+.neon-pink{color:#ffe6fb;text-shadow:0 0 4px #fff,0 0 12px var(--pink),0 0 28px var(--pink),0 0 56px #c020a8}
+.neon-cyan{color:#e6fdff;text-shadow:0 0 4px #fff,0 0 12px var(--cyan),0 0 28px var(--cyan),0 0 56px #1a9fc0}
+.neon-gold{color:#fff6d8;text-shadow:0 0 4px #fff,0 0 12px var(--gold),0 0 30px #ff9f1c}
+.spark{position:absolute;color:#fff;text-shadow:0 0 8px #fff,0 0 18px var(--pink);pointer-events:none}
+.frame-pink{border:3px solid #ffd0f6;box-shadow:0 0 10px var(--pink),0 0 30px var(--pink),inset 0 0 18px rgba(255,79,216,.5)}
+.fld{font:inherit;font-size:16px;padding:14px 18px;border-radius:14px;border:2px solid rgba(255,255,255,.35);background:rgba(20,7,42,.7);color:#fff}
+.fld:focus{border-color:var(--cyan);box-shadow:0 0 14px rgba(63,240,255,.6)}
+.hot{font:700 17px/1 Inter,sans-serif;padding:17px;border:0;border-radius:999px;cursor:pointer;background:linear-gradient(90deg,#ff4fd8,#ff8a3d);color:#1b0430;box-shadow:0 0 0 3px rgba(255,255,255,.85),0 0 24px var(--pink),0 0 48px rgba(255,79,216,.5)}
+@keyframes flick{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.35}}
+.flick{animation:flick 2.4s ease-in-out 1}
+@media (prefers-reduced-motion:reduce){.flick{animation:none}}

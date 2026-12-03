@@ -1,261 +1,161 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>LetsMeetVerse · A cozy life in real Los Angeles</title>
-  <meta name="description" content="LetsMeetVerse is a cozy chibi life sim set in real Los Angeles. Move into your own starter studio, make friends, work shifts, decorate and explore Santa Monica, Hollywood, Koreatown and Downtown. Now in Early Access: play online in your browser or on Windows.">
-  <meta name="theme-color" content="#E4F4FE">
-  <link rel="canonical" href="https://letsmeetverse.com/">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
-  <link rel="apple-touch-icon" href="img/icon-192.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LetsMeetVerse">
-  <meta property="og:title" content="LetsMeetVerse · A cozy life in real Los Angeles">
-  <meta property="og:description" content="Get the keys to your own starter studio in LA, make friends, work, decorate and explore real neighborhoods.">
-  <meta property="og:url" content="https://letsmeetverse.com/">
-  <meta property="og:image" content="https://letsmeetverse.com/assets/og.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" media="(max-width: 700px)" imagesrcset="assets/art/banner-m-480.webp 480w, assets/art/banner-m-800.webp 800w, assets/art/banner-m-1200.webp 1200w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/webp" media="(min-width: 701px)" imagesrcset="assets/art/banner-960.webp 960w, assets/art/banner-1600.webp 1600w, assets/art/banner-2400.webp 2400w, assets/art/banner-2686.webp 2686w" imagesizes="100vw">
-  <link rel="stylesheet" href="site.css">
-</head>
-<body>
-  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santa Monica Date Night · LetsMeetVerse</title><meta name="description" content="Meet on the promenade, share dinner and ride the pier wheel. A new social life sim in development for PC and browser.">
+<meta name="theme-color" content="#14072a"><link rel="canonical" href="https://letsmeetverse.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LetsMeetVerse"><meta property="og:title" content="Santa Monica Date Night · LetsMeetVerse"><meta property="og:description" content="Meet on the promenade, share dinner and ride the pier wheel. A new social life sim in development for PC and browser."><meta property="og:url" content="https://letsmeetverse.com/">
+<meta property="og:image" content="https://letsmeetverse.com/assets/date-night/title-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="LetsMeetVerse — Santa Monica Date Night, in development for PC and browser"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://letsmeetverse.com/assets/date-night/title-card.jpg">
 
-  <header class="nav" id="top">
-    <a class="brand" href="#top">
-      <img class="logo" src="img/logo-512.webp" alt="" width="512" height="333" decoding="async">
-      <span class="sr">LetsMeetVerse</span>
-    </a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="#neighborhoods" data-i18n="navHoods">Neighborhoods</a>
-      <a href="#ways" data-i18n="navWays">How to play</a>
-      <a href="diary/" data-i18n="navDiary">Dev Diary</a>
-      <a href="early-access/" data-ea data-i18n="navEA">Early Access</a>
-    </nav>
-    <div class="nav-right">
-      <div class="lang" role="group" aria-label="Language / 语言">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="zh" aria-pressed="false" lang="zh-CN">中文</button>
+<link rel="icon" type="image/png" href="/assets/date-night/mark.png"><link rel="stylesheet" href="/assets/date-night/neon-home.css"><link rel="stylesheet" href="/assets/date-night/neon-common.css"><script defer src="/assets/date-night/site.js"></script>
+<script defer src="/assets/date-night/prereg.js"></script>
+<script defer src="hit.js"></script></head><body>
+<a class="skip" href="#main"><span data-locale="en">Skip to content</span><span data-locale="zh" lang="zh-CN">跳到正文</span></a>
+
+<main class="lmv" id="main">
+
+<header style="position: relative; min-height: 860px; display: flex; flex-direction: column" id="top">
+  <img src="/assets/date-night/club-floor.jpg" alt="Players dancing on the lit-up floor of the neon nightclub" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 45%, rgba(20,7,42,0.35) 0%, rgba(20,7,42,0.82) 70%), linear-gradient(180deg, rgba(20,7,42,0.6) 0%, rgba(20,7,42,0) 30%, rgba(20,7,42,1) 100%)"></div>
+
+  <nav class="home-nav" aria-label="Main">
+    <a href="#top" class="home-brand disp neon-pink">LetsMeetVerse</a>
+    <details class="home-menu">
+      <summary><span class="menu-icon" aria-hidden="true"></span><span class="menu-label" data-zh="菜单">Menu</span></summary>
+      <div class="home-menu-links">
+        <a href="#date-night" data-zh="约会之夜">Date Night</a>
+        <a href="#places" data-zh="街区">Places</a>
+        <a href="#diary" data-zh="开发日志">Dev diary</a>
+        <a href="/login/" data-zh="登录">Log in</a>
       </div>
-      <a class="btn btn-pink btn-sm nav-play" href="early-access/" data-ea data-i18n="navEnter">Enter code</a>
+    </details>
+    <a href="#preregister" class="home-register btn btn-hot" data-zh="预约">Pre-register</a>
+  </nav>
+
+  <div style="position: relative; flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding: 24px 5vw 80px">
+    <div style="flex: 1 1 560px; min-width: 0; position: relative">
+      <span class="spark" style="top: -18px; left: 8px; font-size: 26px" aria-hidden="true">✦</span>
+      <span class="spark" style="top: 120px; right: 40px; font-size: 18px" aria-hidden="true">✦</span>
+      <span class="spark" style="bottom: 120px; left: -14px; font-size: 14px" aria-hidden="true">✦</span>
+      <p style="margin: 0 0 18px; display: inline-block; padding: 8px 16px; border-radius: 999px; background: rgba(255,211,92,0.15); box-shadow: inset 0 0 0 2px var(--gold); color: var(--gold); font-weight: 700; font-size: 15px" data-zh="电脑和浏览器抢先体验">Early Access on PC and browser</p>
+      <h1 class="disp flick" style="margin: 0; font-size: clamp(64px, 8.4vw, 124px)">
+        <span class="neon-pink" style="display: block" data-zh="今夜相遇">Meet someone</span>
+        <span class="neon-cyan" style="display: block; padding-left: 0.6em" data-zh="就从这里开始。">tonight.</span>
+      </h1>
+      <p style="margin: 28px 0 36px; max-width: 520px; font-size: 20px; line-height: 1.55; color: rgba(255,255,255,0.9)" data-zh="先在舞池里跳支舞，到摩天轮旁分一份薯条，再沿着海洋大道走回家。圣莫尼卡的夜还很长。">Dance on the club floor, share fries by the Ferris wheel, then walk Ocean Ave home. Santa Monica is open all night.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px">
+        <a href="#preregister" class="btn btn-hot" data-zh="免费预约">Pre-register free</a>
+        <a href="/login/#invite" class="btn btn-ghost" data-zh="我有邀请码">I have an invite code</a>
+      </div>
     </div>
-  </header>
 
-  <main id="main">
-    <!-- hero: the banner (wordmark baked in), then the hook and the two ways in -->
-    <section class="hero" aria-labelledby="hero-title">
-      <picture class="banner">
-        <source media="(max-width: 700px)" type="image/webp" srcset="assets/art/banner-m-480.webp 480w, assets/art/banner-m-800.webp 800w, assets/art/banner-m-1200.webp 1200w" sizes="100vw" width="800" height="347">
-        <img src="assets/art/banner-1600.webp" srcset="assets/art/banner-960.webp 960w, assets/art/banner-1600.webp 1600w, assets/art/banner-2400.webp 2400w, assets/art/banner-2686.webp 2686w" sizes="100vw" width="1600" height="534" fetchpriority="high"
-          alt="LetsMeetVerse, a cozy LA life sim: chibi friends on a palm-lined, star-paved LA sidewalk" data-i18n-alt="bannerAlt">
-      </picture>
-      <div class="hero-copy">
-        <h1 id="hero-title" data-i18n="heroTitle">Get the keys to your first place in LA.</h1>
-        <div class="hero-side">
-          <p class="hero-lede" data-i18n="heroLede">Move into your own starter studio, make friends, work shifts at the café, decorate, and explore real neighborhoods from Santa Monica to Downtown.</p>
-          <div class="ctas">
-            <a class="btn btn-pink btn-lg" href="#signup">
-              <img src="assets/icons/sparkles.png" alt="" width="48" height="48">
-              <span><strong data-i18n="ctaPre">Pre-register</strong><small data-i18n="ctaPreSub">Be first in when LA opens up</small></span>
-            </a>
-            <a class="btn btn-blue btn-lg" href="early-access/" data-ea>
-              <img src="assets/icons/gamepad.png" alt="" width="48" height="48">
-              <span><strong data-i18n="ctaEA">Get Early Access</strong><small data-i18n="ctaEASub">Enter your code to play</small></span>
-            </a>
-          </div>
-          <p class="hero-note" data-i18n="heroNote">Online in your browser on computers, tablets and phones (turn your phone sideways), or as an app for Windows.</p>
-        </div>
+    <figure style="flex: 0 1 440px; margin: 0; position: relative; transform: rotate(3deg)">
+      <div class="frame-cyan" style="border-radius: 28px; overflow: hidden; background: #000">
+        <img src="/assets/date-night/club-girl.jpg" alt="A player in a white top and grey skirt walking across the nightclub dance floor" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 92% 50%">
       </div>
-    </section>
+      <figcaption class="disp neon-gold" style="position: absolute; left: -36px; bottom: 28px; transform: rotate(-8deg); font-size: 40px" data-zh="轮到你了 ✦">Your move ✦</figcaption>
+      <span class="spark" style="top: -22px; right: -10px; font-size: 30px" aria-hidden="true">✦</span>
+    </figure>
+  </div>
+</header>
 
-    <!-- pre-registration: e-mail or Google, stored on the game server (prereg.js → server/signup.js) -->
-    <section class="prereg" id="signup" aria-labelledby="pr-title">
-      <div class="pr-card">
-        <img class="pr-logo" src="img/logo-mark.webp" alt="" width="344" height="300" loading="lazy">
-        <div class="pr-body">
-          <h2 id="pr-title" data-i18n="prTitle">Pre-register for LetsMeetVerse</h2>
-          <p class="pr-lead" data-i18n="prLead">Leave your email and you’ll be the first to know when more of LA opens its doors.</p>
-          <form class="pr-form" data-prereg novalidate>
-            <label class="sr" for="pr-email" data-i18n="prEmailLabel">Email address</label>
-            <input id="pr-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required placeholder="you@example.com">
-            <input class="pr-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <button class="btn btn-pink" type="submit" data-i18n="prSubmit">Pre-register</button>
-          </form>
-          <label class="pr-news"><input type="checkbox" name="news" data-pr-news><span data-i18n="prNews">Also email me Dev Diary updates</span></label>
-          <div class="pr-google" data-pr-google hidden><span class="pr-or" data-i18n="prOr">or</span><div class="pr-gbtn" data-pr-gbtn></div></div>
-          <p class="pr-msg" data-pr-msg role="status" aria-live="polite"></p>
-          <p class="pr-fine"><span data-i18n="prFine">We only email you about LetsMeetVerse, and you can unsubscribe any time.</span> <a href="privacy/" data-i18n="footPrivacy">Privacy</a> <span class="pr-count" data-pr-count hidden></span></p>
-        </div>
-      </div>
-    </section>
+<section id="date-night" style="padding: 96px 5vw; background: linear-gradient(180deg, var(--night), var(--plum))">
+  <h2 class="disp neon-cyan" style="margin: 0 0 12px; font-size: clamp(44px, 5vw, 72px)" data-zh="一晚，四个舞步">One night, four moves</h2>
+  <p style="margin: 0 0 56px; max-width: 620px; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,0.82)" data-zh="每次约会就像一支双人舞：你迈出一步，对方跟上，这座城市记得你们的故事。">Every date plays out like a dance: you lead, they follow, and the city remembers what you did.</p>
+  <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+    <li style="display: flex; flex-direction: column; gap: 16px">
+      <div class="pad frame-pink" aria-hidden="true">←</div>
+      <h3 class="disp" style="margin: 0; font-size: 30px" data-zh="打个招呼">Say hi</h3>
+      <p style="margin: 0; line-height: 1.6; color: rgba(255,255,255,0.8)" data-zh="在第三街步行街遇见了谁？过去聊两句吧。">Spot someone on the Third Street promenade and start talking.</p>
+    </li>
+    <li style="display: flex; flex-direction: column; gap: 16px">
+      <div class="pad frame-cyan" aria-hidden="true">↑</div>
+      <h3 class="disp" style="margin: 0; font-size: 30px" data-zh="一起吃点东西">Grab a bite</h3>
+      <p style="margin: 0; line-height: 1.6; color: rgba(255,255,255,0.8)" data-zh="在百老汇街吃碗面、尝点海鲜，或来个双球甜筒。你来选座位。">Noodles, seafood or a two-scoop cone on Broadway. You pick the table.</p>
+    </li>
+    <li style="display: flex; flex-direction: column; gap: 16px">
+      <div class="pad frame-pink" aria-hidden="true">↓</div>
+      <h3 class="disp" style="margin: 0; font-size: 30px" data-zh="坐摩天轮">Ride the wheel</h3>
+      <p style="margin: 0; line-height: 1.6; color: rgba(255,255,255,0.8)" data-zh="日落时一起坐摩天轮看码头，把夜晚留给舞池。">Share a Ferris wheel car over the pier at golden hour, then hit the club floor.</p>
+    </li>
+    <li style="display: flex; flex-direction: column; gap: 16px">
+      <div class="pad frame-cyan" aria-hidden="true">→</div>
+      <h3 class="disp" style="margin: 0; font-size: 30px" data-zh="一起回家">Make it home</h3>
+      <p style="margin: 0; line-height: 1.6; color: rgba(255,255,255,0.8)" data-zh="一起布置阁楼，把合照挂在墙上。">Decorate your loft together and keep the photos on the wall.</p>
+    </li>
+  </ol>
+</section>
 
-    <!-- the animated short -->
-    <section class="film" aria-labelledby="film-title">
-      <div class="sec-head">
-        <h2 id="film-title" data-i18n="filmTitle">Starlit Rooftop Party</h2>
-        <p data-i18n="filmLead">A short animated film about a night in LA with a friend. It is animation, not gameplay footage.</p>
-      </div>
-      <figure class="film-frame">
-        <video controls playsinline preload="none" poster="assets/film/starlit-rooftop-poster.webp" width="1280" height="720" aria-labelledby="film-title">
-          <source src="assets/film/starlit-rooftop-720.mp4" type="video/mp4">
-        </video>
-      </figure>
-    </section>
+<section id="places" style="padding: 96px 5vw; background: var(--plum)">
+  <span id="gallery" aria-hidden="true"></span><h2 class="disp neon-pink" style="margin: 0 0 48px; font-size: clamp(44px, 5vw, 72px)" data-zh="约会的地方">Where it happens</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
+    <figure class="card" style="margin: 0; transform: rotate(-1.5deg)">
+      <div class="frame-cyan" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/pier-dusk.jpg" alt="The pier and Ferris wheel at dusk"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="码头">The pier</figcaption>
+    </figure>
+    <figure class="card" style="margin: 0; transform: rotate(1deg)">
+      <div class="frame-pink" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/broadway-day.jpg" alt="Shopfronts along Broadway in daylight"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="百老汇街">Broadway</figcaption>
+    </figure>
+    <figure class="card" style="margin: 0; transform: rotate(-1deg)">
+      <div class="frame-cyan" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/icecream.jpg" alt="Inside the ice cream shop"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="冰淇淋店">Ice cream shop</figcaption>
+    </figure>
+    <figure class="card" style="margin: 0; transform: rotate(1.5deg)">
+      <div class="frame-pink" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/lawn.jpg" alt="The lawn at Bluff Park with palm trees"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="海岸公园的草坪">Bluff Park lawn</figcaption>
+    </figure>
+    <figure class="card" style="margin: 0; transform: rotate(-1.5deg)">
+      <div class="frame-cyan" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/loft.jpg" alt="A studio loft apartment ready to decorate"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="你的阁楼">Your loft</figcaption>
+    </figure>
+    <figure class="card" style="margin: 0; transform: rotate(1deg)">
+      <div class="frame-pink" style="border-radius: 20px; padding: 6px"><img src="/assets/date-night/club-floor.jpg" alt="The nightclub dance floor"></div>
+      <figcaption class="disp" style="margin-top: 14px; font-size: 26px" data-zh="夜店舞池">The club floor</figcaption>
+    </figure>
+  </div>
+</section>
 
-    <!-- what you do -->
-    <section class="life" aria-labelledby="life-title">
-      <div class="sec-head">
-        <h2 id="life-title" data-i18n="lifeTitle">Make the city yours</h2>
-        <p data-i18n="lifeLead">Days in LA run on your schedule: work when you need coins, shop when you have them, and stop to chat on the way.</p>
-      </div>
-      <ul class="life-grid">
-        <li class="life-item t-butter">
-          <div class="frame"><img src="assets/art/keys-800.webp" srcset="assets/art/keys-480.webp 480w, assets/art/keys-800.webp 800w, assets/art/keys-1200.webp 1200w" sizes="(min-width: 1100px) 280px, (min-width: 700px) 45vw, 92vw" width="1200" height="1200" loading="lazy" alt="A concierge hands a new resident the key to her studio while a friend carries a moving box" data-i18n-alt="lifeA0"></div>
-          <h3><img src="assets/icons/apartment.png" alt="" width="44" height="44"><span data-i18n="life0t">Move in</span></h3>
-          <p data-i18n="life0d">Pick a neighborhood, a floor plan and a floor. The concierge has your keys ready.</p>
-        </li>
-        <li class="life-item t-pink">
-          <div class="frame"><img src="assets/art/friends-800.webp" srcset="assets/art/friends-480.webp 480w, assets/art/friends-800.webp 800w, assets/art/friends-1200.webp 1200w" sizes="(min-width: 1100px) 280px, (min-width: 700px) 45vw, 92vw" width="1200" height="900" loading="lazy" alt="Two friends share iced coffees at a boardwalk café by the Seabreeze Pier as a third friend walks up waving hello" data-i18n-alt="lifeA1"></div>
-          <h3><img src="assets/icons/friends.png" alt="" width="44" height="44"><span data-i18n="life1t">Make friends</span></h3>
-          <p data-i18n="life1d">Say hi on the street, chat, add friends and message them from your in-game phone.</p>
-        </li>
-        <li class="life-item t-blue">
-          <div class="frame"><img src="assets/art/cafe-800.webp" srcset="assets/art/cafe-480.webp 480w, assets/art/cafe-800.webp 800w, assets/art/cafe-1200.webp 1200w" sizes="(min-width: 1100px) 280px, (min-width: 700px) 45vw, 92vw" width="1200" height="1200" loading="lazy" alt="A barista serves an iced coffee across a café counter with the pier behind her" data-i18n-alt="lifeA2"></div>
-          <h3><img src="assets/icons/coffee.png" alt="" width="44" height="44"><span data-i18n="life2t">Work a shift</span></h3>
-          <p data-i18n="life2d">Pull espresso, run the register or cook the line. Earn coins, learn skills and get promoted.</p>
-        </li>
-        <li class="life-item t-lav">
-          <div class="frame"><img src="assets/art/decorate-800.webp" srcset="assets/art/decorate-480.webp 480w, assets/art/decorate-800.webp 800w, assets/art/decorate-1200.webp 1200w" sizes="(min-width: 1100px) 280px, (min-width: 700px) 45vw, 92vw" width="1200" height="900" loading="lazy" alt="A cutaway of a cozy starter studio with a bed, sofa, kitchenette and bathroom, where two friends set a plant on the coffee table under a big window onto the city" data-i18n-alt="lifeA3"></div>
-          <h3><img src="assets/icons/decor-sofa.png" alt="" width="44" height="44"><span data-i18n="life3t">Decorate</span></h3>
-          <p data-i18n="life3d">Pick a floor plan, then fill it with sofas, lamps and plants, and try on new looks at the wardrobe.</p>
-        </li>
-      </ul>
-    </section>
+<section id="diary" style="padding: 96px 5vw; background: linear-gradient(180deg, var(--plum), var(--night))">
+  <h2 class="disp neon-cyan" style="margin: 0 0 40px; font-size: clamp(44px, 5vw, 72px)" data-zh="开发日志">Dev diary</h2>
+  <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; max-width: 900px">
+    <li style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; padding: 20px 24px; border-radius: 18px; background: rgba(255,255,255,0.05); box-shadow: inset 0 0 0 1px rgba(255,79,216,0.4)">
+      <time datetime="2026-12-03" style="color: var(--gold); font-weight: 700; min-width: 90px" data-zh="12 月 3 日">Dec 3</time>
+      <span style="color: #fff; font-size: 19px; font-weight: 600; text-decoration: none" data-zh="咖啡店添了双人桌">The café gets tables for two</span>
+    </li>
+    <li style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; padding: 20px 24px; border-radius: 18px; background: rgba(255,255,255,0.05); box-shadow: inset 0 0 0 1px rgba(63,240,255,0.4)">
+      <time datetime="2026-12-02" style="color: var(--gold); font-weight: 700; min-width: 90px" data-zh="12 月 2 日">Dec 2</time>
+      <span style="color: #fff; font-size: 19px; font-weight: 600; text-decoration: none" data-zh="海岸公园长出了青草">Bluff Park grows real grass</span>
+    </li>
+    <li style="display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; padding: 20px 24px; border-radius: 18px; background: rgba(255,255,255,0.05); box-shadow: inset 0 0 0 1px rgba(255,79,216,0.4)">
+      <time datetime="2026-12-01" style="color: var(--gold); font-weight: 700; min-width: 90px" data-zh="12 月 1 日">Dec 1</time>
+      <span style="color: #fff; font-size: 19px; font-weight: 600; text-decoration: none" data-zh="舞池的灯亮了">The club lights switch on</span>
+    </li>
+  </ul>
+</section>
 
-    <!-- the four starter neighborhoods, as key fobs on a wall -->
-    <section class="hoods" id="neighborhoods" aria-labelledby="hoods-title">
-      <div class="sec-head">
-        <h2 id="hoods-title" data-i18n="hoodsTitle">Pick your neighborhood</h2>
-        <p data-i18n="hoodsLead">Your starter studio can be in any of these four. The map also takes in Mid-City and Venice, and you can get around by bike, bus or car.</p>
-      </div>
-      <ul class="fobs">
-        <li class="fob f-blue">
-          <img src="assets/art/santamonica-400.webp" srcset="assets/art/santamonica-400.webp 400w, assets/art/santamonica-720.webp 720w" sizes="(min-width: 900px) 250px, 42vw" width="720" height="720" loading="lazy" alt="Friends in a baby-blue convertible on the beachfront by the pier" data-i18n-alt="hoodA1">
-          <h3 data-i18n="h1n">Santa Monica</h3>
-          <p data-i18n="h1d">Beach days, the pier and an ocean breeze.</p>
-        </li>
-        <li class="fob f-pink">
-          <img src="assets/art/hollywood-400.webp" srcset="assets/art/hollywood-400.webp 400w, assets/art/hollywood-720.webp 720w" sizes="(min-width: 900px) 250px, 42vw" width="720" height="720" loading="lazy" alt="Three friends and a golden retriever on a pink-star sidewalk outside a café, with the LetsMeetVerse sign and the observatory on the hill behind them" data-i18n-alt="hoodA2">
-          <h3 data-i18n="h2n">Hollywood</h3>
-          <p data-i18n="h2d">Star-set sidewalks, old theaters and bright marquees.</p>
-        </li>
-        <li class="fob f-lav">
-          <img src="assets/art/koreatown-400.webp" srcset="assets/art/koreatown-400.webp 400w, assets/art/koreatown-500.webp 500w" sizes="(min-width: 900px) 250px, 42vw" width="500" height="500" loading="lazy" alt="A Koreatown street sign and Korean restaurants seen through an apartment lobby window" data-i18n-alt="hoodA3">
-          <h3 data-i18n="h3n">Koreatown</h3>
-          <p data-i18n="h3d">Late-night food, karaoke and cafés that stay busy.</p>
-        </li>
-        <li class="fob f-butter">
-          <img src="assets/art/dtla-400.webp" srcset="assets/art/dtla-400.webp 400w, assets/art/dtla-720.webp 720w" sizes="(min-width: 900px) 250px, 42vw" width="720" height="720" loading="lazy" alt="Friends hang out in a studio with the downtown skyline at dusk behind them" data-i18n-alt="hoodA4">
-          <h3 data-i18n="h4n">Downtown LA</h3>
-          <p data-i18n="h4d">Skyline views from loft-style towers.</p>
-        </li>
-      </ul>
-    </section>
+<section id="preregister" style="position: relative; padding: 110px 5vw; background: var(--night); text-align: center">
+  <span id="signup" aria-hidden="true"></span><span class="spark" style="top: 70px; left: 18%; font-size: 22px" aria-hidden="true">✦</span>
+  <span class="spark" style="bottom: 80px; right: 20%; font-size: 28px" aria-hidden="true">✦</span>
+  <div class="frame-pink prereg" style="max-width: 820px; margin: 0 auto; border-radius: 32px; padding: 56px 40px; background: radial-gradient(ellipse at top, rgba(255,79,216,0.18), rgba(20,7,42,0.9))">
+    <h2 class="disp neon-gold" style="margin: 0 0 14px; font-size: clamp(44px, 5vw, 70px)" data-zh="在舞池留个位置">Save your spot on the floor</h2>
+    <p style="margin: 0 0 32px; font-size: 18px; color: rgba(255,255,255,0.85)" data-zh="抢先体验邀请将分批发出。留下邮箱，等你的邀请。">Early Access invites go out in waves. Leave your email and we'll send yours.</p>
+    <form style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center" data-prereg="" method="post">
+      <label for="reg-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)" data-zh="邮箱">Email</label>
+      <input id="reg-email" class="field" type="email" autocomplete="email" placeholder="you@email.com" name="email" required="required">
+      <button type="submit" class="btn btn-hot" data-zh="免费预约">Pre-register free</button>
+    </form>
+  <div><label class="news-opt"><input type="checkbox" data-pr-news> <span data-zh="也给我发送开发日志">Also send me Dev Diary updates</span></label><p data-pr-msg role="status"></p><small data-pr-count hidden></small></div></div>
+</section>
 
-    <!-- real screenshots -->
-    <section class="ingame" aria-labelledby="ingame-title">
-      <div class="sec-head">
-        <h2 id="ingame-title" data-i18n="gameTitle">Inside the game</h2>
-        <p data-i18n="gameLead">The pictures above are illustrations. These are real screenshots from the browser version.</p>
-      </div>
-      <div class="shots">
-        <figure class="shot shot-main"><button type="button" data-full="assets/shots/baycrest-1440.webp"><img src="assets/shots/baycrest-800.webp" srcset="assets/shots/baycrest-800.webp 800w, assets/shots/baycrest-1440.webp 1440w" sizes="(min-width: 900px) 760px, 92vw" width="1440" height="810" loading="lazy" alt="A sunny Santa Monica corner: friends meet on the sidewalk under the tall Baycrest tower, between Spanish-style houses, a palm tree and a painted lawn" data-i18n-alt="shot1a"></button><figcaption data-i18n="shot1">Santa Monica, under the Baycrest</figcaption></figure>
-        <figure class="shot"><button type="button" data-full="assets/shots/carousel-1440.webp"><img src="assets/shots/carousel-800.webp" srcset="assets/shots/carousel-800.webp 800w, assets/shots/carousel-1440.webp 1440w" sizes="(min-width: 900px) 380px, 92vw" width="1440" height="810" loading="lazy" alt="The pier on a sunny day: friends wave in front of the green-roofed Seabreeze Carousel, with lamps and string lights along the deck and the beach below" data-i18n-alt="shot2a"></button><figcaption data-i18n="shot2">The carousel on the pier</figcaption></figure>
-        <figure class="shot"><button type="button" data-full="assets/shots/promenade-1440.webp"><img src="assets/shots/promenade-800.webp" srcset="assets/shots/promenade-800.webp 800w, assets/shots/promenade-1440.webp 1440w" sizes="(min-width: 900px) 380px, 92vw" width="1440" height="810" loading="lazy" alt="The Santa Monica promenade: residents stroll past a bakery, palm trees, shady trees and café tables between Spanish-style shops" data-i18n-alt="shot3a"></button><figcaption data-i18n="shot3">Strolling the Santa Monica promenade</figcaption></figure>
-        <figure class="shot"><button type="button" data-full="assets/shots/oceanave-1440.webp"><img src="assets/shots/oceanave-800.webp" srcset="assets/shots/oceanave-800.webp 800w, assets/shots/oceanave-1440.webp 1440w" sizes="(min-width: 900px) 380px, 92vw" width="1440" height="810" loading="lazy" alt="Two friends drive convertibles up Ocean Avenue, past palm trees, the park on the bluff and people waiting at the crosswalk" data-i18n-alt="shot4a"></button><figcaption data-i18n="shot4">A drive up Ocean Avenue</figcaption></figure>
-        <figure class="shot"><button type="button" data-full="assets/shots/mahjong-1440.webp"><img src="assets/shots/mahjong-800.webp" srcset="assets/shots/mahjong-800.webp 800w, assets/shots/mahjong-1440.webp 1440w" sizes="(min-width: 900px) 380px, 92vw" width="1440" height="810" loading="lazy" alt="Inside the Four Corners Mahjong Club: residents around green mahjong tables, arched windows, hanging lamps and the host at the counter" data-i18n-alt="shot5a"></button><figcaption data-i18n="shot5">A game at Four Corners</figcaption></figure>
-        <figure class="shot"><button type="button" data-full="assets/shots/studio-friends-1440.webp"><img src="assets/shots/studio-friends-800.webp" srcset="assets/shots/studio-friends-800.webp 800w, assets/shots/studio-friends-1440.webp 1440w" sizes="(min-width: 900px) 380px, 92vw" width="1440" height="810" loading="lazy" alt="A cozy studio from above with friends over: one cooks in the kitchen corner, one relaxes on the sofa, one chats by the pink bed" data-i18n-alt="shot6a"></button><figcaption data-i18n="shot6">Friends over at your studio</figcaption></figure>
-      </div>
-    </section>
+<footer style="background: #0c0418; color: rgba(255,255,255,0.75); padding: 40px 5vw; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center; font-size: 14px">
+  <span class="disp neon-pink" style="font-size: 24px; margin-right: auto">LetsMeetVerse</span>
+  <a href="/diary/" data-zh="开发日志">Dev diary</a>
+  <a href="/terms/" data-zh="条款">Terms</a>
+  <a href="/privacy/" data-zh="隐私">Privacy</a>
+  <span>© 2026 LetsMeetVerse</span>
+<div class="locale" aria-label="Language"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="zh" lang="zh-CN">中文</button></div></footer>
 
-    <!-- ways to play -->
-    <section class="ways" id="ways" aria-labelledby="ways-title">
-      <div class="sec-head">
-        <h2 id="ways-title" data-i18n="waysTitle">How to play</h2>
-      </div>
-      <ul class="ways-list">
-        <li class="way">
-          <img src="assets/icons/gamepad.png" alt="" width="72" height="72">
-          <p class="status st-ea" data-i18n="eaStatus">Early Access</p>
-          <h3 data-i18n="w1t">Online, in your browser</h3>
-          <p data-i18n="w1d">Share LA with real people: Chrome, Edge, Safari or Firefox on a computer, tablet or phone. New accounts need an Early Access code.</p>
-          <a class="btn btn-pink" href="early-access/" data-ea data-i18n="navEnter">Enter code</a>
-        </li>
-        <li class="way">
-          <img src="assets/icons/laptop.png" alt="" width="72" height="72">
-          <p class="status st-ea" data-i18n="eaStatus">Early Access</p>
-          <h3 data-i18n="w2t">On Windows</h3>
-          <p data-i18n="w2d">The desktop app is your own single-player town: full window, plays offline, saves on your PC. There is a Linux build in beta too.</p>
-          <a class="btn btn-blue" href="early-access/" data-ea data-i18n="w2b">Get the download</a>
-        </li>
-        <li class="way">
-          <img src="assets/icons/chat.png" alt="" width="72" height="72">
-          <p class="status st-diary" data-i18n="diaryStatus">Every release</p>
-          <h3 data-i18n="w3t">Follow the Dev Diary</h3>
-          <p data-i18n="w3d">New buildings, new things to do together, new neighbors: what changed in each release, with screenshots.</p>
-          <a class="btn btn-blue" href="diary/" data-i18n="w3b">Read the diary</a>
-        </li>
-      </ul>
-    </section>
+</main>
 
-    <!-- Early Access: the whole panel opens the code box (ea.js); without script, everything goes to /early-access/ -->
-    <section class="download" id="early-access" aria-labelledby="ea-title">
-      <span id="download"></span>
-      <div class="ea-panel" data-ea-panel>
-        <div class="ea-panel-main">
-          <img class="dl-icon" src="assets/icons/lock.png" alt="" width="88" height="88">
-          <h2 id="ea-title" data-i18n="eaTitle">Early Access is open</h2>
-          <p data-i18n="eaLead">Got a code? Enter it to play online with everyone in LA, and to download the desktop app for Windows and Linux.</p>
-          <a class="btn btn-blue btn-lg" href="early-access/" data-ea>
-            <img src="assets/icons/lock.png" alt="" width="48" height="48">
-            <span><strong data-i18n="navEnter">Enter code</strong><small data-i18n="eaEnterSub">Unlocks online play and the downloads</small></span>
-          </a>
-          <p class="ea-panel-fine" data-i18n="eaHow">No code yet? We share codes with people who follow the <a href="diary/">Dev Diary</a> and our socials.</p>
-        </div>
-        <ul class="ea-panel-list" aria-label="What your code unlocks" data-i18n-label="eaListLabel">
-          <li><img src="assets/icons/friends.png" alt="" width="54" height="54"><span data-i18n="eaL1"><b>Play online</b> in your browser: meet real people, work, buy a place, open a shop.</span></li>
-          <li><img src="assets/icons/laptop.png" alt="" width="54" height="54"><span data-i18n="eaL2"><b>Windows app</b>: an installer or a portable zip, for a town of your own that plays offline.</span></li>
-          <li><img src="assets/icons/apartment.png" alt="" width="54" height="54"><span data-i18n="eaL3"><b>Linux build</b> (beta), the same desktop app.</span></li>
-        </ul>
-      </div>
-    </section>
-  </main>
 
-  <footer class="foot">
-    <div class="foot-inner">
-      <a class="brand brand-foot" href="#top"><img class="logo" src="img/logo-512.webp" alt="" width="512" height="333" decoding="async"><span class="sr" data-i18n="backTop">Back to top</span></a>
-      <nav aria-label="Footer">
-        <a href="early-access/" data-ea data-i18n="navEA">Early Access</a>
-        <a href="diary/" data-i18n="navDiary">Dev Diary</a>
-        <a href="privacy/" data-i18n="footPrivacy">Privacy</a>
-        <a href="terms/" data-i18n="footTerms">Terms</a>
-        <a href="#top" data-i18n="backTop">Back to top</a>
-      </nav>
-      <p class="fine"><span data-i18n="footMade">© 2026 LetsMeetVerse. A cozy life in real LA.</span> <span data-i18n="footCredits">Illustrations are promotional art; screenshots are from the game. Fonts: Nunito, Fredoka and Bree Serif (SIL OFL). Desktop app made with Neutralinojs.</span></p>
-    </div>
-  </footer>
-
-  <dialog class="lightbox" aria-label="Screenshot">
-    <form method="dialog"><button class="lb-close" aria-label="Close" data-i18n-label="close">×</button></form>
-    <img alt="">
-  </dialog>
-
-  <script src="site.js"></script>
-  <script src="ea.js"></script>
-  <script src="prereg.js"></script>
-  <script defer src="hit.js"></script>
-</body>
-</html>
+</body></html>

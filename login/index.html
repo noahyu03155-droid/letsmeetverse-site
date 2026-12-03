@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in · LetsMeetVerse</title><meta name="description" content="Log in to LetsMeetVerse or create an account with an invite code.">
+<meta name="theme-color" content="#14072a"><link rel="canonical" href="https://letsmeetverse.com/login/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LetsMeetVerse"><meta property="og:title" content="Log in · LetsMeetVerse"><meta property="og:description" content="Log in to LetsMeetVerse or create an account with an invite code."><meta property="og:url" content="https://letsmeetverse.com/login/">
+<meta property="og:image" content="https://letsmeetverse.com/assets/date-night/title-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="LetsMeetVerse — Santa Monica Date Night, in development for PC and browser"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://letsmeetverse.com/assets/date-night/title-card.jpg">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/date-night/mark.png"><link rel="stylesheet" href="/assets/date-night/neon-login.css"><link rel="stylesheet" href="/assets/date-night/neon-common.css"><script defer src="/assets/date-night/site.js"></script>
+<script defer src="/assets/date-night/account.js"></script>
+<script defer src="../hit.js"></script></head><body>
+<a class="skip" href="#main"><span data-locale="en">Skip to content</span><span data-locale="zh" lang="zh-CN">跳到正文</span></a>
+
+<div class="lg account" style="position: relative; min-height: 100vh; font-family: Inter, system-ui, sans-serif; color: #ffffff; display: flex; flex-wrap: wrap; overflow: hidden; background: var(--night)">
+  <img src="/assets/date-night/club-floor.jpg" alt="Players dancing on the lit-up floor of the neon nightclub" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,7,42,0.55) 0%, rgba(20,7,42,0.35) 40%, rgba(20,7,42,0.9) 100%), linear-gradient(0deg, rgba(20,7,42,0.85) 0%, rgba(20,7,42,0) 40%)"></div>
+
+  <div style="position: relative; flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 40px 5vw">
+    <a href="/" class="disp neon-pink" style="text-decoration: none; font-size: 34px">LetsMeetVerse</a>
+    <div style="position: relative; max-width: 600px; padding: 48px 0">
+      <span class="spark" style="top: 20px; left: -6px; font-size: 24px" aria-hidden="true">✦</span>
+      <span class="spark" style="bottom: 30px; right: 30px; font-size: 18px" aria-hidden="true">✦</span>
+      <p class="disp flick" style="margin: 0; font-size: clamp(52px, 6vw, 92px)"><span class="neon-pink" style="display: block" data-zh="舞池亮了。">The floor's lit.</span><span class="neon-cyan" style="display: block; padding-left: 0.5em" data-zh="有人在等你。">Someone's waiting.</span></p>
+    </div>
+    <p style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #5dff9b; box-shadow: 0 0 10px #5dff9b"></span><span data-zh="电脑与浏览器">PC and browser</span> <span data-zh="· 开发中">· In development</span></p>
+  </div>
+
+  <main style="position: relative; flex: 1 1 440px; display: flex; align-items: center; justify-content: center; padding: 40px 5vw" id="main">
+    <div class="frame-pink" style="width: 100%; max-width: 420px; background: rgba(20,7,42,0.86); border-radius: 28px; padding: 36px 36px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; backdrop-filter: blur(10px)">
+
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(255,255,255,0.08); border-radius: 999px; padding: 4px" role="tablist" aria-label="Account">
+        <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0" data-zh="登录">Log in</button>
+        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1" data-zh="邀请码">Invite code</button>
+      </div>
+
+      <div id="pane-login" role="tabpanel" aria-labelledby="tab-login">
+        <form style="display: flex; flex-direction: column; gap: 16px" method="post" data-account="login">
+          <h1 class="disp neon-gold" style="margin: 0; font-size: 40px" data-zh="欢迎回来">Welcome back</h1>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="login-user" style="font-size: 14px; font-weight: 600" data-zh="邮箱">Email</label>
+            <input id="login-user" class="fld" type="email" autocomplete="email" placeholder="you@email.com" name="username" required="required">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; align-items: baseline">
+              <label for="login-password" style="font-size: 14px; font-weight: 600" data-zh="密码">Password</label>
+              <a href="mailto:noahyu0315@gmail.com?subject=LetsMeetVerse%20account%20help" style="font-size: 13px" data-zh="忘记密码？">Forgot?</a>
+            </div>
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+          </div>
+          <button type="submit" class="hot" style="margin-top: 6px" data-zh="进入圣莫尼卡">Enter Santa Monica</button>
+          <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.8); text-align: center"><span data-zh="第一次来？">New here?</span> <a href="/#preregister" data-zh="预约领取邀请">Pre-register for an invite</a></p>
+        </form>
+      </div>
+
+      <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
+        <form style="display: flex; flex-direction: column; gap: 16px" method="post" data-account="invite">
+          <h1 class="disp neon-gold" style="margin: 0; font-size: 40px" data-zh="收到邀请了？">Got an invite?</h1>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.85)" data-zh="输入抢先体验邀请码，创建账号，领取你的第一间公寓。">Enter your Early Access code to create your account and get your first apartment.</p>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="register-code" style="font-size: 14px; font-weight: 600" data-zh="邀请码">Invite code</label>
+            <input id="register-code" class="fld" type="text" placeholder="XXXX-XXXX" style="font-size: 18px; letter-spacing: 3px; text-transform: uppercase" name="code" required="required" maxlength="64">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="register-email" style="font-size: 14px; font-weight: 600" data-zh="邮箱">Email</label>
+            <input id="register-email" class="fld" type="email" autocomplete="email" placeholder="you@email.com" name="email" required="required" maxlength="160">
+          </div>
+          <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,0.88)"><input type="checkbox" style="width: 18px; height: 18px; margin-top: 2px; accent-color: #ff4fd8" required="required"> <span data-zh="我同意社区守则。约会功能仅对年满 18 岁的玩家开放。">I agree to the community rules. Dating features unlock only for players 18+.</span></label>
+          <fieldset id="account-details" hidden disabled><legend data-zh="账号信息">Account details</legend>
+<label for="register-user" data-zh="用户名">Username</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help" data-zh="使用 3 至 16 个英文字母、数字或下划线。">3–16 letters, numbers or underscores.</small>
+<label for="register-name" data-zh="显示名称">Display name</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
+<label for="register-password" data-zh="密码">Password</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required></fieldset><button type="submit" class="hot" data-zh="注册账号">Create my account</button>
+        </form>
+      </div>
+
+      <div class="result"><p id="account-status" role="status"></p><button hidden type="button" class="hot" id="account-signout" data-zh="在此设备上退出">Sign out on this device</button></div><p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.65); text-align: center"><span data-zh="电脑与浏览器 ·">PC and browser ·</span> <a href="/privacy/" data-zh="隐私">Privacy</a></p>
+      <div class="locale" aria-label="Language"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="zh" lang="zh-CN">中文</button></div>
+    </div>
+  </main>
+</div>
+
+
+</body></html>

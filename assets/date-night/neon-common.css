@@ -1,3 +1,4 @@
+@import url("/fonts/cjk.css");
 @font-face {
   font-family: "Baloo 2"; font-style: normal; font-weight: 400 800; font-display: swap;
   src: url("/assets/date-night/fonts/baloo-2-latin-wght-normal.woff2") format("woff2");
@@ -7,7 +8,7 @@
   src: url("/assets/date-night/fonts/inter-latin-wght-normal.woff2") format("woff2");
 }
 [hidden], html:not([lang^="zh"]) [data-locale="zh"], html[lang^="zh"] [data-locale="en"] { display: none !important; }
-.skip { position: absolute; left: 12px; top: 12px; transform: translateY(-200%); z-index: 3; background: #14072a; color: white; padding: 10px; }
+.skip { font-family: Inter, var(--cjk), system-ui, sans-serif; position: absolute; left: 12px; top: 12px; transform: translateY(-200%); z-index: 3; background: #14072a; color: white; padding: 10px; }
 .skip:focus { transform: none; }
 .locale { display: inline-flex; gap: 4px; }
 .locale button { color: white; font: inherit; padding: 6px 9px; min-height: 40px; background: transparent; border: 1px solid transparent; border-radius: 9px; cursor: pointer; }
@@ -15,7 +16,7 @@
 .news-opt { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 14px; }
 .news-opt input { accent-color: var(--pink); }
 .pr-done form, .pr-done .news-opt, .result:has(#account-status:empty):has(button[hidden]), [role=status]:empty { display: none; }
-.lg [role=tab] { cursor: pointer; border: 0; border-radius: 999px; font: 600 15px Inter, sans-serif; padding: 10px; min-height: 42px; background: transparent; color: white; }
+.lg [role=tab] { cursor: pointer; border: 0; border-radius: 999px; font: 600 15px Inter, var(--cjk), sans-serif; padding: 10px; min-height: 42px; background: transparent; color: white; }
 .lg [role=tab][aria-selected=true] { font-weight: 700; color: var(--night); background: var(--cyan); box-shadow: 0 0 16px #3ff0ffb3; }
 #account-details { display: grid; gap: 6px; min-width: 0; margin: 0; padding: 12px 0 0; border: 0; }
 #account-details legend { font-weight: 700; color: var(--gold); }

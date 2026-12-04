@@ -1,0 +1,21 @@
+/* Self-hosted Noto Sans SC, SIL Open Font License 1.1 (noto-sans-sc-OFL.txt).
+   Keep the selector face last so English pages fetch just the two label glyphs. */
+@font-face {
+  font-family: "LMV Noto Sans SC";
+  src: url("noto-sans-sc-copy.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FE10-FE4F, U+FF01-FFEF, U+20000-323AF;
+}
+@font-face {
+  font-family: "LMV Noto Sans SC";
+  src: url("noto-sans-sc-selector.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+4E2D, U+6587;
+}
+:root {
+  --cjk: "LMV Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC";
+}

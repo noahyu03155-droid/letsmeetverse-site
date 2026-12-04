@@ -77,3 +77,7 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* The pictures are layout-neutral wrappers on both home and login. */
+picture[data-photo] { display: block; }
+picture[data-photo="backdrop"] { position: absolute; inset: 0; }

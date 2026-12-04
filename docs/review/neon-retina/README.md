@@ -37,3 +37,15 @@ The figures below are pixels available in the source after the displayed crop, d
 The hero crop contains only 576 × 720 original pixels. The five smaller gallery cards each use about 540 × 405 original pixels. The 1200 × 630 share card incorporates the same club background. Refresh its artwork from the new wide master after checking its text at social-preview size. The 192px site mark serves as a favicon.
 
 The existing early-access and legal pages' visible inline graphics met 2× at all three widths. On the historical diary, two inline originals fell short: the wheel hall (647 × 404) and citizens on the street (681 × 377). In the thirty full-size diary views, 3, 24 and 30 images fell below 2× at the three widths respectively. These dated entries document the browser build. Higher-resolution replacements would need the original historical captures.
+
+## Private preview evidence
+
+These are screenshots from the private review deployment of site commit `69c861a45ccbd4432cd7c831452ad6ed4f1d07cf`. The browser loaded the hosted pages and selected photographs and checked their bytes against the staging checkout. Chromium used a 2× display scale and Latin-only system fonts. The photos show the existing artwork while the new Unity masters are pending.
+
+| Page or detail | 390 × 844 | 1440 × 900 |
+| --- | --- | --- |
+| Home | [Phone](screens/home-390.png) | [Desktop](screens/home-1440.png) |
+| Entire “Your move” card | [Phone crop](screens/card-390.png) | [Desktop crop](screens/card-1440.png) |
+| Login | [Phone](screens/login-390.png) | [Desktop](screens/login-1440.png) |
+
+[Source-image inventory, including diary lightboxes](source-inventory.csv) · [WebP and JPEG selection and density](responsive-selections.csv) · [Latin-only font checks](cjk.txt)

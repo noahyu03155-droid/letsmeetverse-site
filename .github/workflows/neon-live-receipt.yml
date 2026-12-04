@@ -1,0 +1,24 @@
+name: Capture the Date Night release
+on:
+  push:
+    branches: [task53-neon-live-receipt]
+    paths: ['qa/neon-1204/verify.cjs', '.github/workflows/neon-live-receipt.yml']
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser control into the runner's temporary directory
+        run: npm install --prefix "$RUNNER_TEMP/neon-check" --no-audit --no-fund --ignore-scripts playwright-core@1.56.1
+      - name: Check production and capture both viewports
+        run: NODE_PATH="$RUNNER_TEMP/neon-check/node_modules" node qa/neon-1204/verify.cjs
+      - name: Save the live evidence on this review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- docs/review/neon-live-1204/*.png
+          git commit -m 'Record 1440px and 390px captures of the live neon site'
+          git push origin HEAD:refs/heads/task53-neon-live-receipt

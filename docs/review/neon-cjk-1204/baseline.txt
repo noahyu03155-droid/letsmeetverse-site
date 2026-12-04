@@ -1,0 +1,2 @@
+1440x900 English login selector [{"familyName": "Inter", "postScriptName": "Inter-Regular", "isCustomFont": true, "glyphCount": 2}]
+390x844 English login selector [{"familyName": "Inter", "postScriptName": "Inter-Regular", "isCustomFont": true, "glyphCount": 2}]

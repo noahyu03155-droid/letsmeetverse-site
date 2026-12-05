@@ -13,6 +13,15 @@ Use the current integrated Windows project and record its game SHA with the PNGs
 | floor-tall.png | 1600 × 2600 or larger, 8:13 | Compose another camera view for phone and tablet. Check the middle of the floor in both the tall home crop and the shorter login crop. |
 | pier-dusk.png, broadway-day.png, icecream.png, lawn.png, loft.png | 1280 × 960 or larger per 4:3 crop | Re-export the approved pier, street, shop, park and loft views from their original scenes. Check spokes, signage, tree edges and room detail. |
 
+### Windows capture on the current lighting build
+
+The accepted native review for the plaza is from game `47a1e8268e87eeee45646a7bc466721973616938`, request prefix `8ecd394e`. Claude saw through the Cove Studio glass at 13:00 and 21:00 and confirmed the fountain jets, splash crowns and lit stone rim. Use that integrated art or a verified successor. The pier-night rim and ticket booth were still under review on that run. Check the dusk pier frame individually. [Visual review](https://github.com/noahyu03155-droid/letsmeetverse/issues/69#issuecomment-7432058013) · [Windows result](https://github.com/noahyu03155-droid/letsmeetverse/issues/69#issuecomment-7432677724)
+
+1. In a capture copy of the licensed Unity project, copy [NeonSiteStill.cs](../../../tools/unity/NeonSiteStill.cs) to `Assets/Editor/`. Enter Play on the PC tier at render scale 1. Use **Tools → LetsMeetVerse → Website still**. Select the live player camera.
+2. For the hero, pause a dancer mid-step where the practical illuminates the face and a rim light separates the hair. Frame the eyes and both hands in a three-quarter portrait. **Use Scene view framing** takes the position and lens angle of the perspective Scene view while rendering through the player's URP renderer. Select **hero** and save. Inspect eyes, hands, hair and every background guest at 100%. Repeat with **floor-tall** and **floor-wide**.
+3. For **broadway-day**, photograph the promenade plaza from the Broadway edge. Include the new fountain in the foreground, a naturally posed pedestrian in the middle distance, and a view through the glass into Cove Studio. Keep the game clock at 13:00 for the daylight tile. Use the remaining named presets for the pier, shop, park and loft. Gallery presets export at 1600 × 1200.
+4. Return the original PNGs and the integrated Unity SHA with the PC capture receipt. The first photograph review is of the full-resolution native images. The website encoder and browser test below check the delivered crops.
+
 Keep the HUD off. Inspect the eyes, hairline, hands, skirt and background dancers in the original hero PNG before encoding. Retain the master PNGs with the capture receipt. The encoder crops and downsamples. It rejects an undersized master and exports width-labelled WebP and JPEG files.
 
 ```sh

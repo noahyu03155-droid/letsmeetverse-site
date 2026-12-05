@@ -1,4 +1,12 @@
 @import url("/fonts/cjk.css");
+/* U+2726 from Google Fonts ofl/notosanssymbols2 at a85815a42757630ce188fdad368c2dfc444d4773.
+   Subset with fonttools --unicodes=U+2726 --flavor=woff2. The license is alongside the font. */
+@font-face {
+  font-family: "LMV Neon Star"; font-display: swap; font-style: normal; font-weight: 400;
+  src: url("fonts/noto-sans-symbols2-star.woff2") format("woff2");
+  unicode-range: U+2726;
+}
+.spark, .lmv header figcaption { font-family: "LMV Neon Star", "Baloo 2", var(--cjk), sans-serif; }
 @font-face {
   font-family: "Baloo 2"; font-style: normal; font-weight: 400 800; font-display: swap;
   src: url("/assets/date-night/fonts/baloo-2-latin-wght-normal.woff2") format("woff2");

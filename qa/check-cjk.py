@@ -34,6 +34,27 @@ def fonts_for(cdp, selector):
     return cdp.send("CSS.getPlatformFontsForNode", {"nodeId": node})["fonts"]
 
 
+def check_neon_stars(page, cdp, origin, label, screenshots):
+    selector = ".spark, header figcaption"
+    for route, name in [("/", "home"), ("/login/", "login")]:
+        for lang in ("en", "zh"):
+            page.goto(f"{origin}{route}?lang={lang}")
+            page.evaluate("document.fonts.ready")
+            assert page.locator("html").get_attribute("lang") == ("en" if lang == "en" else "zh-CN")
+            stars = page.locator(selector)
+            assert stars.count() == (7 if name == "home" else 2)
+            for star in stars.all():
+                assert "✦" in star.inner_text()
+                star.evaluate("e => e.setAttribute('data-font-test', '')")
+                used = fonts_for(cdp, "[data-font-test]")
+                star.evaluate("e => e.removeAttribute('data-font-test')")
+                assert any(f["isCustomFont"] and f["familyName"] == "Noto Sans Symbols 2"
+                           and f["glyphCount"] == 1 for f in used), (label, route, lang, used)
+            if screenshots and name == "home":
+                page.locator("header figcaption").screenshot(path=screenshots / f"caption-{lang}-{label}.png")
+            print(label, name, lang, "PASS", stars.count(), "four-point stars from Noto Sans Symbols 2")
+
+
 def check(page, cdp, origin, width, args):
     height = 844 if width == 390 else 900
     label = f"{width}x{height}"
@@ -54,6 +75,7 @@ def check(page, cdp, origin, width, args):
     assert actual[0]["glyphCount"] == 2
     assert any(u.endswith("/noto-sans-sc-selector.woff2") for u in requests)
     assert not any(u.endswith("/noto-sans-sc-copy.woff2") for u in requests)
+    check_neon_stars(page, cdp, origin, label, args.screenshots)
     page.goto(origin + "/login/")
     page.locator(selector).click()
     page.reload()

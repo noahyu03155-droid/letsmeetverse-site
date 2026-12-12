@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 582 166" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Date Night</title>
+  <defs>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#fff5dc"/><stop offset=".45" stop-color="#ffb9c0"/><stop offset="1" stop-color="#ff7698"/></linearGradient>
+  </defs>
+  <g transform="translate(0 20) rotate(-4 255 60)" stroke="url(#light)" stroke-width="8.8">
+    <path d="M63 22Q39 64 29 94M17 45C-8 25 74-14 105 11 141 43 59 107 18 99 0 95 16 76 41 73"/>
+    <path d="M140 59C138 41 108 55 100 81 93 106 122 90 143 54 123 99 144 94 162 73M192 23C169 58 148 102 174 89Q186 84 195 72M153 48L212 42M197 74C244 65 224 37 205 58 183 82 193 111 238 72"/>
+    <path transform="translate(20)" d="M252 94C265 56 294-5 300 10 306 27 285 106 303 94 317 85 343 16 364 3"/>
+    <path transform="translate(20)" d="M357 54C337 89 345 105 376 72M367 32L370 28M415 60C413 38 376 59 373 85 371 105 402 82 418 54 407 98 382 148 364 131 349 116 400 95 433 74M433 90C449 50 488-8 474 10 477 23 459 52 440 69 467 40 476 49 465 71 451 103 478 92 495 70M524 22C493 67 474 120 541 67M483 46L547 41"/>
+  </g>
+  <path d="M31 151Q124 118 304 129Q211 129 31 151" stroke="#ff91ac" stroke-width="3.8" fill="#ff91ac"/>
+  <path d="M504 129C490 117 470 97 488 96Q497 95 501 107C511 79 538 83 504 129Z" transform="translate(42 11) rotate(14 503 108)" stroke="#ff99ae" stroke-width="4.8"/>
+</svg>

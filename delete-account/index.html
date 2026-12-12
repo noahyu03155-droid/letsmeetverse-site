@@ -5,32 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Delete your account · LetsMeetVerse</title>
   <meta name="description" content="How to delete your LetsMeetVerse account and its data, in the game or by asking us.">
-  <meta name="theme-color" content="#E4F4FE">
+  <meta name="theme-color" content="#110f21">
   <link rel="canonical" href="https://letsmeetverse.com/delete-account/">
-  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon.png">
-  <link rel="apple-touch-icon" href="../img/icon-192.png">
-  <link rel="stylesheet" href="../site.css">
-  <style>
-    .legal { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
-    .legal h1 { font-size: clamp(32px, 6vw, 46px); line-height: 1.15; margin-bottom: 6px; }
-    .legal h2 { font-size: 22px; margin: 34px 0 8px; }
-    .legal p, .legal li { font-weight: 500; font-size: 17px; line-height: 1.65; color: var(--ink-2); }
-    .legal ul, .legal ol { padding-left: 22px; margin: 8px 0; }
-    .legal .when { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
-    .legal .jump { font-size: 15px; }
-    .legal hr { border: 0; border-top: 2px solid var(--pink-line); margin: 48px 0 8px; }
-  </style>
+  <link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/date-night/fonts/inter-latin-wght-normal.woff2">
+  <link rel="stylesheet" href="/fonts/cjk.css">
+  <link rel="stylesheet" href="/assets/pier/coast.css">
+  <script defer src="/assets/date-night/site.js"></script>
+  <link rel="stylesheet" href="/assets/pier/policy.css">
+  <script defer src="/hit.js"></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="nav" id="top">
-    <a class="brand" href="../">
-      <img class="logo" src="../img/logo-512.webp" alt="" width="512" height="333" decoding="async">
-      <span class="sr">LetsMeetVerse</span>
-    </a>
-    <nav class="nav-links" aria-label="Sections">
-      <a href="../">Home</a>
-      <a href="../diary/">Dev Diary</a>
+<body id="top">
+  <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="/"><img width="44" height="38" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
+      <details class="home-menu" open>
+        <summary><span class="hamburger"></span><span class="sr" data-zh="菜单">Menu</span></summary>
+        <div class="links">
+          <a href="/#date-night" data-zh="约会之夜">Date Night</a>
+          <a href="/#places" data-zh="探索世界">Worlds</a>
+          <a href="/diary/" data-zh="开发日志">Dev Diary</a>
+          <a href="/early-access/" data-zh="抢先体验">Early Access</a>
+          <a href="/login/" class="login" data-zh="登录">Log in</a>
+        </div>
+      </details>
+      <div class="home-register">
+        <div class="language" role="group" aria-label="Language">
+          <button type="button" lang="en" data-lang="en">EN</button>
+          <button type="button" lang="zh-CN" data-lang="zh">中文</button>
+        </div>
+        <a class="small button" href="/#preregister" data-zh="免费预约">Pre-register</a>
+      </div>
     </nav>
   </header>
   <main id="main" class="legal">
@@ -88,17 +94,15 @@
     <p>如果只想删除预约记录（没有游戏账号），也请发信到上面的邮箱。</p>
     </div>
   </main>
-  <footer class="foot">
-    <div class="foot-inner">
-      <nav aria-label="Footer">
-        <a href="../">Home</a>
-        <a href="../privacy/">Privacy</a>
-        <a href="../terms/">Terms</a>
-        <a href="../delete-account/">Delete account</a>
-      </nav>
-      <p class="fine">© 2026 LetsMeetVerse. A cozy life in real LA.</p>
-    </div>
+  <footer class="wrap">
+    <a class="brand" href="/"><img width="34" height="29" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
+    <a href="/diary/" data-zh="开发日志">Dev Diary</a>
+    <a href="/early-access/" data-zh="抢先体验">Early Access</a>
+    <a href="/login/" data-zh="登录">Log in</a>
+    <a href="/privacy/" data-zh="隐私">Privacy</a>
+    <a href="/terms/" data-zh="条款">Terms</a>
+    <a href="/delete-account/" data-zh="删除账号">Delete account</a>
+    <small>© 2026 LetsMeetVerse</small>
   </footer>
-  <script defer src="../hit.js"></script>
 </body>
 </html>

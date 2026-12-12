@@ -21,8 +21,8 @@
     ],
     island: [
       ['Wonder Island · Easter egg', '奇遇岛 · 隐藏彩蛋'],
-      ['A plane skims the lagoon. Rain ripples across the forest trail, a waterfall comes into view and flowers glow at dusk.',
-        '飞机掠过潟湖。雨滴在林间小路上激起涟漪，穿过树林就能看见瀑布。黄昏时，花朵亮了起来。']
+      ['Watch the raindrops make rings beneath a broken branch. Beyond the pool, broad leaves part to reveal trees fading into fog.',
+        '断枝下的水面被雨点击出一圈圈涟漪。越过水洼，透过宽大的叶片，远处的树干渐渐隐入雾中。']
     ],
     'hong-kong': [
       ['Hong Kong · Planet teaser', '香港星球 · 预告'],

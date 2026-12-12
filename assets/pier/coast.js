@@ -11,18 +11,18 @@
   const films = {
     pier: [
       ['Santa Monica Date Night', '圣莫尼卡约会之夜'],
-      ['Walk through the arch in daylight and cross the pier as the carousel hall lights up at dusk.',
-        '白天穿过拱门走向海面，黄昏时分，旋转木马大厅亮起了灯。']
+      ['Walk past Fog Bell in daylight. At dusk, look through the arched windows to see the carousel horses inside.',
+        '白天经过雾钟餐厅。黄昏时分，透过拱窗看看亮起灯的旋转木马。']
     ],
     bellwater: [
       ['Bellwater · Visual study', '铃海水下乐园 · 视觉设计预览'],
-      ['Glowing jellyfish and a whale glide past. The Pearl Carousel, dolphin cars and a map show the planned 703 m Finwake loop.',
-        '发光的水母和鲸鱼游过。珍珠旋转木马、海豚车和路线图展示了全长约 703 米的过山车方案。']
+      ['Beyond the clock, bright fish swim across the ruined entrance. Look for the whale and Pearl Carousel, then trace the proposed 703 m Finwake coaster on the map.',
+        '穿过钟楼下的入口废墟，发光的鱼群从眼前游过。找找鲸鱼和珍珠旋转木马，再沿着地图看看全长约 703 米的海豚过山车路线。']
     ],
     island: [
       ['Wonder Island · Easter egg', '奇遇岛 · 隐藏彩蛋'],
-      ['Two friends land on the beach. In the rain, a forest trail leads to glowing flowers and a waterfall.',
-        '两位朋友在海滩降落。沿着雨中的林间小路，找到发光的花朵和瀑布。']
+      ['A plane skims the lagoon. Rain ripples across the forest trail, a waterfall comes into view and flowers glow at dusk.',
+        '飞机掠过潟湖。雨滴在林间小路上激起涟漪，穿过树林就能看见瀑布。黄昏时，花朵亮了起来。']
     ],
     'hong-kong': [
       ['Hong Kong · Planet teaser', '香港星球 · 预告'],

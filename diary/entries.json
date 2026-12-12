@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-12",
+    "title": {
+      "en": "The clock at Bellwater’s gate",
+      "zh": "铃海乐园门口的时钟"
+    },
+    "body": {
+      "en": [
+        "On Seabreeze Pier, you can now see the carousel horses through the glass at dusk. Below the waves, the clock at Bellwater’s entrance has stopped at 11:21.",
+        "In today’s entrance study, salt clouds the ticket booth glass and copper shows through the paint. Watch the dark gap in the gate. A few seconds later, a school of glowing fish fills the whole opening.",
+        "We also took the camera along Wonder Island’s forest trail. Watch for the deer just before the waterfall and the rain rings between the glowing flowers."
+      ],
+      "zh": [
+        "黄昏时走上海风码头，现在能透过玻璃看见大厅里的旋转木马。海面下，铃海乐园入口的时钟停在了 11 点 21 分。",
+        "今天的入口设计预览里，售票亭的玻璃蒙上了盐霜，剥落的油漆下露出了铜色。留意大门中间那片黑暗。几秒后，发光的鱼群就会游过整个门洞。",
+        "镜头还沿着奇遇岛的林间小径走了一趟。快到瀑布时可以看到一只小鹿。天色暗下来后，看看发光的花丛间，雨滴在水面激起的涟漪。"
+      ]
+    },
+    "film": "bellwater"
+  },
+  {
     "date": "2026-12-11",
     "title": {
       "en": "Two carousels, one above the waves",

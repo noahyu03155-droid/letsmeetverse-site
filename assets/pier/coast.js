@@ -1,58 +1,73 @@
 (() => {
-  const view = document.getElementById('view');
-  const switches = document.querySelectorAll('[data-light]');
-  for (const option of switches) {
-    option.addEventListener('click', () => {
-      view.src = '/assets/pier/' + option.dataset.light + '.webp';
-      for (const item of switches) item.setAttribute('aria-pressed', String(item === option));
-    });
-  }
-
-  const films = {
-    pier: [
-      ['Santa Monica Date Night', '圣莫尼卡约会之夜'],
-      ['Walk past Fog Bell in daylight. At dusk, look through the arched windows to see the carousel horses inside.',
-        '白天经过雾钟餐厅。黄昏时分，透过拱窗看看亮起灯的旋转木马。']
-    ],
-    bellwater: [
-      ['Bellwater · Visual study', '铃海水下乐园 · 视觉设计预览'],
-      ['Beyond the clock, bright fish swim across the ruined entrance. Look for the whale and Pearl Carousel, then trace the proposed 703 m Finwake coaster on the map.',
-        '穿过钟楼下的入口废墟，发光的鱼群从眼前游过。找找鲸鱼和珍珠旋转木马，再沿着地图看看全长约 703 米的海豚过山车路线。']
-    ],
-    island: [
-      ['Wonder Island · Easter egg', '奇遇岛 · 隐藏彩蛋'],
-      ['Watch the raindrops make rings beneath a broken branch. Beyond the pool, broad leaves part to reveal trees fading into fog.',
-        '断枝下的水面被雨点击出一圈圈涟漪。越过水洼，透过宽大的叶片，远处的树干渐渐隐入雾中。']
-    ],
-    'hong-kong': [
-      ['Hong Kong · Planet teaser', '香港星球 · 预告'],
-      ['A walk through Mong Kok from day to night. Look for neon reflections on the pavement.',
-        '从白天走到夜晚，看看旺角街头的霓虹倒影。']
-    ]
+  const q = selector => document.querySelector(selector);
+  const data = JSON.parse(q('#words').textContent);
+  window.LMV = data;
+  data.valid = form => {
+    for (const el of form.elements) {
+      if (!el.willValidate || el.validity.valid) continue;
+      let key = el.validity.valueMissing ? (el.type==='checkbox'?'checkbox':'missing') :
+        el.type==='email' ? 'email' : el.name;
+      const status = q('#account-status');
+      status.textContent=data.validity[key] || data.validity.missing;
+      el.setAttribute('aria-invalid','true');
+      el.setAttribute('aria-describedby','account-status');
+      el.addEventListener('input',()=>{el.removeAttribute('aria-invalid');status.textContent=''}, {once:true});
+      el.focus();
+      return false;
+    }
+    return true;
   };
-  const player = document.querySelector('dialog');
-  const video = player.querySelector('video');
-  for (const link of document.querySelectorAll('[data-film]')) {
-    link.addEventListener('click', event => {
-      if (!player.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      const lang = window.LMV?.lang === 'zh' ? 1 : 0;
-      const [title, caption] = films[link.dataset.film];
-      document.getElementById('film-title').textContent = title[lang];
-      document.getElementById('film-caption').textContent = caption[lang];
-      video.src = link.href;
-      video.poster = link.href.replace('.mp4', '.webp');
-      player.showModal();
-      video.play().catch(() => {}); // Native controls remain usable when playback is restricted.
-    });
-  }
-  player.querySelector('button').addEventListener('click', () => player.close());
-  player.addEventListener('click', event => {
-    if (event.target === player) player.close();
+  const menus=[q('#language'),q('#menu')];
+  document.addEventListener('click',e=>{
+    for(const menu of menus) if (!menu.contains(e.target) || e.target.closest('a')) menu.open=false;
+    const link=e.target.closest('[data-lang]');
+    if(link) {
+      try {localStorage.setItem('lmv_lang',link.dataset.lang)} catch {}
+      link.hash=location.hash;
+      const topic=new URLSearchParams(location.search).get('tag');
+      if(topic)link.search=new URLSearchParams({tag:topic});
+    }
   });
-  player.addEventListener('close', () => {
-    video.pause();
-    video.removeAttribute('src');
-    video.load();
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape') for (const m of menus) if(m.open) {m.open=false;m.querySelector('summary').focus()}
   });
+  const player=q('dialog');
+  if (!player) return;
+  const hero=q('#view'), title=q('#film-title'), video=player.querySelector('video');
+  let which=0;
+  for(const step of document.querySelectorAll('[data-step]'))step.addEventListener('click',async()=>{
+    const list=data.slides;
+    which=(which+Number(step.dataset.step)+list.length)%list.length;
+    const index=which, [file,label,alt]=list[index];
+    const image=new Image();
+    image.src='/assets/pier/'+file+'.webp';
+    try{await image.decode()}catch{return}
+    if (which!==index) return;
+    hero.src=image.src;
+    hero.alt=alt;
+    q('.where span').textContent=label;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{opacity:.45},{opacity:1}],{duration:380});
+  });
+  const show=(film)=>{
+    const sm=film==='pier'||film==='third';
+    const link=q('[data-film="'+(sm?'pier':film)+'"]');
+    title.textContent=link.querySelector('h3').textContent + (film==='island'?' · '+q('#egg').textContent:'');
+    q('#film-caption').textContent=link.nextElementSibling.textContent;
+    q('#cuts').hidden=!sm;
+    q('#plan').hidden=film!=='bellwater';
+    for(const b of player.querySelectorAll('[data-cut]'))b.setAttribute('aria-pressed',String(film===b.dataset.cut));
+    video.poster='/assets/pier/'+film+'.webp';
+    video.src='/assets/pier/'+film+'.mp4';
+    video.setAttribute('aria-label',title.textContent);
+    if(!player.open)player.showModal();
+    video.play().catch(()=>{});
+  };
+  for(const a of document.querySelectorAll('[data-film]'))a.addEventListener('click',e=>{
+    if (!player.showModal || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault(); show(a.dataset.film);
+  });
+  for(const b of player.querySelectorAll('[data-cut]')) b.addEventListener('click',()=>show(b.dataset.cut));
+  q('.player-head button').addEventListener('click',()=>player.close());
+  player.addEventListener('click',e=>{if(e.target===player)player.close()});
+  player.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.load()});
 })();

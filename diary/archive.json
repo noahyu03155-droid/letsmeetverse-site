@@ -1,1003 +1,2207 @@
 [
- {
-  "date": "2026-11-20",
-  "title": {
-   "en": "Police arrive in LA",
-   "zh": "警察来到洛杉矶"
-  },
-  "body": {
-   "en": [
-    "I added a police station downtown. Reach three wanted stars and a patrol car comes out. If an officer arrests you, you'll be booked at the station. You can wait for release or pay bail to leave sooner.",
-    "I also smoothed out click-to-walk. Your character keeps walking through the turns on the way to where you clicked."
-   ],
-   "zh": [
-    "我在市中心加了一座警察局。通缉升到三星时，巡逻车就会出动。如果被警察逮捕，你会被带到警察局登记。你可以等到释放，也可以交保释金提前离开。",
-    "我也把点击走路改得更顺了。角色会沿着路线走到你点击的地方，途中转弯时会继续往前走。"
-   ]
-  },
-  "tags": [
-   "systems",
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "title": {
-   "en": "A drive above the city",
-   "zh": "开上城市高架"
-  },
-  "body": {
-   "en": [
-    "I opened up more of the freeway network. Take an on-ramp from the street, follow the lanes above the city, and use an exit to get back down.",
-    "At the big interchanges you can take a connector straight from one freeway to another."
-   ],
-   "zh": [
-    "我又开放了一些高速公路。你可以从街道驶上匝道，沿着城市上方的车道开，再从出口回到地面。",
-    "到了大型立交桥，可以走联络匝道，直接换到另一条高速公路。"
-   ]
-  },
-  "tags": [
-   "world",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "title": {
-   "en": "A little street slapstick",
-   "zh": "街头闹剧"
-  },
-  "body": {
-   "en": [
-    "I gave the streets a bit of slapstick. A shove can make a citizen stagger, and a car bump can send one tumbling. They get back up on their own.",
-    "People nearby may stop, come over and pull out their phones."
-   ],
-   "zh": [
-    "我给街头加了点闹剧。推一下会让市民踉跄，碰到车也可能摔一跤。他们过一会儿就会自己爬起来。",
-    "附近的人有时会停下脚步，围过来拿出手机拍。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-17",
-  "title": {
-   "en": "A patch of land to call home",
-   "zh": "一块属于自己的住宅地"
-  },
-  "body": {
-   "en": [
-    "I opened the first home lots. Walk up to a for-sale board to see the lot and buy it, then make the yard your own with paths, plants or a fence.",
-    "I left the walk to the front door and the building pad clear. For now you can buy the land and work on the yard."
-   ],
-   "zh": [
-    "我开放了首批住宅地块。走到出售牌旁就能查看和购买，然后用小路、植物或围栏布置自己的院子。",
-    "我留出了通往前门的小路和盖房的位置。现在可以先买地，再慢慢布置院子。"
-   ]
-  },
-  "tags": [
-   "buildings",
-   "interactions",
-   "world"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "title": {
-   "en": "The phone app build",
-   "zh": "手机版应用准备好了"
-  },
-  "body": {
-   "en": [
-    "I put together phone app builds for internal testing. They play sideways and use the same city and account as the browser game.",
-    "I set the controls away from the edges of the screen and added a Retry screen for when the connection drops."
-   ],
-   "zh": [
-    "我准备了供内部测试的手机版应用。横着拿手机就能玩，用的还是网页版的城市和账号。",
-    "我把按钮往屏幕里挪了挪，避开边缘。网络断开时，也可以在提示页上重试。"
-   ]
-  },
-  "tags": [
-   "ui",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "title": {
-   "en": "Account settings and chat safety",
-   "zh": "账号设置和聊天安全"
-  },
-  "body": {
-   "en": [
-    "I made names in chat clickable. Tap a name to open a player card, where you can block or report them. You can also delete your account from Settings in the game."
-   ],
-   "zh": [
-    "我把聊天里的名字做成了可以点的。点开玩家名片，就能屏蔽或举报。想删除账号，也可以直接在游戏里打开设置操作。"
-   ]
-  },
-  "tags": [
-   "ui",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "title": {
-   "en": "One tile, more than one winner",
-   "zh": "一张牌，多家胡"
-  },
-  "body": {
-   "en": [
-    "I fixed how the table shows a winning tile. A robbed kong passes the tile to the winning hand. In Sichuan rules, several players can still win on one discard, and the table shows the shared tile in each winning hand."
-   ],
-   "zh": [
-    "我修了牌桌上胡牌时的牌面显示。抢杠时，那张牌会进胡牌玩家的手牌。四川麻将仍然可以一炮多响，每家的胡牌牌面都会显示大家共用的那张牌。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-16",
-  "title": {
-   "en": "Tidying up the curb",
-   "zh": "整理路边"
-  },
-  "body": {
-   "en": [
-    "I spaced out bins, hydrants and meters and cleaned up the short bits of road that stopped just past an intersection. I also separated the drive-through roofs and signs so they sit on their own buildings.",
-    "Storefront lettering stays in English as you walk around the city."
-   ],
-   "zh": [
-    "我把垃圾桶、消防栓和停车计时器拉开了一些，也修了路口边那些刚伸出去就断掉的短路。",
-    "我还把得来速各处的屋顶和招牌分开，让它们各自待在该在的建筑上。逛街时看到的店面招牌都用英文。"
-   ]
-  },
-  "tags": [
-   "world",
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-13",
-  "title": {
-   "en": "Signs you can read from either side",
-   "zh": "两面都能读的招牌"
-  },
-  "body": {
-   "en": [
-    "I fixed street signs that read backward from behind and filled in walls and floors on buildings in the distance. Openings in the parking garage now show the deck and its lights.",
-    "I also tidied shrub beds, made the fuel prompt easier to find and fixed where your character stands or sits at a few interaction spots."
-   ],
-   "zh": [
-    "我修了从背面看会反着念的街边招牌，也补上了远处建筑的墙面和楼层。现在从停车楼的开口看进去，能看到车位和灯。",
-    "我还整理了灌木花坛，让加油提示更好找，并修了几个互动点的站位和坐姿。"
-   ]
-  },
-  "tags": [
-   "world",
-   "buildings",
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "title": {
-   "en": "Wheels that turn on their own axles",
-   "zh": "车轮绕着轮轴转"
-  },
-  "body": {
-   "en": [
-    "I rebuilt the wheels around their axles so they roll in place and clear the wheel arches. The front wheels also steer more steadily as you watch another driver turn."
-   ],
-   "zh": [
-    "我按轮轴重新做了车轮，让它们滚起来不偏，也不会蹭到轮拱。看别人的车拐弯时，前轮也转得更稳了。"
-   ]
-  },
-  "tags": [
-   "world",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "title": {
-   "en": "From the pump to the beach",
-   "zh": "从加油机到沙滩"
-  },
-  "body": {
-   "en": [
-    "I moved refueling to the pump and tidied the service lots, lawns and parking garage. I fixed patches of beach sand, the seat by the skate area and how rain shows up on the pond."
-   ],
-   "zh": [
-    "我把加油移到了加油机旁，也整理了汽车服务区、草坪和停车楼。我还修了几处沙滩的沙地、滑板区边的座位，以及雨落在池塘上的效果。"
-   ]
-  },
-  "tags": [
-   "world",
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "title": {
-   "en": "Easing into a walk",
-   "zh": "起步和停步都顺了一点"
-  },
-  "body": {
-   "en": [
-    "I softened the way your character sets off, stops and turns. Steps follow the ground you cover, and more of the street can load a bit at a time as you move."
-   ],
-   "zh": [
-    "我把角色起步、停下和转身的动作调得柔和了一点。步子会跟着实际走过的距离调整，沿路的街景也可以分批加载。"
-   ]
-  },
-  "tags": [
-   "characters",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-12",
-  "title": {
-   "en": "Parked cars along the curb",
-   "zh": "停在路边的车"
-  },
-  "body": {
-   "en": [
-    "I turned the parked cars along the shopping street so they line up with the curb."
-   ],
-   "zh": [
-    "我把购物街路边的停车方向调了调，让车身沿着路沿停放。"
-   ]
-  },
-  "tags": [
-   "world"
-  ]
- },
- {
-  "date": "2026-11-11",
-  "title": {
-   "en": "Mahjong from your own seat",
-   "zh": "坐在自己的位子上打麻将"
-  },
-  "body": {
-   "en": [
-    "The mahjong screen at Four Corners is now the table itself, seen from your seat. Your hand runs along the bottom in big tiles, the three other players sit around the felt with their faces and names, and everyone’s discards lie in front of them where you’d expect.",
-    "When it’s your turn, pick a tile and a Discard bubble pops up. When someone throws a tile you can take, Pong, Kong, Chow, Win and Pass appear as round bubbles in the middle of the table with their own countdown.",
-    "Table settings, tea and both rule sheets moved into a drawer behind the menu button, so the table stays clear. It works the same for Hong Kong and Sichuan rules, on a computer or a phone held sideways."
-   ],
-   "zh": [
-    "Four Corners 的麻将界面现在就是牌桌本身，从你的座位看出去。你的手牌以大牌排在最下面，另外三家带着头像和名字围坐在牌桌旁，每家打出的牌就摆在各自面前。",
-    "轮到你时，选一张牌，就会弹出“打出”气泡。别人打出你能要的牌时，碰、杠、吃、胡、过会以圆形气泡出现在牌桌中央，并带有自己的倒计时。",
-    "牌桌设置、茶水和两份规则说明收进了菜单按钮后面的抽屉，桌面更干净。港式和四川麻将都适用，电脑和横屏手机都能玩。"
-   ]
-  },
-  "tags": [
-   "ui",
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-11",
-  "title": {
-   "en": "A fairer stock market",
-   "zh": "更公平的股市"
-  },
-  "body": {
-   "en": [
-    "Investing had become a sure thing: news about a company was good more often than bad, and each piece of good news moved the price a lot, so nearly anything you held for a few days went up.",
-    "Now news is as likely to be bad as good, and its size fits the company: the index fund barely moves on a headline, single shares move more, and LA Coin swings hardest. Shares also move together when the whole market has a good or a bad day, so buying a bit of everything no longer removes the risk.",
-    "The index fund still pays more than the bank on average, but you can lose money in any week. Savings in the bank still earn steady interest with no risk."
-   ],
-   "zh": [
-    "之前投资几乎稳赚：公司的新闻利好多于利空，每条利好又会把股价推高一大截，所以不管买什么，拿几天几乎都会涨。",
-    "现在新闻好坏各半，幅度也和公司相称：指数基金几乎不受单条新闻影响，个股波动更大，洛城币起伏最剧烈。大盘走强或走弱时，各支股票会一起涨跌，所以每样买一点也分散不掉风险。",
-    "指数基金的平均收益仍然高于银行，但任何一周都有可能亏钱。银行存款依旧稳稳生息，没有风险。"
-   ]
-  },
-  "tags": [
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-11",
-  "title": {
-   "en": "Account sign-in and a short film",
-   "zh": "账号登录和一支短片"
-  },
-  "body": {
-   "en": [
-    "We added a third-party sign-in option for reservations and accounts.",
-    "The website has a privacy policy and terms of service, linked from the bottom of every page.",
-    "There’s also a new 20-second animated short on the home page, Starlit Rooftop Party: two friends, string lights and a shooting star over the LA coast."
-   ],
-   "zh": [
-    "我们为预约和登录添加了第三方账号选项。",
-    "官网新增了隐私政策和服务条款，每个页面底部都有链接。",
-    "首页还多了一支 20 秒的动画短片《星光天台派对》：两个朋友、一串小灯，还有划过洛杉矶海岸的一颗流星。"
-   ]
-  },
-  "tags": [
-   "systems",
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-10",
-  "title": {
-   "en": "A new logo",
-   "zh": "全新 logo"
-  },
-  "body": {
-   "en": [
-    "LetsMeetVerse has a new logo: puffy pink, sky-blue and butter-yellow letters with a little heart speech bubble on top.",
-    "You’ll find it on the sign-in screen, in the character creator, on this website and its banner, and on the app icons for your phone’s home screen and the desktop app (the small icons carry just the heart bubble, so it stays clear)."
-   ],
-   "zh": [
-    "LetsMeetVerse 换上了全新的 logo：圆滚滚的粉色、天蓝和奶油黄字母，头顶还有一个装着爱心的对话框。",
-    "登录页、创建角色页、这个网站和首页横幅，还有手机桌面图标和 电脑版的程式图标都换成了新 logo（小图标只用爱心对话框，缩小了也看得清）。"
-   ]
-  },
-  "tags": [
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-10",
-  "title": {
-   "en": "Pre-registration is open",
-   "zh": "开放预约"
-  },
-  "body": {
-   "en": [
-    "You can now pre-register right here on the website: leave your email, and you’ll be the first to know when more of LA opens its doors. We only email you about LetsMeetVerse, and you can unsubscribe any time.",
-    "Third-party sign-in for reservations and the game is coming next."
-   ],
-   "zh": [
-    "现在可以直接在网站上预约了：留下邮箱，洛杉矶开放更多名额时你会第一个知道。我们只发 LetsMeetVerse 相关的邮件，随时可以退订。",
-    "接下来会增加第三方账号预约和登录功能。"
-   ]
-  },
-  "tags": [
-   "systems",
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-10",
-  "title": {
-   "en": "Fixing the map: Ocean Avenue, the pier and the car lots",
-   "zh": "修地图：Ocean Ave、码头和停车场"
-  },
-  "body": {
-   "en": [
-    "Ocean Avenue sat on a 6-metre plateau, with steep paved slopes and little cliffs all around its edges. Now only the bluff-top park is raised, climbing up from the sand; the street, the café, Coastline Studios and the blocks behind them are back on level ground.",
-    "The pier’s deck and the carousel’s platform now meet, so there’s no strip of sea between them any more. Buildings also stop turning see-through when you stand at their door.",
-    "Gas stations, car washes, drive-thrus and public car parks used to sit in the far corner of a huge empty lot. They now stand right on their street, and the spare asphalt behind them has become a little green with shade trees."
-   ],
-   "zh": [
-    "Ocean Ave 以前整条街被抬高成 6 米的高台，四边都是很陡的铺砖斜坡和小断崖。现在只有海边的崖顶公园是高的，从沙滩一路坡上去；马路、咖啡店、Coastline Studios 和后面的街区都回到了平地。",
-    "码头甲板和旋转木马平台接上了，中间不再隔着一条海水。站在楼门口时，整栋楼也不会再变成半透明了。",
-    "加油站、洗车场、得来速和公共停车场以前缩在一大片空停车场的角落，现在都挪到了马路边，后面空出来的柏油地变成了种着树的小草地。"
-   ]
-  },
-  "tags": [
-   "world",
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-09",
-  "title": {
-   "en": "Hop, and Sichuan mahjong at Four Corners",
-   "zh": "可以跳了，四角麻将馆加入四川麻将"
-  },
-  "body": {
-   "en": [
-    "Press Space or the jump button to hop. Everyone nearby sees it, so you can wave hello with a little bounce.",
-    "Four Corners Mahjong Club now has Sichuan tables (blood battle to the end): 108 tiles, swap three tiles, pick a suit to give up, and play keeps going after the first player wins until three have won or the wall runs out. Hong Kong style tables are still there."
-   ],
-   "zh": [
-    "按空格键或跳跃按钮就能跳一下，附近的人都看得到，打招呼的时候可以蹦一蹦。",
-    "四角麻将馆新开了四川麻将桌（血战到底）：108 张牌、换三张、定缺，有人胡了还会接着打，直到三家胡牌或者牌摸完。港式麻将桌也都还在。"
-   ]
-  },
-  "tags": [
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-09",
-  "title": {
-   "en": "Livelier driving, rain you can see, and Santa Monica’s new look",
-   "zh": "开车更有感觉、看得见的雨，还有圣莫尼卡新面貌"
-  },
-  "body": {
-   "en": [
-    "Cars now steer with turning wheels and a bit of suspension bounce. Press E to get in or out, and invite friends to ride along.",
-    "Rain falls in soft streaks with little splash rings on the pavement, puddles reflect the sky, and everyone carries an umbrella, with new recorded sounds for rain and cars.",
-    "Santa Monica got new hand-made 3D buildings and street pieces, everything across LA now shares one consistent scale, and the City Map has a pin for every place plus a list by category."
-   ],
-   "zh": [
-    "开车时轮子会跟着转向，车身还会轻轻颠一下。按 E 上车下车，也可以邀请朋友一起坐。",
-    "下雨时能看到细细的雨丝，路面会溅起小水花，水坑会映出天空，大家都撑起了雨伞；雨声和车声也都换成了新的实录音效。",
-    "圣莫尼卡换上了新的 3D 建筑和街道小物件，全洛杉矶的比例统一了，城市地图上每个地点都有图钉，还能按分类列出来。"
-   ]
-  },
-  "tags": [
-   "world",
-   "audio"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "title": {
-   "en": "Palm Fortune slots and a real roulette wheel",
-   "zh": "Palm Fortune 老虎机和真正的轮盘"
-  },
-  "body": {
-   "en": [
-    "The slot machines and the roulette table at Lucky Palms are real games now. Palm Fortune has three reels, bet sizes and a paytable you can open any time.",
-    "Roulette is the European single-zero wheel. Up to six players share a table and bet on numbers, red or black, odd or even, high or low, dozens and columns. Everything is played with in-game coins only, and the gaming floor is for players 18 and over."
-   ],
-   "zh": [
-    "Lucky Palms 的老虎机和轮盘桌现在都能真的玩了。Palm Fortune 有三个转轮，可以选押注大小，赔率表随时能打开看。",
-    "轮盘是欧式单零轮盘，每桌最多 6 个人一起玩，可以押数字、红黑、单双、大小、打和列。全部只用游戏币，赌场只对 18 岁以上的玩家开放。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "title": {
-   "en": "Autopilot: your character lives on for two hours a day",
-   "zh": "挂机：每天 2 小时，角色自己过日子"
-  },
-  "body": {
-   "en": [
-    "Busy? Switch on Autopilot from the phone and your character carries on without you: they go to their shift, eat, rest, wash and hang out, even after you close the game.",
-    "Everyone gets two real hours a day. Autopilot work pays the base wage only, it never gambles or buys anything big, and when you come back a \"While you were away\" card tells you what happened."
-   ],
-   "zh": [
-    "没空玩的时候，在手机里打开「挂机」，角色会自己过日子：去上班、吃饭、休息、洗漱、找人聊天，关掉游戏也会继续。",
-    "每人每天有现实时间 2 小时。挂机上班只拿底薪，不会去赌博，也不会买大件东西。回来的时候会有一张「你不在时」的卡片，告诉你这段时间发生了什么。"
-   ]
-  },
-  "tags": [
-   "systems",
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "title": {
-   "en": "Sleeping under the duvet",
-   "zh": "盖着被子睡觉"
-  },
-  "body": {
-   "en": [
-    "Beds used to swallow everyone but their heads. Now you can see the shape of the body under the duvet, the cover folds back at the chest, and shoulders and hands stay on top.",
-    "Getting in and out of bed has its own little motion, and it works the same in single beds, double beds, hotel rooms and the studio."
-   ],
-   "zh": [
-    "以前躺上床只剩一颗头露在外面。现在被子底下看得出身体轮廓，被角折在胸口，肩膀和双手露在上面。",
-    "上床、下床也有自己的小动作，单人床、双人床、酒店和小公寓都一样。"
-   ]
-  },
-  "tags": [
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "title": {
-   "en": "What you buy is what you wear",
-   "zh": "买到的就是穿上的"
-  },
-  "body": {
-   "en": [
-    "Shop pictures and the clothes on your character now come from the same 3D model, so the cream sunglasses in the shop are the cream sunglasses on your face.",
-    "Every item was checked on every body type, hairstyle and pose: nothing floats, clips through or shows skin where it shouldn't, and a render check catches it if it ever does."
-   ],
-   "zh": [
-    "商店里的图片和穿在角色身上的衣服，现在用的是同一个 3D 模型。商店里看到奶油色框的墨镜，戴上就是那副墨镜。",
-    "每件衣服都在每种体型、发型和动作下检查过：不会浮起来、不会穿模，也不会露出不该露的地方。以后如果出问题，自动渲染检查会拦下来。"
-   ]
-  },
-  "tags": [
-   "characters",
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-08",
-  "title": {
-   "en": "A new City Map",
-   "zh": "全新的城市地图"
-  },
-  "body": {
-   "en": [
-    "Press M and the City Map is now a clean illustrated map: districts in soft colours, the main streets, pins for homes, food, shops and work, and your friends.",
-    "Drag to explore, scroll to zoom and search for a place by name. The weather icon in the top-left corner now has every kind of weather by day and night, and the food trucks were rebuilt as little toy kitchens."
-   ],
-   "zh": [
-    "按 M 打开的城市地图换成了清爽的插画地图：街区用柔和的颜色区分，画出主要街道，还标出了家、吃的、商店、上班地点和朋友的位置。",
-    "可以拖动、滚轮缩放，也可以直接搜索地名。左上角的天气图标补齐了白天和夜晚的各种天气，餐车也重新做成了小玩具厨房。"
-   ]
-  },
-  "tags": [
-   "ui",
-   "world"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "title": {
-   "en": "Lucky Palms, an Art Deco casino",
-   "zh": "Lucky Palms：装饰艺术风的赌场"
-  },
-  "body": {
-   "en": [
-    "Mid-City has a casino now. The building glows at night: an ivory front, a teal tower, a gold CASINO sign and a marquee full of warm bulbs.",
-    "Inside there are slot machines, a roulette table, a cashier booth and a teal lounge. The blackjack tables are the real thing: up to three players per table, and resident players fill the empty seats so a game can always start."
-   ],
-   "zh": [
-    "中城开了一家赌场。夜里整栋楼都会亮：象牙白的外墙、孔雀绿的塔楼、金色的 CASINO 招牌，还有一圈暖光灯泡的雨棚。",
-    "里面有老虎机、轮盘桌、筹码兑换柜台和孔雀绿的休息区。21 点是真的能玩的：每桌最多 3 个玩家，人不够时会有居民坐上来补位，随时都能开局。"
-   ]
-  },
-  "tags": [
-   "buildings",
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "title": {
-   "en": "Jobs you actually play",
-   "zh": "上班不再挂机"
-  },
-  "body": {
-   "en": [
-    "Work is a little game now. Couriers pick up several orders at once, each with a real door and a countdown: on time earns a bonus and a tip, late costs that order's bonus, and a perfect run pays extra.",
-    "Supermarket staff scan baskets and restock shelves with a shared queue of shoppers, and the café's baristas play quick connect-two rounds that get harder and pay more. A rough shift still pays the base wage."
-   ],
-   "zh": [
-    "上班变成了小游戏。外卖骑手一次接好几单，每单都有真实的送达门口和倒计时：准时有奖金和小费，迟到扣那一单的奖金，全部准时还有额外奖励。",
-    "超市店员要给排队的顾客扫码结账、给货架补货；咖啡店店员玩连连看，关卡越往后越难，奖励也越高。就算发挥不好，底薪照样拿。"
-   ]
-  },
-  "tags": [
-   "systems",
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "title": {
-   "en": "Paint, sell, and play Draw & Guess",
-   "zh": "画画、卖画，还有你画我猜"
-  },
-  "body": {
-   "en": [
-    "Set up an easel in a park or the museum and paint on a real little canvas. Hang your work at home or put it up in the Art Market with a fixed price or an auction.",
-    "The city calendar now lists group events, starting with Draw & Guess: teams of two take turns drawing and guessing, and the winning pair takes home 500 coins."
-   ],
-   "zh": [
-    "在公园或博物馆支起画架，在真的小画布上画画。画好的作品可以挂在家里，也可以拿去艺术集市，自己定价或者拍卖。",
-    "城市日历上有了团体活动，第一个是你画我猜：两人一队，轮流画和猜，赢的一队拿走 500 金币。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "title": {
-   "en": "Coin runs on the boardwalk",
-   "zh": "海边步道上的金币跑酷"
-  },
-  "body": {
-   "en": [
-    "Jogging can be a game now. Pick a goal of 20 to 100 coins, then run down the boardwalk, a park path or a city street: switch lanes, jump the benches and grab the coins.",
-    "Hit your goal and the jog's reward gets a 10% bonus. Collect half and you get half."
-   ],
-   "zh": [
-    "慢跑可以变成小游戏了。先选一个目标，20 到 100 枚金币，然后在海边步道、公园小路或城市街道上跑：换道、跳过长椅、吃金币。",
-    "达到目标，慢跑奖励额外加 10%；只吃到一半，就拿一半。"
-   ]
-  },
-  "tags": [
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-07",
-  "title": {
-   "en": "Parking, Palm Motors and cozier nights",
-   "zh": "停车场、Palm Motors，还有更舒服的夜晚"
-  },
-  "body": {
-   "en": [
-    "Hollywood has public parking and Palm Motors, a car dealership where you can browse, pick a paint colour and take a test drive.",
-    "Double beds really fit two now, and you sleep under the duvet. We also closed the gaps in every hairstyle, put a carousel hall on the pier, and the Status page now tells you where to go to raise each need or skill."
-   ],
-   "zh": [
-    "好莱坞有了公共停车场和 Palm Motors 车行：可以看车、挑车漆颜色，还能试驾。",
-    "双人床现在真的能睡两个人，而且是盖着被子睡。我们还修好了所有发型露头皮的地方，码头上多了一座旋转木马馆；状态页也会告诉你，想提升哪项需求或技能该去哪里。"
-   ]
-  },
-  "tags": [
-   "buildings",
-   "world"
-  ]
- },
- {
-  "date": "2026-11-06",
-  "title": {
-   "en": "LA became a planet",
-   "zh": "洛杉矶变成了一颗星球"
-  },
-  "body": {
-   "en": [
-    "The city no longer ends at an edge. Los Angeles now wraps around a small planet, the streets have three times the room, and there's open land waiting for new neighborhoods.",
-    "A day also moves faster: a full 24 hours now takes 15 real minutes. Friends who share their location show up on the City Map, so you can tap one and walk over. Bus stops are fewer now, and you can board at every one."
-   ],
-   "zh": [
-    "城市不再有尽头。洛杉矶现在绕着一颗小星球连成一圈，街道之间的空间是原来的三倍，还留了空地给以后的新街区。",
-    "时间也过得更快了：现实 15 分钟就是游戏里一整天。开了位置分享的好友会出现在城市地图上，点一下就能走过去找 TA。公交站少了，但每一站都能上车。"
-   ]
-  },
-  "tags": [
-   "world",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Every window got the Home Shop look",
-   "zh": "所有弹窗都换上了 Home Shop 的新衣服"
-  },
-  "body": {
-   "en": [
-    "Shops, your bag, the phone apps, Settings, the map and the Together menus now share one look: the soft pink Home Shop style, with rounded shelves, chunky coin prices and big friendly buttons.",
-    "It works on phones too. Headers keep your coins and the close button on screen, and everything is easier to tap."
-   ],
-   "zh": [
-    "商店、背包、手机 App、设置、地图，还有“一起玩”的各种菜单，现在都是同一种风格：柔和的粉色 Home Shop 样式，圆圆的货架、大大的金币价格和好按的按钮。",
-    "手机上也一样好用：标题栏始终显示金币和关闭按钮，所有按钮都更容易点到。"
-   ]
-  },
-  "tags": [
-   "ui"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "LA has a soundtrack now",
-   "zh": "洛杉矶有了自己的配乐"
-  },
-  "body": {
-   "en": [
-    "Every neighborhood has its own music: a breezy beach track in Santa Monica and Venice, a bit of sparkle for Hollywood, a Koreatown groove, a Downtown beat, and a quiet night theme once it's past 8 pm.",
-    "Your home, cafés, work shifts and parties get their own tracks too. The music waits for your first click or tap, so nothing blares when the game opens.",
-    "On top of that: more than 35 little sound effects, footsteps that change on wood, tile and pavement, and soft background sounds for the street, the beach, the parks, cafés and the night. Turn any of it up or down in Settings."
-   ],
-   "zh": [
-    "每个街区都有了自己的音乐：圣莫尼卡和威尼斯是轻快的海边曲子，好莱坞闪闪发光，韩国城有自己的律动，市中心节奏感十足，晚上 8 点以后换成安静的夜晚主题。",
-    "家里、咖啡店、上班和派对也各有一首。音乐会等你第一次点击后才开始，打开游戏时不会突然很吵。",
-    "另外还有 35 个以上的小音效，脚步声会随着木地板、瓷砖和马路变化，街道、海滩、公园、咖啡店和夜晚都有轻柔的环境声。在设置里可以分别调大调小。"
-   ]
-  },
-  "tags": [
-   "audio"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Tap a player: the social wheel",
-   "zh": "点一下玩家：社交轮盘"
-  },
-  "body": {
-   "en": [
-    "Click or tap another player and a little wheel of round buttons opens beside them. From there you can add them as a friend, send a message, invite them to hang out, take a photo together, or go for a wave, a fist bump or a high five.",
-    "Messages unlock once you're friends. A hang-out invite lets you pick the plan, like a coffee at the café around the corner.",
-    "On phones, the first tap lights a button up and the second one picks it, so nobody gets an accidental high five."
-   ],
-   "zh": [
-    "点一下其他玩家，旁边就会弹出一圈圆圆的按钮：加好友、发消息、约出去玩、一起拍照，或者挥挥手、碰个拳、击个掌。",
-    "成为好友之后才能发消息。约人出去玩的时候可以选好计划，比如去街角的咖啡店喝一杯。",
-    "在手机上，第一下点亮按钮，第二下才确认，不会一不小心就击掌了。"
-   ]
-  },
-  "tags": [
-   "interactions"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Ten new neighbors",
-   "zh": "十位新邻居"
-  },
-  "body": {
-   "en": [
-    "Ten new citizens moved in: Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin and Roxy. You'll run into them around Koreatown, Downtown, Santa Monica, Venice and Hollywood.",
-    "Look out for Lupe's flowered sun hat, Hank's beach shirt, Keoni's basketball jersey and Roxy's teal curls."
-   ],
-   "zh": [
-    "十位新居民搬来了：Jiwoo、Marcus、Lupe、Hank、Kiran、Layla、Keoni、Imani、Sungmin 和 Roxy。在韩国城、市中心、圣莫尼卡、威尼斯和好莱坞都能遇到他们。",
-    "留意一下 Lupe 插着花的遮阳帽、Hank 的海滩衬衫、Keoni 的篮球背心，还有 Roxy 的一头青绿色卷发。"
-   ]
-  },
-  "tags": [
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Hot water, finally",
-   "zh": "终于有热水了"
-  },
-  "body": {
-   "en": [
-    "Showers actually run now. Step in and the water streams down, steam fogs up the glass, and it all fades away after you step out.",
-    "Taps and tubs pour too (a bath slowly fills while you wait), and the outdoor showers by the beach work after a swim."
-   ],
-   "zh": [
-    "淋浴终于会出水了。走进去，水哗哗地流下来，玻璃上起了一层雾，走出来之后再慢慢消失。",
-    "水龙头和浴缸也会放水（浴缸会一点点装满），海边的露天淋浴也能在游完泳后冲一冲。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "world"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Things to do together",
-   "zh": "和朋友一起做的事"
-  },
-  "body": {
-   "en": [
-    "The new Together menu is home base for everything you do with friends: take photos together and keep them in your album, fill memory books, check the city feed, and set a status so friends know what you're up to.",
-    "Catch a sunset at the shore with a friend and you'll get a postcard of it.",
-    "Hosts got proper house rules too: lock your door, let each visitor in when they knock, and choose what guests may use."
-   ],
-   "zh": [
-    "新的“一起”菜单，装下了和朋友一起做的所有事：一起拍照并收进相册、做回忆册、看城市动态，还能设置状态，让朋友知道你在忙什么。",
-    "和朋友一起在海边看日落，会收到一张那一刻的明信片。",
-    "房主也有了自己的规矩：可以锁门，每位访客敲门时由你决定让不让进，还能设置客人可以用哪些东西。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-05",
-  "title": {
-   "en": "Karaoke rooms, a hotel lobby and a gallery",
-   "zh": "KTV 包厢、酒店大堂和美术馆"
-  },
-  "body": {
-   "en": [
-    "Three new places for a night out: book a private room at Nora Karaoke inside Star Karaoke, meet up in the Mirador lobby at the Hollywood boulevard hotel, or wander through Form Space at the art museum.",
-    "A booked karaoke room becomes a party for the host's friends."
-   ],
-   "zh": [
-    "三个晚上出去玩的新去处：在 Star Karaoke 里的 Nora KTV 订一间包厢，在好莱坞大道上的老牌酒店的 Mirador 大堂碰头，或者去 the art museum 的 Form Space 逛一逛。",
-    "订好的 KTV 包厢会变成房主好友们的派对。"
-   ]
-  },
-  "tags": [
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-04",
-  "title": {
-   "en": "New spots on the block",
-   "zh": "街上开了好多新店"
-  },
-  "body": {
-   "en": [
-    "Koreatown got Level Up Arcade and Side B Records, Venice got Curb Skate Supply, and Santa Monica got Sol Citrus, a juice bar in a sunny courtyard.",
-    "Also new: Side A Records in Hollywood, the Stem & Story florist in Koreatown and the Shift Cycle Works bike shop downtown, plus fresh layouts for a tea bar, a gelato shop, a rice-roll diner and the Venice taco stand."
-   ],
-   "zh": [
-    "韩国城开了 Level Up 电玩城和 Side B 唱片行，威尼斯开了 Curb 滑板店，圣莫尼卡多了一家开在阳光庭院里的果汁吧 Sol Citrus。",
-    "还有好莱坞的 Side A 唱片行、韩国城的 Stem & Story 花店、市中心的 Shift Cycle Works 自行车行；奶茶吧、意式冰淇淋店、饭卷小馆和威尼斯的塔可摊也都换了新布局。"
-   ]
-  },
-  "tags": [
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-04",
-  "title": {
-   "en": "A real building to come home to",
-   "zh": "回家，有了真正的公寓楼"
-  },
-  "body": {
-   "en": [
-    "Every new player now gets a studio in one of four starter towers: Wilshire in Koreatown, Marquee in Hollywood, Coastline in Santa Monica and Foundry in Downtown.",
-    "Each has a lobby with a concierge, lifts up all 55 floors of homes, corridors where friends can knock on your door, a shared laundry, and rooms for residents: a cowork space, a club, a parcel room and a reuse room.",
-    "Back in your studio, decorate mode lets you pick one of three floor plans and fill it from the Home Shop."
-   ],
-   "zh": [
-    "现在每位新玩家都会在四栋公寓楼之一拿到一间小公寓：韩国城的 Wilshire、好莱坞的 Marquee、圣莫尼卡的 Coastline 和市中心的 Foundry。",
-    "每栋楼都有带前台的大堂、能到 55 层住户楼层的电梯、朋友可以来敲门的走廊、共用洗衣房，还有住户专属的房间：共享办公室、俱乐部、快递室和二手交换室。",
-    "回到自己的小公寓，用布置模式从三种户型里选一种，再去 Home Shop 把家填满。"
-   ]
-  },
-  "tags": [
-   "buildings",
-   "world"
-  ]
- },
- {
-  "date": "2026-11-04",
-  "title": {
-   "en": "Faces with feelings",
-   "zh": "会表达心情的脸"
-  },
-  "body": {
-   "en": [
-    "Characters got new faces in the style of our poster: bigger eyes, little drawn mouths and brows, soft blush, and expressions that change when they laugh or chat.",
-    "Skin tones are brighter and less orange, and everyone has a softer, matte toy finish."
-   ],
-   "zh": [
-    "角色们换上了和海报一样风格的新脸：更大的眼睛、画出来的小嘴巴和眉毛、淡淡的腮红，聊天和大笑时表情也会跟着变。",
-    "肤色更明亮，不再偏橙，每个人都有一层柔和的哑光玩具质感。"
-   ]
-  },
-  "tags": [
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-04",
-  "title": {
-   "en": "A warmer, toy-town LA",
-   "zh": "更温暖的玩具小镇洛杉矶"
-  },
-  "body": {
-   "en": [
-    "The whole city went through a few art passes: warmer colors, rounder toy-like buildings, and streets that feel much closer to the real Melrose Avenue.",
-    "LA's trees arrived too: fan palms, date palms, flowering jacarandas and leafy street trees. Shops and homes now sit on a pale-blue backdrop instead of a dark stage."
-   ],
-   "zh": [
-    "整座城市经过了几轮美术打磨：颜色更暖，建筑更圆润、更像玩具，街道也更接近真实的 Melrose 大道。",
-    "洛杉矶的树也种上了：扇叶棕榈、海枣、开花的蓝花楹，还有枝叶茂盛的行道树。商店和家里的背景从暗色舞台换成了浅蓝色。"
-   ]
-  },
-  "tags": [
-   "world"
-  ]
- },
- {
-  "date": "2026-11-03",
-  "title": {
-   "en": "Hello, Los Angeles",
-   "zh": "你好，洛杉矶"
-  },
-  "body": {
-   "en": [
-    "LetsMeetVerse started as a small online life sim set in real Los Angeles: Santa Monica, Venice, Hollywood, Koreatown, Downtown and Mid-City, all on one map.",
-    "From the first day you could rent a bike, skate in Venice, take a surf lesson, sing karaoke, and play on your phone or your computer.",
-    "This is how the pier looked back then. It has come a long way."
-   ],
-   "zh": [
-    "LetsMeetVerse 一开始是一个小小的线上生活模拟游戏，设定在真实的洛杉矶：圣莫尼卡、威尼斯、好莱坞、韩国城、市中心和中城，都在同一张地图上。",
-    "第一天就可以租单车、去威尼斯玩滑板、上冲浪课、唱 KTV，手机和电脑都能玩。",
-    "这是当时码头的样子。之后变化可大了。"
-   ]
-  },
-  "tags": [
-   "world"
-  ]
- },
- {
-  "date": "2026-11-03",
-  "title": {
-   "en": "Landmarks you'll recognize",
-   "zh": "一眼就能认出的地标"
-  },
-  "body": {
-   "en": [
-    "Hollywood got the grand movie palace, a classic stage theatre, an old picture house and a historic boulevard hotel, with a pool, a bar and rooms for the night.",
-    "Downtown got Silverwave Hall, Central Commons Market, the Ironcourt building and the Jade Clock tower, and Koreatown got its malls with food courts."
-   ],
-   "zh": [
-    "好莱坞有了电影宫、老牌舞台剧院、老电影院和大道上的老牌酒店，酒店里有泳池、酒吧，还能住一晚。",
-    "市中心有了银浪音乐厅、中央共享市集、铁庭大楼和 玉钟楼，韩国城也有了带美食广场的商场。"
-   ]
-  },
-  "tags": [
-   "buildings"
-  ]
- },
- {
-  "date": "2026-11-03",
-  "title": {
-   "en": "Own a piece of the city",
-   "zh": "买下城市的一角"
-  },
-  "body": {
-   "en": [
-    "Every shop, home and landmark goes up for auction. Win one and it's yours to keep: collect income from the business inside, run your own counter with your own products and prices, or sell it on.",
-    "Billboards are auctions too. Win a board and your picture goes up over the street. And money is now coins, with a rich list for the city's biggest savers."
-   ],
-   "zh": [
-    "每一家店、每一处住宅和地标都可以拍卖。拍下来就永远是你的：可以收店里的生意分成，开一个自己的柜台、自己定商品和价格，也可以转手卖掉。",
-    "广告牌也能竞拍，拍下后你的图片就会挂在街上。游戏里的钱换成了金币，还有一个城市富豪榜。"
-   ]
-  },
-  "tags": [
-   "systems"
-  ]
- },
- {
-  "date": "2026-11-03",
-  "title": {
-   "en": "Getting around, and a dog of your own",
-   "zh": "出门的方式，还有属于你的狗狗"
-  },
-  "body": {
-   "en": [
-    "Buses run along the big boulevards, taxis and rideshares pick you up at the curb, bike-share docks are all over town, and you can carpool with friends in an open-top car where everyone can see you. Cars need fuel, so the gas stations matter now.",
-    "You can also adopt a dog at a pet shop. It trots after you wherever you go, and the new parks have dog runs, playgrounds and half-courts for pickup basketball."
-   ],
-   "zh": [
-    "大马路上有公交车，出租车和网约车在路边接你，共享单车到处都有，还能和朋友开敞篷车拼车，路上的人都看得到你们。车要加油，加油站也派上用场了。",
-    "还可以在宠物店领养一只狗狗，你走到哪它就跟到哪。新开的公园里有遛狗区、游乐场和可以打街头篮球的半场。"
-   ]
-  },
-  "tags": [
-   "world",
-   "characters"
-  ]
- },
- {
-  "date": "2026-11-03",
-  "title": {
-   "en": "Friends, family and the Match app",
-   "zh": "朋友、家人和交友 App"
-  },
-  "body": {
-   "en": [
-    "Friendships grow in levels now, and you can build a family tree: partner, spouse, siblings, parents and children.",
-    "Visit a friend's studio when they're home, throw a party, join the daily city events, or open the Match app to find people who like the same things you do (dating is 18+ only)."
-   ],
-   "zh": [
-    "友情现在会一级一级地升温，还可以组建家族树：伴侣、配偶、兄弟姐妹、父母和孩子。",
-    "朋友在家时可以去串门，可以开派对、参加每天的城市活动，也可以打开交友 App 找兴趣相投的人（恋爱功能仅限 18 岁以上）。"
-   ]
-  },
-  "tags": [
-   "interactions",
-   "systems"
-  ]
- }
+  {
+    "date": "2026-11-20",
+    "title": {
+      "en": "Police arrive in LA",
+      "zh-Hans": "警察来到洛杉矶",
+      "zh-Hant": "警察來到洛杉磯",
+      "es": "La policía llega a Los Ángeles",
+      "ja": "ロサンゼルスに警察署が登場",
+      "ko": "로스앤젤레스에 생긴 경찰서",
+      "ru": "В Лос-Анджелесе появилась полиция",
+      "fr": "La police arrive à Los Angeles"
+    },
+    "body": {
+      "en": [
+        "I added a police station downtown. Reach three wanted stars and a patrol car comes out. If an officer arrests you, you'll be booked at the station. You can wait for release or pay bail to leave sooner.",
+        "I also smoothed out click-to-walk. Your character keeps walking through the turns on the way to where you clicked."
+      ],
+      "zh-Hans": [
+        "我在市中心加了一座警察局。通缉升到三星时，巡逻车就会出动。如果被警察逮捕，你会被带到警察局登记。你可以等到释放，也可以交保释金提前离开。",
+        "我也把点击走路改得更顺了。角色会沿着路线走到你点击的地方，途中转弯时会继续往前走。"
+      ],
+      "zh-Hant": [
+        "我在市中心加了一座警察局。通緝升到三星時，巡邏車就會出動。如果被警察逮捕，你會被帶到警察局登記。你可以等到釋放，也可以交保釋金提前離開。",
+        "我也把點選走路改得更順了。角色會沿著路線走到你點選的地方，途中轉彎時會繼續往前走。"
+      ],
+      "es": [
+        "Abrimos una comisaría en el centro. Al llegar a tres estrellas de búsqueda, sale una patrulla. Si te detienen, puedes esperar a salir o pagar la fianza. También suavizamos los giros al andar hacia el punto que has marcado."
+      ],
+      "ja": [
+        "中心街に警察署を設けました。手配度が星三つになるとパトカーが出動します。逮捕されたら、釈放を待つか保釈金を払って先に出られます。目的地を指定して歩く際の曲がり方も滑らかにしました。"
+      ],
+      "ko": [
+        "도심에 경찰서를 세웠어요. 수배 등급이 별 세 개가 되면 순찰차가 출동해요. 체포되면 석방을 기다리거나 보석금을 내고 먼저 나올 수 있어요. 목적지를 눌러 걸어갈 때 모퉁이를 도는 동작도 부드러워졌어요."
+      ],
+      "ru": [
+        "В центре открылся участок. При трёх звёздах розыска выезжает патруль. После ареста можно дождаться освобождения или внести залог. Персонаж также стал плавнее поворачивать по пути к указанной точке."
+      ],
+      "fr": [
+        "Un commissariat ouvre au centre-ville. À trois étoiles de recherche, une patrouille part à vos trousses. En cas d’arrestation, attendez votre libération ou payez la caution. Les virages sont aussi plus naturels quand vous marchez vers le point choisi."
+      ]
+    },
+    "tags": [
+      "systems",
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": {
+      "en": "A drive above the city",
+      "zh-Hans": "开上城市高架",
+      "zh-Hant": "開上城市高架",
+      "es": "Una vuelta sobre la ciudad",
+      "ja": "街を見下ろしてドライブ",
+      "ko": "도시 위를 달리는 길",
+      "ru": "По эстакаде над городом",
+      "fr": "Au-dessus de la ville"
+    },
+    "body": {
+      "en": [
+        "I opened up more of the freeway network. Take an on-ramp from the street, follow the lanes above the city, and use an exit to get back down.",
+        "At the big interchanges you can take a connector straight from one freeway to another."
+      ],
+      "zh-Hans": [
+        "我又开放了一些高速公路。你可以从街道驶上匝道，沿着城市上方的车道开，再从出口回到地面。",
+        "到了大型立交桥，可以走联络匝道，直接换到另一条高速公路。"
+      ],
+      "zh-Hant": [
+        "我又開放了一些高速公路。你可以從街道駛上匝道，沿著城市上方的車道開，再從出口回到地面。",
+        "到了大型立交橋，可以走聯絡匝道，直接換到另一條高速公路。"
+      ],
+      "es": [
+        "Abrimos más autopistas. Puedes subir por una rampa, recorrer la ciudad desde arriba y volver a la calle por una salida. En los grandes enlaces puedes cambiar de autopista sin bajar."
+      ],
+      "ja": [
+        "高速道路の区間を追加しました。街路からランプを上って高架を走り、出口から街に戻れます。大きな分岐では連絡路から別の高速道路に乗り継げます。"
+      ],
+      "ko": [
+        "고속도로를 더 열었어요. 거리에서 진입로를 타고 올라가 도시 위를 달린 뒤 출구로 내려오세요. 큰 분기점에서는 연결로로 다른 고속도로에 바로 갈아탈 수 있어요."
+      ],
+      "ru": [
+        "Мы открыли новые участки скоростных дорог. Поднимитесь с улицы по въезду, прокатитесь над городом и спуститесь на следующем съезде. На крупных развязках можно сразу перейти на другую трассу."
+      ],
+      "fr": [
+        "De nouveaux tronçons d’autoroute sont ouverts. Montez par une bretelle, roulez au-dessus des rues et redescendez à la sortie. Dans les grands échangeurs, une liaison permet de changer directement d’autoroute."
+      ]
+    },
+    "tags": [
+      "world",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": {
+      "en": "A little street slapstick",
+      "zh-Hans": "街头闹剧",
+      "zh-Hant": "街頭鬧劇",
+      "es": "Tropiezos en la calle",
+      "ja": "街角のドタバタ劇",
+      "ko": "길거리 소동",
+      "ru": "Уличный переполох",
+      "fr": "Des chutes dans la rue"
+    },
+    "body": {
+      "en": [
+        "I gave the streets a bit of slapstick. A shove can make a citizen stagger, and a car bump can send one tumbling. They get back up on their own.",
+        "People nearby may stop, come over and pull out their phones."
+      ],
+      "zh-Hans": [
+        "我给街头加了点闹剧。推一下会让市民踉跄，碰到车也可能摔一跤。他们过一会儿就会自己爬起来。",
+        "附近的人有时会停下脚步，围过来拿出手机拍。"
+      ],
+      "zh-Hant": [
+        "我給街頭加了點鬧劇。推一下會讓市民踉蹌，碰到車也可能摔一跤。他們過一會兒就會自己爬起來。",
+        "附近的人有時會停下腳步，圍過來拿出手機拍。"
+      ],
+      "es": [
+        "Un empujón hace tambalearse a los vecinos y un coche puede derribarlos. Al rato vuelven a ponerse de pie. A veces los curiosos se paran y sacan el móvil para grabar."
+      ],
+      "ja": [
+        "住民は押されるとよろけ、車にぶつかると転ぶこともあります。しばらくすると自力で立ち上がります。通行人が足を止めてスマートフォンで撮影することもあります。"
+      ],
+      "ko": [
+        "주민들은 밀리면 비틀거리고 차에 부딪히면 넘어지기도 해요. 잠시 후 혼자 일어나요. 근처 사람들이 걸음을 멈추고 휴대전화로 찍을 때도 있어요."
+      ],
+      "ru": [
+        "От толчка прохожий пошатнётся, а при столкновении с машиной может упасть. Через некоторое время он встанет сам. Иногда вокруг собираются зрители и снимают происшествие на телефон."
+      ],
+      "fr": [
+        "Une bousculade fait trébucher les habitants et une voiture peut les renverser. Ils se relèvent tout seuls après un moment. Les passants s’arrêtent parfois pour filmer la scène."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": {
+      "en": "A patch of land to call home",
+      "zh-Hans": "一块属于自己的住宅地",
+      "zh-Hant": "一塊屬於自己的住宅地",
+      "es": "Un terreno para tu casa",
+      "ja": "自分の家を建てる土地",
+      "ko": "내 집을 지을 땅",
+      "ru": "Участок для своего дома",
+      "fr": "Un terrain bien à vous"
+    },
+    "body": {
+      "en": [
+        "I opened the first home lots. Walk up to a for-sale board to see the lot and buy it, then make the yard your own with paths, plants or a fence.",
+        "I left the walk to the front door and the building pad clear. For now you can buy the land and work on the yard."
+      ],
+      "zh-Hans": [
+        "我开放了首批住宅地块。走到出售牌旁就能查看和购买，然后用小路、植物或围栏布置自己的院子。",
+        "我留出了通往前门的小路和盖房的位置。现在可以先买地，再慢慢布置院子。"
+      ],
+      "zh-Hant": [
+        "我開放了首批住宅地段。走到出售牌旁就能檢視和購買，然後用小路、植物或圍欄佈置自己的院子。",
+        "我留出了通往前門的小路和蓋房的位置。現在可以先買地，再慢慢佈置院子。"
+      ],
+      "es": [
+        "Ya se venden los primeros solares. Acércate al cartel para ver y comprar uno. Puedes decorar el jardín con senderos, plantas y vallas. Hemos dejado sitio para la casa y el acceso a la puerta."
+      ],
+      "ja": [
+        "最初の住宅用地を売り出しました。売地の看板で確認して購入し、小道や植木、柵で庭を整えられます。家を建てる場所と玄関への通路は空けてあります。"
+      ],
+      "ko": [
+        "첫 주택 용지를 공개했어요. 판매 표지판에서 땅을 살펴보고 구입한 뒤 길과 식물, 울타리로 정원을 꾸미세요. 현관으로 가는 길과 집터는 비워 뒀어요."
+      ],
+      "ru": [
+        "В продаже появились первые участки. Подойдите к табличке, осмотрите и купите землю. Можно разбить дорожки, поставить забор и посадить растения. Место под дом и проход к двери уже оставлены."
+      ],
+      "fr": [
+        "Approchez-vous d’un panneau de vente pour examiner et acheter l’une des premières parcelles. Aménagez le jardin avec des allées, des plantes et une clôture. Nous avons réservé la place de la maison et du chemin d’accès."
+      ]
+    },
+    "tags": [
+      "buildings",
+      "interactions",
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": {
+      "en": "The phone app build",
+      "zh-Hans": "手机版应用准备好了",
+      "zh-Hant": "手機版應用準備好了",
+      "es": "La aplicación móvil a prueba",
+      "ja": "スマートフォン版の試作",
+      "ko": "모바일 앱 첫 시험",
+      "ru": "Первые испытания мобильной версии",
+      "fr": "Premiers essais sur téléphone"
+    },
+    "body": {
+      "en": [
+        "I put together phone app builds for internal testing. They play sideways and use the same city and account as the browser game.",
+        "I set the controls away from the edges of the screen and added a Retry screen for when the connection drops."
+      ],
+      "zh-Hans": [
+        "我准备了供内部测试的手机版应用。横着拿手机就能玩，用的还是网页版的城市和账号。",
+        "我把按钮往屏幕里挪了挪，避开边缘。网络断开时，也可以在提示页上重试。"
+      ],
+      "zh-Hant": [
+        "我準備了供內部測試的手機版應用。橫著拿手機就能玩，用的還是網頁版的城市和帳號。",
+        "我把按鈕往螢幕裡挪了挪，避開邊緣。網路斷開時，也可以在提示頁上重試。"
+      ],
+      "es": [
+        "Preparamos una versión interna para jugar en horizontal con la misma ciudad y la misma cuenta que en la web. Alejamos los botones de los bordes y añadimos una opción para volver a conectar."
+      ],
+      "ja": [
+        "内部テスト用のアプリを用意しました。横向きで遊べて、街もアカウントもブラウザー版と共通です。ボタンを画面の端から離し、接続が切れたときの再試行画面も設けました。"
+      ],
+      "ko": [
+        "내부 시험용 앱을 준비했어요. 가로 화면에서 웹과 같은 도시와 계정으로 플레이해요. 버튼을 가장자리에서 조금 안쪽으로 옮겼고 연결이 끊기면 다시 시도할 수 있어요."
+      ],
+      "ru": [
+        "Собрали приложение для внутренних испытаний. Играйте горизонтально в том же городе и с тем же аккаунтом, что в браузере. Кнопки сдвинули от краёв экрана. При обрыве связи можно повторить подключение."
+      ],
+      "fr": [
+        "La version mobile de test se joue à l’horizontale, avec la même ville et le même compte que sur le site. Les boutons sont plus éloignés des bords et un écran permet de réessayer en cas de coupure."
+      ]
+    },
+    "tags": [
+      "ui",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": {
+      "en": "Account settings and chat safety",
+      "zh-Hans": "账号设置和聊天安全",
+      "zh-Hant": "帳號設定和聊天安全",
+      "es": "Ajustes y seguridad en el chat",
+      "ja": "アカウント設定とチャットの安全対策",
+      "ko": "계정 설정과 안전한 채팅",
+      "ru": "Настройки аккаунта и безопасность чата",
+      "fr": "Compte et sécurité des discussions"
+    },
+    "body": {
+      "en": [
+        "I made names in chat clickable. Tap a name to open a player card, where you can block or report them. You can also delete your account from Settings in the game."
+      ],
+      "zh-Hans": [
+        "我把聊天里的名字做成了可以点的。点开玩家名片，就能屏蔽或举报。想删除账号，也可以直接在游戏里打开设置操作。"
+      ],
+      "zh-Hant": [
+        "我把聊天裡的名字做成了可以點的。點開玩家名片，就能封鎖或檢舉。想刪除帳號，也可以直接在遊戲裡開啟設定操作。"
+      ],
+      "es": [
+        "Toca un nombre del chat para abrir la ficha y bloquear o denunciar a esa persona. También puedes eliminar tu cuenta desde los ajustes del juego."
+      ],
+      "ja": [
+        "チャットで名前をタップするとプロフィールが開き、ブロックや通報ができます。アカウントはゲーム内の設定から削除できます。"
+      ],
+      "ko": [
+        "채팅에서 이름을 누르면 프로필이 열려 상대를 차단하거나 신고할 수 있어요. 계정 삭제는 게임 설정에서 할 수 있어요."
+      ],
+      "ru": [
+        "Нажмите на имя в чате, чтобы открыть карточку игрока, заблокировать его или пожаловаться. Удалить аккаунт можно прямо в настройках игры."
+      ],
+      "fr": [
+        "Touchez un nom dans la discussion pour ouvrir une fiche et bloquer ou signaler la personne. Les paramètres du jeu permettent aussi de supprimer votre compte."
+      ]
+    },
+    "tags": [
+      "ui",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": {
+      "en": "One tile, more than one winner",
+      "zh-Hans": "一张牌，多家胡",
+      "zh-Hant": "一張牌，多家胡",
+      "es": "Una ficha, varias victorias",
+      "ja": "一枚の牌で複数の和了",
+      "ko": "한 패로 여러 명이 승리해요",
+      "ru": "Одна кость и несколько победителей",
+      "fr": "Une tuile pour plusieurs victoires"
+    },
+    "body": {
+      "en": [
+        "I fixed how the table shows a winning tile. A robbed kong passes the tile to the winning hand. In Sichuan rules, several players can still win on one discard, and the table shows the shared tile in each winning hand."
+      ],
+      "zh-Hans": [
+        "我修了牌桌上胡牌时的牌面显示。抢杠时，那张牌会进胡牌玩家的手牌。四川麻将仍然可以一炮多响，每家的胡牌牌面都会显示大家共用的那张牌。"
+      ],
+      "zh-Hant": [
+        "我修了牌桌上胡牌時的牌面顯示。搶槓時，那張牌會進胡牌玩家的手牌。四川麻將仍然可以一炮多響，每家的胡牌牌面都會顯示大家共用的那張牌。"
+      ],
+      "es": [
+        "Al robar un kong, la ficha ganadora aparece en la mano correcta. En el mahjong de Sichuan, si varias personas ganan con la misma ficha, todas la ven en su mano final."
+      ],
+      "ja": [
+        "槍槓の和了牌が正しく手牌に入るようにしました。四川麻雀で複数の人が同じ牌で上がった場合も、それぞれの和了画面にその牌が並びます。"
+      ],
+      "ko": [
+        "창깡으로 이겼을 때 해당 패가 승자의 손패에 들어가도록 고쳤어요. 쓰촨 마작에서 여러 명이 같은 패로 이기면 각자의 완성된 손패에 그 패가 보여요."
+      ],
+      "ru": [
+        "При перехвате кона выигрышная кость теперь попадает в руку победителя. В сычуаньском маджонге одну кость могут использовать несколько победителей. Она отображается у каждого из них."
+      ],
+      "fr": [
+        "Après le vol d’un kong, la tuile rejoint bien la main gagnante. Au mah-jong du Sichuan, plusieurs joueurs peuvent gagner sur la même tuile. Chacun la voit dans son jeu final."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": {
+      "en": "Tidying up the curb",
+      "zh-Hans": "整理路边",
+      "zh-Hant": "整理路邊",
+      "es": "Acertar con las aceras",
+      "ja": "歩道の整理",
+      "ko": "길가 정리",
+      "ru": "Порядок на обочине",
+      "fr": "Des trottoirs mieux rangés"
+    },
+    "body": {
+      "en": [
+        "I spaced out bins, hydrants and meters and cleaned up the short bits of road that stopped just past an intersection. I also separated the drive-through roofs and signs so they sit on their own buildings.",
+        "Storefront lettering stays in English as you walk around the city."
+      ],
+      "zh-Hans": [
+        "我把垃圾桶、消防栓和停车计时器拉开了一些，也修了路口边那些刚伸出去就断掉的短路。",
+        "我还把得来速各处的屋顶和招牌分开，让它们各自待在该在的建筑上。逛街时看到的店面招牌都用英文。"
+      ],
+      "zh-Hant": [
+        "我把垃圾桶、消防栓和停車計時器拉開了一些，也修了路口邊那些剛伸出去就斷掉的短路。",
+        "我還把得來速各處的屋頂和招牌分開，讓它們各自待在該在的建築上。逛街時看到的店面招牌都用英文。"
+      ],
+      "es": [
+        "Separamos papeleras, hidrantes y parquímetros y corregimos los tramos de calle que acababan en seco. Cada local con servicio al coche recuperó su tejado y su letrero. Los rótulos de las tiendas están en inglés."
+      ],
+      "ja": [
+        "ごみ箱、消火栓、パーキングメーターの間隔を広げ、交差点のすぐ先で途切れる道を修正しました。ドライブスルーの屋根と看板も正しい建物に合わせました。店の看板は英語です。"
+      ],
+      "ko": [
+        "쓰레기통, 소화전, 주차 요금기의 간격을 넓히고 교차로 옆에서 갑자기 끊기던 도로를 고쳤어요. 차량 주문 매장의 지붕과 간판도 제자리에 놓았어요. 상점 간판은 영어로 표시돼요."
+      ],
+      "ru": [
+        "Мы раздвинули урны, гидранты и паркоматы и убрали обрывки дороги у перекрёстков. Крыши и вывески обслуживания автомобилистов вернули на нужные здания. Надписи на магазинах выполнены на английском."
+      ],
+      "fr": [
+        "Nous avons espacé poubelles, bornes d’incendie et horodateurs et corrigé les petits bouts de rue sans issue. Les toits et les enseignes des services au volant sont sur le bon bâtiment. Les enseignes des boutiques sont en anglais."
+      ]
+    },
+    "tags": [
+      "world",
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "title": {
+      "en": "Signs you can read from either side",
+      "zh-Hans": "两面都能读的招牌",
+      "zh-Hant": "兩面都能讀的招牌",
+      "es": "Letreros legibles por ambos lados",
+      "ja": "裏からでも読める看板",
+      "ko": "양쪽에서 읽는 간판",
+      "ru": "Вывески читаются с обеих сторон",
+      "fr": "Enseignes lisibles des deux côtés"
+    },
+    "body": {
+      "en": [
+        "I fixed street signs that read backward from behind and filled in walls and floors on buildings in the distance. Openings in the parking garage now show the deck and its lights.",
+        "I also tidied shrub beds, made the fuel prompt easier to find and fixed where your character stands or sits at a few interaction spots."
+      ],
+      "zh-Hans": [
+        "我修了从背面看会反着念的街边招牌，也补上了远处建筑的墙面和楼层。现在从停车楼的开口看进去，能看到车位和灯。",
+        "我还整理了灌木花坛，让加油提示更好找，并修了几个互动点的站位和坐姿。"
+      ],
+      "zh-Hant": [
+        "我修了從背面看會反著唸的街邊招牌，也補上了遠處建築的牆面和樓層。現在從停車樓的開口看進去，能看到車位和燈。",
+        "我還整理了灌木花壇，讓加油提示更好找，並修了幾個互動點的站位和坐姿。"
+      ],
+      "es": [
+        "Corregimos los carteles invertidos y completamos plantas y paredes a lo lejos. Desde la calle se ven las plazas y luces del aparcamiento. Ajustamos los arbustos, el aviso para repostar y las posturas al sentarse o interactuar."
+      ],
+      "ja": [
+        "裏側で文字が反転する問題を直し、遠景の壁や階を追加しました。立体駐車場の中には区画と照明が見えます。植え込みを整え、給油案内や操作時の立ち位置、座り方も見直しました。"
+      ],
+      "ko": [
+        "뒤에서 글자가 거꾸로 보이던 간판을 고치고 먼 건물의 벽과 층을 채웠어요. 주차 건물 안의 주차 칸과 조명도 보여요. 화단을 정리하고 주유 안내와 상호작용할 때 서거나 앉는 자세도 손봤어요."
+      ],
+      "ru": [
+        "Исправили зеркальные надписи, добавили стены и этажи дальним зданиям. Сквозь проёмы парковки видны места и фонари. Привели в порядок кусты, подсказку у заправки и позы персонажей при взаимодействии с предметами."
+      ],
+      "fr": [
+        "Les panneaux ne sont plus inversés au dos. Les façades et les étages lointains sont complets. On distingue les places et les lampes du parking. Nous avons revu les massifs, l’indication pour faire le plein et plusieurs postures assises ou debout."
+      ]
+    },
+    "tags": [
+      "world",
+      "buildings",
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": {
+      "en": "Wheels that turn on their own axles",
+      "zh-Hans": "车轮绕着轮轴转",
+      "zh-Hant": "車輪繞著輪軸轉",
+      "es": "Cada rueda sobre su eje",
+      "ja": "車軸に沿って回るタイヤ",
+      "ko": "차축에 맞춰 구르는 바퀴",
+      "ru": "Колёса точно на осях",
+      "fr": "Des roues bien dans l’axe"
+    },
+    "body": {
+      "en": [
+        "I rebuilt the wheels around their axles so they roll in place and clear the wheel arches. The front wheels also steer more steadily as you watch another driver turn."
+      ],
+      "zh-Hans": [
+        "我按轮轴重新做了车轮，让它们滚起来不偏，也不会蹭到轮拱。看别人的车拐弯时，前轮也转得更稳了。"
+      ],
+      "zh-Hant": [
+        "我按輪軸重新做了車輪，讓它們滾起來不偏，也不會蹭到輪拱。看別人的車拐彎時，前輪也轉得更穩了。"
+      ],
+      "es": [
+        "Rehicimos los ejes para que las ruedas giren sin desviarse ni rozar los pasos de rueda. Las ruedas delanteras de los demás coches también giran con más suavidad."
+      ],
+      "ja": [
+        "タイヤの回転軸を調整し、ぶれたり車体に擦れたりしないようにしました。他の車が曲がるときの前輪の動きも安定しました。"
+      ],
+      "ko": [
+        "바퀴가 흔들리거나 차체에 닿지 않도록 회전축을 조정했어요. 다른 차가 커브를 돌 때 앞바퀴도 더 안정적으로 움직여요."
+      ],
+      "ru": [
+        "Мы поправили оси вращения. Колёса больше не вихляют и не цепляют арки. Передние колёса машин других игроков тоже плавнее поворачиваются."
+      ],
+      "fr": [
+        "Les roues tournent autour de leur axe sans dévier ni frotter contre les passages de roue. Les roues avant des autres voitures suivent mieux les virages."
+      ]
+    },
+    "tags": [
+      "world",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": {
+      "en": "From the pump to the beach",
+      "zh-Hans": "从加油机到沙滩",
+      "zh-Hant": "從加油機到沙灘",
+      "es": "Del surtidor a la playa",
+      "ja": "給油機からビーチまで",
+      "ko": "주유기에서 해변까지",
+      "ru": "От бензоколонки до пляжа",
+      "fr": "De la pompe à la plage"
+    },
+    "body": {
+      "en": [
+        "I moved refueling to the pump and tidied the service lots, lawns and parking garage. I fixed patches of beach sand, the seat by the skate area and how rain shows up on the pond."
+      ],
+      "zh-Hans": [
+        "我把加油移到了加油机旁，也整理了汽车服务区、草坪和停车楼。我还修了几处沙滩的沙地、滑板区边的座位，以及雨落在池塘上的效果。"
+      ],
+      "zh-Hant": [
+        "我把加油移到了加油機旁，也整理了汽車服務區、草坪和停車樓。我還修了幾處沙灘的沙地、滑板區邊的座位，以及雨落在池塘上的效果。"
+      ],
+      "es": [
+        "Ahora se reposta junto al surtidor. Retocamos las zonas de servicio, el césped y el aparcamiento, además de la arena, los asientos junto a la pista de patinaje y la lluvia sobre el estanque."
+      ],
+      "ja": [
+        "給油機のそばで燃料を補給できるようにしました。車のサービスエリア、芝生、立体駐車場、砂浜、スケート場脇の席、池に落ちる雨も調整しました。"
+      ],
+      "ko": [
+        "주유기 옆에서 기름을 넣도록 바꿨어요. 차량 서비스 구역, 잔디밭, 주차 건물과 해변 모래, 스케이트장 옆 좌석, 연못 위 빗방울도 손봤어요."
+      ],
+      "ru": [
+        "Заправляйтесь рядом с колонкой. Мы доработали зону обслуживания машин, газоны, парковку, песок на пляже, сиденья у скейт-парка и капли дождя на пруду."
+      ],
+      "fr": [
+        "On fait le plein à la pompe. Nous avons revu les aires de service, les pelouses, le parking, le sable de la plage, les sièges près de la piste de glisse et la pluie sur l’étang."
+      ]
+    },
+    "tags": [
+      "world",
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": {
+      "en": "Easing into a walk",
+      "zh-Hans": "起步和停步都顺了一点",
+      "zh-Hant": "起步和停步都順了一點",
+      "es": "Primeros pasos más suaves",
+      "ja": "歩き始めと止まり際",
+      "ko": "부드러운 첫걸음",
+      "ru": "Плавный шаг",
+      "fr": "Une démarche plus souple"
+    },
+    "body": {
+      "en": [
+        "I softened the way your character sets off, stops and turns. Steps follow the ground you cover, and more of the street can load a bit at a time as you move."
+      ],
+      "zh-Hans": [
+        "我把角色起步、停下和转身的动作调得柔和了一点。步子会跟着实际走过的距离调整，沿路的街景也可以分批加载。"
+      ],
+      "zh-Hant": [
+        "我把角色起步、停下和轉身的動作調得柔和了一點。步子會跟著實際走過的距離調整，沿路的街景也可以分批載入。"
+      ],
+      "es": [
+        "Suavizamos el inicio de la marcha, las paradas y los giros. La zancada sigue la distancia recorrida y el paisaje se carga por tramos."
+      ],
+      "ja": [
+        "一歩目、停止、方向転換を滑らかにしました。歩幅が移動距離に合うようになり、沿道の景色も少しずつ読み込めます。"
+      ],
+      "ko": [
+        "걷기 시작하거나 멈추고 방향을 돌리는 동작을 다듬었어요. 실제 이동 거리에 맞춰 보폭이 바뀌고 거리 풍경도 나눠서 불러와요."
+      ],
+      "ru": [
+        "Начало ходьбы, остановки и повороты стали мягче. Длина шага соответствует пройденному расстоянию, а улицы загружаются по частям."
+      ],
+      "fr": [
+        "Les départs, les arrêts et les changements de direction sont plus doux. Les pas suivent la distance parcourue et les décors se chargent par portions."
+      ]
+    },
+    "tags": [
+      "characters",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": {
+      "en": "Parked cars along the curb",
+      "zh-Hans": "停在路边的车",
+      "zh-Hant": "停在路邊的車",
+      "es": "Aparcar en la calle",
+      "ja": "縁石に沿った駐車",
+      "ko": "길가에 세운 차들",
+      "ru": "Парковка у тротуара",
+      "fr": "Stationnement le long du trottoir"
+    },
+    "body": {
+      "en": [
+        "I turned the parked cars along the shopping street so they line up with the curb."
+      ],
+      "zh-Hans": [
+        "我把购物街路边的停车方向调了调，让车身沿着路沿停放。"
+      ],
+      "zh-Hant": [
+        "我把購物街路邊的停車方向調了調，讓車身沿著路沿停放。"
+      ],
+      "es": [
+        "En la calle comercial los coches aparcados siguen la línea del bordillo."
+      ],
+      "ja": [
+        "商店街に停まる車の向きを調整し、縁石と平行に並ぶようにしました。"
+      ],
+      "ko": [
+        "상점가에 주차된 자동차들이 연석과 나란히 서도록 방향을 맞췄어요."
+      ],
+      "ru": [
+        "Машины на торговой улице теперь стоят вдоль бордюра."
+      ],
+      "fr": [
+        "Les voitures garées dans la rue commerçante sont désormais parallèles au trottoir."
+      ]
+    },
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": {
+      "en": "Mahjong from your own seat",
+      "zh-Hans": "坐在自己的位子上打麻将",
+      "zh-Hant": "坐在自己的位子上打麻將",
+      "es": "Mahjong desde tu asiento",
+      "ja": "自分の席から見る麻雀卓",
+      "ko": "내 자리에서 보는 마작판",
+      "ru": "Маджонг со своего места",
+      "fr": "Le mah-jong depuis votre place"
+    },
+    "body": {
+      "en": [
+        "The mahjong screen at Four Corners is now the table itself, seen from your seat. Your hand runs along the bottom in big tiles, the three other players sit around the felt with their faces and names, and everyone’s discards lie in front of them where you’d expect.",
+        "When it’s your turn, pick a tile and a Discard bubble pops up. When someone throws a tile you can take, Pong, Kong, Chow, Win and Pass appear as round bubbles in the middle of the table with their own countdown.",
+        "Table settings, tea and both rule sheets moved into a drawer behind the menu button, so the table stays clear. It works the same for Hong Kong and Sichuan rules, on a computer or a phone held sideways."
+      ],
+      "zh-Hans": [
+        "Four Corners 的麻将界面现在就是牌桌本身，从你的座位看出去。你的手牌以大牌排在最下面，另外三家带着头像和名字围坐在牌桌旁，每家打出的牌就摆在各自面前。",
+        "轮到你时，选一张牌，就会弹出“打出”气泡。别人打出你能要的牌时，碰、杠、吃、胡、过会以圆形气泡出现在牌桌中央，并带有自己的倒计时。",
+        "牌桌设置、茶水和两份规则说明收进了菜单按钮后面的抽屉，桌面更干净。港式和四川麻将都适用，电脑和横屏手机都能玩。"
+      ],
+      "zh-Hant": [
+        "Four Corners 的麻將介面現在就是牌桌本身，從你的座位看出去。你的手牌以大牌排在最下面，另外三家帶著頭像和名字圍坐在牌桌旁，每家打出的牌就擺在各自面前。",
+        "輪到你時，選一張牌，就會彈出“打出”氣泡。別人打出你能要的牌時，碰、槓、吃、胡、過會以圓形氣泡出現在牌桌中央，並帶有自己的倒計時。",
+        "牌桌設定、茶水和兩份規則說明收進了選單按鈕後面的抽屜，桌面更乾淨。港式和四川麻將都適用，電腦和橫屏手機都能玩。"
+      ],
+      "es": [
+        "En Four Corners ves tus fichas en grande abajo y a los demás jugadores con sus nombres, retratos y descartes. Al seleccionar una ficha aparece la opción de descartarla. Si puedes responder a una jugada, verás las opciones de reclamar, completar una serie o grupo, ganar o pasar, con su cuenta atrás. Los ajustes, el té y ambos reglamentos están en el menú. Sirve para las variantes de Hong Kong y Sichuan en ordenador o móvil horizontal."
+      ],
+      "ja": [
+        "Four Corners では手前に大きな手牌、周りに三人の顔と名前、各自の前に捨て牌が並びます。自分の番に牌を選ぶと打牌ボタンが現れます。相手の牌に対してはポン、カン、チー、ロン、見送りを中央の制限時間付きボタンで選択。設定、お茶、ルール説明はメニューにまとめました。香港式と四川式の両方に対応し、パソコンと横向きのスマートフォンで遊べます。"
+      ],
+      "ko": [
+        "Four Corners에서는 내 손패가 아래에 크게 보이고 다른 세 사람의 얼굴, 이름과 버린 패가 각 자리 앞에 놓여요. 내 차례에 패를 고르면 버리기 버튼이 나타나요. 다른 사람의 패를 받을 수 있으면 가운데에서 펑, 깡, 치, 화료, 넘기기를 제한 시간 안에 선택해요. 설정과 차, 두 가지 규칙은 메뉴에 넣었어요. 컴퓨터와 가로 화면 휴대전화에서 홍콩식과 쓰촨식 모두 즐길 수 있어요."
+      ],
+      "ru": [
+        "В Four Corners внизу видны ваши крупные кости, вокруг — имена, портреты и сбросы трёх соперников. В свой ход выберите кость для сброса. Если можно ответить, в центре появляются кнопки комбинаций, победы или пропуска с таймером. Настройки, чай и правила обеих разновидностей спрятаны в меню. Гонконгский и сычуаньский маджонг доступны на компьютере и на телефоне в горизонтальном режиме."
+      ],
+      "fr": [
+        "À Four Corners, vos tuiles occupent le bas de l’écran. Chaque adversaire a son portrait, son nom et ses défausses devant lui. Choisissez une tuile pour voir la commande de défausse. Si vous pouvez réagir, les choix de combinaison, victoire ou passe s’affichent au centre avec un compte à rebours. Le thé, les réglages et les deux règles sont dans le menu. Les variantes de Hong Kong et du Sichuan sont disponibles sur ordinateur et téléphone horizontal."
+      ]
+    },
+    "tags": [
+      "ui",
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": {
+      "en": "A fairer stock market",
+      "zh-Hans": "更公平的股市",
+      "zh-Hant": "更公平的股市",
+      "es": "Una bolsa más equilibrada",
+      "ja": "株式市場の調整",
+      "ko": "균형을 찾은 주식 시장",
+      "ru": "Более честная биржа",
+      "fr": "Une bourse plus équilibrée"
+    },
+    "body": {
+      "en": [
+        "Investing had become a sure thing: news about a company was good more often than bad, and each piece of good news moved the price a lot, so nearly anything you held for a few days went up.",
+        "Now news is as likely to be bad as good, and its size fits the company: the index fund barely moves on a headline, single shares move more, and LA Coin swings hardest. Shares also move together when the whole market has a good or a bad day, so buying a bit of everything no longer removes the risk.",
+        "The index fund still pays more than the bank on average, but you can lose money in any week. Savings in the bank still earn steady interest with no risk."
+      ],
+      "zh-Hans": [
+        "之前投资几乎稳赚：公司的新闻利好多于利空，每条利好又会把股价推高一大截，所以不管买什么，拿几天几乎都会涨。",
+        "现在新闻好坏各半，幅度也和公司相称：指数基金几乎不受单条新闻影响，个股波动更大，LA Coin起伏最剧烈。大盘走强或走弱时，各支股票会一起涨跌，所以每样买一点也分散不掉风险。",
+        "指数基金的平均收益仍然高于银行，但任何一周都有可能亏钱。银行存款依旧稳稳生息，没有风险。"
+      ],
+      "zh-Hant": [
+        "之前投資幾乎穩賺：公司的新聞利好多於利空，每條利好又會把股價推高一大截，所以不管買什麼，拿幾天幾乎都會漲。",
+        "現在新聞好壞各半，幅度也和公司相稱：指數基金幾乎不受單條新聞影響，個股波動更大，LA Coin起伏最劇烈。大盤走強或走弱時，各支股票會一起漲跌，所以每樣買一點也分散不掉風險。",
+        "指數基金的平均收益仍然高於銀行，但任何一週都有可能虧錢。銀行存款依舊穩穩生息，沒有風險。"
+      ],
+      "es": [
+        "Antes casi cualquier inversión subía porque abundaban las buenas noticias. Ahora hay tantas noticias favorables como desfavorables. Afectan poco a los fondos indexados, más a las acciones y mucho a LA Coin. Los movimientos generales del mercado también afectan a carteras diversificadas. Los fondos siguen rindiendo más de media que los depósitos, pero pueden perder en cualquier semana. El banco sigue pagando intereses sin riesgo dentro del juego."
+      ],
+      "ja": [
+        "以前は好材料が多く、ほとんどの銘柄で利益が出ました。今は良いニュースと悪いニュースが半々です。影響は指数連動型ファンドで小さく、個別株で大きく、LA Coin で最大になります。市場全体の動きは分散投資でも避けられません。ファンドの平均収益は預金より高い一方、損失の出る週もあります。ゲーム内の預金は引き続き安全に利息を得られます。"
+      ],
+      "ko": [
+        "예전에는 좋은 소식이 많아 거의 모든 종목이 올랐어요. 이제 호재와 악재가 반반이에요. 지수 펀드는 뉴스의 영향이 작고 개별 주식은 더 크며 LA Coin의 변동 폭이 가장 커요. 시장 전체가 움직이면 분산해도 위험은 남아요. 지수 펀드의 평균 수익은 예금보다 높지만 주간 손실도 가능해요. 게임 안의 은행 예금에는 위험 없이 이자가 붙어요."
+      ],
+      "ru": [
+        "Раньше хорошие новости почти всегда толкали цены вверх. Теперь хорошие и плохие новости равновероятны. Меньше всего они затрагивают индексные фонды, сильнее — акции, а больше всего — LA Coin. Общие движения рынка влияют даже на разнообразный портфель. В среднем фонды доходнее вклада, но убыточная неделя возможна. В игровом банке проценты начисляются без риска."
+      ],
+      "fr": [
+        "Auparavant, les nouvelles positives faisaient monter presque tous les cours. Les bonnes et mauvaises nouvelles sont désormais aussi fréquentes. Leur effet est faible sur les fonds indiciels, plus marqué sur les actions et maximal sur LA Coin. Même un portefeuille diversifié suit les mouvements du marché. Les fonds rapportent davantage en moyenne que la banque mais peuvent perdre sur une semaine. Les dépôts du jeu rapportent toujours des intérêts sans risque."
+      ]
+    },
+    "tags": [
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": {
+      "en": "Account sign-in and a short film",
+      "zh-Hans": "账号登录和一支短片",
+      "zh-Hant": "帳號登入和一支短片",
+      "es": "Acceso a la cuenta y un corto",
+      "ja": "ログインと短編映像",
+      "ko": "계정 로그인과 단편 영상",
+      "ru": "Вход в аккаунт и короткий фильм",
+      "fr": "Connexion et court métrage"
+    },
+    "body": {
+      "en": [
+        "We added a third-party sign-in option for reservations and accounts.",
+        "The website has a privacy policy and terms of service, linked from the bottom of every page.",
+        "There’s also a new 20-second animated short on the home page, Starlit Rooftop Party: two friends, string lights and a shooting star over the LA coast."
+      ],
+      "zh-Hans": [
+        "我们为预约和登录添加了第三方账号选项。",
+        "官网新增了隐私政策和服务条款，每个页面底部都有链接。",
+        "首页还多了一支 20 秒的动画短片《星光天台派对》：两个朋友、一串小灯，还有划过洛杉矶海岸的一颗流星。"
+      ],
+      "zh-Hant": [
+        "我們為預約和登入新增了第三方帳號選項。",
+        "官網新增了隱私政策和服務條款，每個頁面底部都有連結。",
+        "首頁還多了一支 20 秒的動畫短片《星光天台派對》：兩個朋友、一串小燈，還有劃過洛杉磯海岸的一顆流星。"
+      ],
+      "es": [
+        "Añadimos el registro y el acceso con una cuenta externa y enlaces a la política de privacidad y a las condiciones en cada página. El corto de 20 segundos de la portada mostraba a dos amigos, una guirnalda y una estrella fugaz sobre la costa de Los Ángeles."
+      ],
+      "ja": [
+        "外部アカウントでの事前登録とログインを追加し、各ページの下部に規約とプライバシーポリシーを掲載しました。トップの20秒の短編には友達二人、飾り電球、ロサンゼルスの海岸を横切る流れ星が登場しました。"
+      ],
+      "ko": [
+        "외부 계정으로 사전 등록과 로그인을 할 수 있게 하고 모든 페이지 하단에 개인정보 처리방침과 이용약관을 연결했어요. 홈페이지의 20초 단편에는 두 친구와 꼬마전구, 로스앤젤레스 해안 위 별똥별이 등장했어요."
+      ],
+      "ru": [
+        "Мы добавили регистрацию и вход через сторонний аккаунт, а внизу страниц разместили ссылки на условия и политику конфиденциальности. В двадцатисекундном фильме на главной были два друга, гирлянда и падающая звезда над побережьем Лос-Анджелеса."
+      ],
+      "fr": [
+        "La préinscription et la connexion acceptent un compte externe. Le pied de page donne accès aux conditions et à la confidentialité. Le film de 20 secondes de la page d’accueil réunissait deux amis, une guirlande et une étoile filante sur la côte de Los Angeles."
+      ]
+    },
+    "tags": [
+      "systems",
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": {
+      "en": "A new logo",
+      "zh-Hans": "全新标志",
+      "zh-Hant": "全新標誌",
+      "es": "Un nuevo emblema",
+      "ja": "新しいロゴ",
+      "ko": "새로운 로고",
+      "ru": "Новая эмблема",
+      "fr": "Un nouvel emblème"
+    },
+    "body": {
+      "en": [
+        "LetsMeetVerse has a new logo: puffy pink, sky-blue and butter-yellow letters with a little heart speech bubble on top.",
+        "You’ll find it on the sign-in screen, in the character creator, on this website and its banner, and on the app icons for your phone’s home screen and the desktop app (the small icons carry just the heart bubble, so it stays clear)."
+      ],
+      "zh-Hans": [
+        "LetsMeetVerse 换上了全新的标志：圆滚滚的粉色、天蓝和奶油黄字母，头顶还有一个装着爱心的对话框。",
+        "登录页、创建角色页、这个网站和首页横幅，还有手机桌面图标和电脑版的程序图标都换成了新标志（小图标只用爱心对话框，缩小了也看得清）。"
+      ],
+      "zh-Hant": [
+        "LetsMeetVerse 換上了全新的標誌：圓滾滾的粉色、天藍和奶油黃字母，頭頂還有一個裝著愛心的對話方塊。",
+        "登入頁、建立角色頁、這個網站和首頁橫幅，還有手機桌面圖示和電腦版的程式圖示都換成了新標誌（小圖示只用愛心對話方塊，縮小了也看得清）。"
+      ],
+      "es": [
+        "LetsMeetVerse estrenó letras redondeadas en rosa, azul y amarillo crema con un corazón dentro de un bocadillo. Llegó al inicio de sesión, la creación de personajes, la web y los iconos de ordenador y móvil. En pequeño solo aparece el bocadillo."
+      ],
+      "ja": [
+        "LetsMeetVerse のロゴをピンク、水色、クリーム色の丸い文字とハートの吹き出しに変更しました。ログイン、キャラクター作成、公式サイト、アプリに反映し、小さなアイコンには吹き出しだけを使いました。"
+      ],
+      "ko": [
+        "LetsMeetVerse에 분홍색, 하늘색, 크림색의 둥근 글자와 하트 말풍선을 넣었어요. 로그인, 캐릭터 만들기, 웹사이트와 앱에 적용하고 작은 아이콘에는 하트 말풍선만 남겼어요."
+      ],
+      "ru": [
+        "У LetsMeetVerse появились округлые розовые, голубые и кремовые буквы с сердечком в облачке. Эмблема появилась при входе, создании персонажа, на сайте и значках приложений. На маленьких значках осталось только облачко."
+      ],
+      "fr": [
+        "Les lettres rondes de LetsMeetVerse se parent de rose, de bleu ciel et de jaune crème, sous une bulle ornée d’un cœur. Le dessin apparaît sur les écrans de connexion et de création, sur le site et dans les applications. Les petites icônes gardent juste la bulle."
+      ]
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": {
+      "en": "Pre-registration is open",
+      "zh-Hans": "开放预约",
+      "zh-Hant": "開放預約",
+      "es": "Abrimos el prerregistro",
+      "ja": "事前登録を開始",
+      "ko": "사전 등록 시작",
+      "ru": "Открыта предварительная регистрация",
+      "fr": "Ouverture des préinscriptions"
+    },
+    "body": {
+      "en": [
+        "You can now pre-register right here on the website: leave your email, and you’ll be the first to know when more of LA opens its doors. We only email you about LetsMeetVerse, and you can unsubscribe any time.",
+        "Third-party sign-in for reservations and the game is coming next."
+      ],
+      "zh-Hans": [
+        "现在可以直接在网站上预约了：留下邮箱，洛杉矶开放更多名额时你会第一个知道。我们只发 LetsMeetVerse 相关的邮件，随时可以退订。",
+        "接下来会增加第三方账号预约和登录功能。"
+      ],
+      "zh-Hant": [
+        "現在可以直接在網站上預約了：留下電子信箱，洛杉磯開放更多名額時你會第一個知道。我們只發 LetsMeetVerse 相關的郵件，隨時可以退訂。",
+        "接下來會增加第三方帳號預約和登入功能。"
+      ],
+      "es": [
+        "Deja tu correo para recibir un aviso cuando haya más plazas en Los Ángeles. Solo enviamos noticias de LetsMeetVerse y puedes darte de baja cuando quieras. El siguiente paso es admitir cuentas externas."
+      ],
+      "ja": [
+        "メールアドレスを登録すると、ロサンゼルスの参加枠が増えたときに通知します。連絡は LetsMeetVerse に関するものだけで、いつでも解除できます。次は外部アカウントに対応する予定です。"
+      ],
+      "ko": [
+        "사이트에 이메일을 남기면 로스앤젤레스의 참가 자리가 늘어날 때 알려 드려요. LetsMeetVerse 관련 소식만 보내며 언제든 구독을 취소할 수 있어요. 다음으로 외부 계정 등록과 로그인을 준비해요."
+      ],
+      "ru": [
+        "Оставьте почту на сайте, и мы сообщим, когда в Лос-Анджелесе появятся свободные места. Пишем только о LetsMeetVerse. Отписаться можно в любой момент. Далее планируем вход и регистрацию через сторонний аккаунт."
+      ],
+      "fr": [
+        "Laissez votre adresse sur le site pour être prévenu dès que des places se libèrent à Los Angeles. Les messages concernent uniquement LetsMeetVerse et vous pouvez vous désabonner. La connexion via un compte externe viendra ensuite."
+      ]
+    },
+    "tags": [
+      "systems",
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": {
+      "en": "Fixing the map: Ocean Avenue, the pier and the car lots",
+      "zh-Hans": "修地图：海洋大道、码头和停车场",
+      "zh-Hant": "修地圖：海洋大道、碼頭和停車場",
+      "es": "Ajustes en Ocean Avenue, el muelle y los aparcamientos",
+      "ja": "オーシャンアベニューと桟橋、駐車場の地図修正",
+      "ko": "오션 애비뉴와 부두, 주차장 지도 수정",
+      "ru": "Оушен-авеню, пирс и парковки",
+      "fr": "Ocean Avenue, la jetée et les parkings"
+    },
+    "body": {
+      "en": [
+        "Ocean Avenue sat on a 6-metre plateau, with steep paved slopes and little cliffs all around its edges. Now only the bluff-top park is raised, climbing up from the sand; the street, the café, Coastline Studios and the blocks behind them are back on level ground.",
+        "The pier’s deck and the carousel’s platform now meet, so there’s no strip of sea between them any more. Buildings also stop turning see-through when you stand at their door.",
+        "Gas stations, car washes, drive-thrus and public car parks used to sit in the far corner of a huge empty lot. They now stand right on their street, and the spare asphalt behind them has become a little green with shade trees."
+      ],
+      "zh-Hans": [
+        "海洋大道 以前整条街被抬高成 6 米的高台，四边都是很陡的铺砖斜坡和小断崖。现在只有海边的崖顶公园是高的，从沙滩一路坡上去；马路、咖啡店、Coastline Studios 和后面的街区都回到了平地。",
+        "码头甲板和旋转木马平台接上了，中间不再隔着一条海水。站在楼门口时，整栋楼也不会再变成半透明了。",
+        "加油站、洗车场、得来速和公共停车场以前缩在一大片空停车场的角落，现在都挪到了马路边，后面空出来的柏油地变成了种着树的小草地。"
+      ],
+      "zh-Hant": [
+        "海洋大道 以前整條街被抬高成 6 米的高臺，四邊都是很陡的鋪磚斜坡和小斷崖。現在只有海邊的崖頂公園是高的，從沙灘一路坡上去；馬路、咖啡館、Coastline Studios 和後面的街區都回到了平地。",
+        "碼頭甲板和旋轉木馬平臺接上了，中間不再隔著一條海水。站在樓門口時，整棟樓也不會再變成半透明瞭。",
+        "加油站、洗車場、得來速和公共停車場以前縮在一大片空停車場的角落，現在都挪到了馬路邊，後面空出來的柏油地變成了種著樹的小草地。"
+      ],
+      "es": [
+        "La avenida entera se alzaba seis metros entre rampas y cortes bruscos. Ahora solo sube el parque sobre el acantilado desde la playa. La calle, la cafetería, Coastline Studios y las manzanas de detrás vuelven al nivel del suelo. Conectamos el muelle y el carrusel y evitamos que los edificios se vuelvan transparentes al entrar. Los servicios para coches y el aparcamiento público dan a la calle. Detrás hay césped y árboles."
+      ],
+      "ja": [
+        "通り全体が6メートル高かったため、ビーチから崖上の公園にかけてだけ上り坂にしました。道路、カフェ、Coastline Studios と裏の街区は平地に戻りました。桟橋と回転木馬の床をつなぎ、入口で建物全体が透ける問題も修正しました。給油所や洗車場、ドライブスルー、公共駐車場を通り沿いに移し、奥に芝生と木を配置しました。"
+      ],
+      "ko": [
+        "도로 전체가 6미터 높이였던 지형을 고쳐 해변에서 절벽 공원까지만 경사지게 했어요. 도로와 카페, Coastline Studios와 뒤쪽 거리도 평지가 됐어요. 부두와 회전목마 바닥을 잇고 입구에서 건물이 투명해지던 문제를 고쳤어요. 주유소, 세차장, 차량 주문 매장과 공영 주차장을 도로 쪽에 붙이고 빈 곳에 잔디와 나무를 심었어요."
+      ],
+      "ru": [
+        "Раньше вся улица была поднята на шесть метров. Теперь подъём от пляжа ведёт только в парк на обрыве. Дорога, кафе, Coastline Studios и соседние кварталы снова на ровном месте. Мы соединили пирс с площадкой карусели и убрали прозрачность зданий у входа. Заправку, мойку, обслуживание автомобилистов и парковку придвинули к улице, а позади посадили траву и деревья."
+      ],
+      "fr": [
+        "Toute l’avenue était perchée six mètres trop haut. Seul le parc au-dessus de la plage reste en hauteur, avec une pente depuis le sable. La chaussée, le café, Coastline Studios et les rues voisines sont de niveau. Nous avons raccordé le manège au ponton et corrigé les immeubles transparents à l’entrée. Station-service, lavage, service au volant et parking donnent sur la rue. Derrière eux poussent des arbres sur le gazon."
+      ]
+    },
+    "tags": [
+      "world",
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": {
+      "en": "Hop, and Sichuan mahjong at Four Corners",
+      "zh-Hans": "可以跳了，Four Corners 麻将馆加入四川麻将",
+      "zh-Hant": "可以跳了，Four Corners 麻將館加入四川麻將",
+      "es": "Saltos y mahjong de Sichuan",
+      "ja": "ジャンプと四川麻雀",
+      "ko": "점프와 쓰촨 마작",
+      "ru": "Прыжки и сычуаньский маджонг",
+      "fr": "Un petit saut et le mah-jong du Sichuan"
+    },
+    "body": {
+      "en": [
+        "Press Space or the jump button to hop. Everyone nearby sees it, so you can wave hello with a little bounce.",
+        "Four Corners Mahjong Club now has Sichuan tables (blood battle to the end): 108 tiles, swap three tiles, pick a suit to give up, and play keeps going after the first player wins until three have won or the wall runs out. Hong Kong style tables are still there."
+      ],
+      "zh-Hans": [
+        "按空格键或跳跃按钮就能跳一下，附近的人都看得到，打招呼的时候可以蹦一蹦。",
+        "Four Corners 麻将馆新开了四川麻将桌（血战到底）：108 张牌、换三张、定缺，有人胡了还会接着打，直到三家胡牌或者牌摸完。港式麻将桌也都还在。"
+      ],
+      "zh-Hant": [
+        "按空格鍵或跳躍按鈕就能跳一下，附近的人都看得到，打招呼的時候可以蹦一蹦。",
+        "Four Corners 麻將館新開了四川麻將桌（血戰到底）：108 張牌、換三張、定缺，有人胡了還會接著打，直到三家胡牌或者牌摸完。港式麻將桌也都還在。"
+      ],
+      "es": [
+        "Pulsa la barra espaciadora o el botón de salto para saludar de un brinco. Four Corners conserva sus mesas de Hong Kong y estrena la variante de Sichuan. Con 108 fichas, intercambias tres y eliges un palo que descartar. La ronda sigue hasta que ganan tres jugadores o se acaban las fichas."
+      ],
+      "ja": [
+        "スペースキーかジャンプボタンで軽く跳び、近くの人に挨拶できます。Four Corners に香港式に加えて四川麻雀を導入しました。108枚の牌を使い、三枚を交換して一種類を捨てると決めます。三人が上がるか山が尽きるまで対局が続きます。"
+      ],
+      "ko": [
+        "스페이스바나 점프 버튼을 눌러 가볍게 뛰며 인사할 수 있어요. Four Corners에는 홍콩식에 이어 쓰촨식 마작도 생겼어요. 패 108개로 시작해 세 개를 교환하고 버릴 무늬를 정해요. 세 사람이 이기거나 패가 떨어질 때까지 계속해요."
+      ],
+      "ru": [
+        "Нажмите пробел или кнопку прыжка, чтобы поприветствовать прохожих. В Four Corners к гонконгским столам добавились сычуаньские. В наборе 108 костей, вначале нужно обменять три и выбрать лишнюю масть. Игра продолжается до трёх победителей или конца стены."
+      ],
+      "fr": [
+        "Appuyez sur la barre d’espace ou le bouton de saut pour saluer tout le monde d’un bond. Four Corners propose la variante du Sichuan en plus de celle de Hong Kong. Sur 108 tuiles, échangez-en trois et choisissez une famille à écarter. La partie continue jusqu’à trois victoires ou épuisement du mur."
+      ]
+    },
+    "tags": [
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": {
+      "en": "Livelier driving, rain you can see, and Santa Monica’s new look",
+      "zh-Hans": "开车更有感觉、看得见的雨，还有圣莫尼卡新面貌",
+      "zh-Hant": "開車更有感覺、看得見的雨，還有聖塔莫尼卡新面貌",
+      "es": "Conducción, lluvia y una nueva Santa Mónica",
+      "ja": "運転と雨、新しいサンタモニカ",
+      "ko": "달라진 운전과 빗줄기, 산타모니카",
+      "ru": "Вождение, дождь и новый облик Санта-Моники",
+      "fr": "Conduite, pluie et nouveau décor à Santa Monica"
+    },
+    "body": {
+      "en": [
+        "Cars now steer with turning wheels and a bit of suspension bounce. Press E to get in or out, and invite friends to ride along.",
+        "Rain falls in soft streaks with little splash rings on the pavement, puddles reflect the sky, and everyone carries an umbrella, with new recorded sounds for rain and cars.",
+        "Santa Monica got new hand-made 3D buildings and street pieces, everything across LA now shares one consistent scale, and the City Map has a pin for every place plus a list by category."
+      ],
+      "zh-Hans": [
+        "开车时轮子会跟着转向，车身还会轻轻颠一下。按交互键上车下车，也可以邀请朋友一起坐。",
+        "下雨时能看到细细的雨丝，路面会溅起小水花，水坑会映出天空，大家都撑起了雨伞；雨声和车声也都换成了新的实录音效。",
+        "圣莫尼卡换上了新的立体建筑和街道小物件，全洛杉矶的比例统一了，城市地图上每个地点都有图钉，还能按分类列出来。"
+      ],
+      "zh-Hant": [
+        "開車時輪子會跟著轉向，車身還會輕輕顛一下。按互動鍵上車下車，也可以邀請朋友一起坐。",
+        "下雨時能看到細細的雨絲，路面會濺起小水花，水坑會映出天空，大家都撐起了雨傘；雨聲和車聲也都換成了新的實錄音效。",
+        "聖塔莫尼卡換上了新的立體建築和街道小物件，全洛杉磯的比例統一了，城市地圖上每個地點都有圖釘，還能按分類列出來。"
+      ],
+      "es": [
+        "Las ruedas giran con el volante y la carrocería se balancea. Entra y sal con la tecla de interacción e invita a tus amigos. Hay gotas, salpicaduras, charcos que reflejan el cielo, paraguas y nuevas grabaciones de lluvia y coches. Santa Mónica estrena edificios y mobiliario en tres dimensiones. Unificamos la escala de Los Ángeles y añadimos marcadores por categoría al mapa."
+      ],
+      "ja": [
+        "ハンドルに合わせて前輪が動き、車体も少し揺れます。乗降キーで車に乗り降りし、友達を誘えます。雨粒や水しぶき、空を映す水たまり、傘が加わり、雨と車の音は実際に録りました。サンタモニカの建物と街路の小物を立体的に作り直し、市内の縮尺を統一。地図に分類別のピンを立てました。"
+      ],
+      "ko": [
+        "방향을 틀면 바퀴가 돌아가고 차체도 살짝 흔들려요. 승하차 키로 타고 내리거나 친구를 초대하세요. 빗줄기와 물보라, 하늘이 비치는 웅덩이와 우산을 더하고 빗소리와 자동차 소리를 새로 녹음했어요. 산타모니카의 건물과 거리 시설을 입체적으로 바꾸고 도시 축척을 통일했어요. 지도에서는 종류별로 장소를 볼 수 있어요."
+      ],
+      "ru": [
+        "Колёса поворачиваются, кузов слегка качается. Клавишей взаимодействия можно сесть в машину или выйти, а друга можно позвать с собой. Мы добавили капли, брызги, отражения неба, зонтики и новые записи шума машин и дождя. В Санта-Монике обновили объёмные модели зданий и уличных предметов, выровняли масштаб города и добавили метки и категории на карту."
+      ],
+      "fr": [
+        "Les roues braquent et la carrosserie bouge légèrement. La touche d’interaction permet de monter ou descendre et on peut inviter un ami. Gouttes, éclaboussures, reflets du ciel et parapluies accompagnent de nouveaux enregistrements de pluie et de moteurs. Santa Monica reçoit de nouveaux immeubles et du mobilier en trois dimensions. Toute la ville est à la même échelle et les repères de la carte se trient par catégorie."
+      ]
+    },
+    "tags": [
+      "world",
+      "audio"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": {
+      "en": "Palm Fortune slots and a real roulette wheel",
+      "zh-Hans": "Palm Fortune 老虎机和真正的轮盘",
+      "zh-Hant": "Palm Fortune 老虎機和真正的輪盤",
+      "es": "Rodillos de Palm Fortune y ruleta",
+      "ja": "Palm Fortune とルーレット",
+      "ko": "Palm Fortune과 룰렛",
+      "ru": "Автомат Palm Fortune и рулетка",
+      "fr": "Les rouleaux de Palm Fortune et la roulette"
+    },
+    "body": {
+      "en": [
+        "The slot machines and the roulette table at Lucky Palms are real games now. Palm Fortune has three reels, bet sizes and a paytable you can open any time.",
+        "Roulette is the European single-zero wheel. Up to six players share a table and bet on numbers, red or black, odd or even, high or low, dozens and columns. Everything is played with in-game coins only, and the gaming floor is for players 18 and over."
+      ],
+      "zh-Hans": [
+        "Lucky Palms 的老虎机和轮盘桌现在都能真的玩了。Palm Fortune 有三个转轮，可以选押注大小，赔率表随时能打开看。",
+        "轮盘是欧式单零轮盘，每桌最多 6 个人一起玩，可以押数字、红黑、单双、大小、打和列。全部只用游戏币，赌场只对 18 岁以上的玩家开放。"
+      ],
+      "zh-Hant": [
+        "Lucky Palms 的老虎機和輪盤桌現在都能真的玩了。Palm Fortune 有三個轉輪，可以選押注大小，賠率表隨時能開啟看。",
+        "輪盤是歐式單零輪盤，每桌最多 6 個人一起玩，可以押數字、紅黑、單雙、大小、打和列。全部只用遊戲幣，賭場只對 18 歲以上的玩家開放。"
+      ],
+      "es": [
+        "En Lucky Palms puedes elegir la apuesta y consultar los premios de los tres rodillos de Palm Fortune. La ruleta europea de un cero admite seis personas por mesa y apuestas a números, colores, pares e impares, altos y bajos, docenas y columnas. Solo se usan monedas del juego y hay que tener al menos 18 años."
+      ],
+      "ja": [
+        "Lucky Palms で三つのリールを回す Palm Fortune は賭け金を選び、配当表を確認できます。ゼロが一つの欧州式ルーレットは一卓六人まで。数字、色、奇偶、大小、ダズン、列に賭けられます。ゲーム内のコインのみで、利用は18歳以上です。"
+      ],
+      "ko": [
+        "Lucky Palms에서 릴이 세 개인 Palm Fortune의 배팅 금액과 배당표를 확인할 수 있어요. 유럽식 싱글 제로 룰렛은 최대 여섯 명이 숫자, 색, 홀짝, 대소, 열과 묶음에 걸 수 있어요. 게임 코인만 사용하며 만 18세 이상만 입장해요."
+      ],
+      "ru": [
+        "В Lucky Palms можно выбрать ставку на трёх барабанах Palm Fortune и посмотреть таблицу выплат. Европейская рулетка с одним нулём принимает до шести игроков за столом. Доступны ставки на числа, цвета, чётность, диапазоны, дюжины и колонки. Только игровые монеты и только для игроков от 18 лет."
+      ],
+      "fr": [
+        "À Lucky Palms, choisissez la mise et consultez les gains de la machine à trois rouleaux Palm Fortune. La roulette européenne à zéro unique accueille six joueurs, avec mises sur numéros, couleurs, parité, hauteurs, douzaines et colonnes. Seules les pièces du jeu sont utilisées. L’entrée est réservée aux 18 ans et plus."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": {
+      "en": "Autopilot: your character lives on for two hours a day",
+      "zh-Hans": "挂机：每天 2 小时，角色自己过日子",
+      "zh-Hant": "掛機：每天 2 小時，角色自己過日子",
+      "es": "Dos horas diarias en piloto automático",
+      "ja": "一日2時間のおまかせ生活",
+      "ko": "하루 두 시간의 자동 생활",
+      "ru": "Два часа самостоятельной жизни",
+      "fr": "Deux heures de vie autonome"
+    },
+    "body": {
+      "en": [
+        "Busy? Switch on Autopilot from the phone and your character carries on without you: they go to their shift, eat, rest, wash and hang out, even after you close the game.",
+        "Everyone gets two real hours a day. Autopilot work pays the base wage only, it never gambles or buys anything big, and when you come back a \"While you were away\" card tells you what happened."
+      ],
+      "zh-Hans": [
+        "没空玩的时候，在手机里打开「挂机」，角色会自己过日子：去上班、吃饭、休息、洗漱、找人聊天，关掉游戏也会继续。",
+        "每人每天有现实时间 2 小时。挂机上班只拿底薪，不会去赌博，也不会买大件东西。回来的时候会有一张「你不在时」的卡片，告诉你这段时间发生了什么。"
+      ],
+      "zh-Hant": [
+        "沒空玩的時候，在手機裡開啟「掛機」，角色會自己過日子：去上班、吃飯、休息、洗漱、找人聊天，關掉遊戲也會繼續。",
+        "每人每天有現實時間 2 小時。掛機上班只拿底薪，不會去賭博，也不會買大件東西。回來的時候會有一張「你不在時」的卡片，告訴你這段時間發生了什麼。"
+      ],
+      "es": [
+        "Actívalo en el teléfono y tu personaje trabajará, comerá, descansará, se aseará y hablará con los demás aunque cierres el juego. Son dos horas reales al día, solo con sueldo base, sin apuestas ni grandes compras. Al volver verás un resumen."
+      ],
+      "ja": [
+        "スマートフォンで自動行動を選ぶと、ゲームを閉じても仕事、食事、休息、身支度や会話を続けます。一日につき実時間で2時間。仕事は基本給のみで、賭け事や高額な買い物はしません。戻ると留守中の記録が届きます。"
+      ],
+      "ko": [
+        "휴대전화에서 자동 생활을 켜면 게임을 닫아도 일하고 먹고 쉬고 씻고 대화해요. 실제 시간으로 하루 두 시간까지 기본급만 받으며 도박이나 큰 구매는 하지 않아요. 돌아오면 그동안의 기록이 보여요."
+      ],
+      "ru": [
+        "Включите автоматический режим в телефоне. Даже после выхода из игры персонаж работает, ест, отдыхает, умывается и общается до двух реальных часов в день. Он получает только оклад, не играет на деньги и не делает крупных покупок. По возвращении вас ждёт отчёт."
+      ],
+      "fr": [
+        "Activez le mode automatique sur le téléphone. Même hors connexion, le personnage travaille, mange, se repose, se lave et discute dans la limite de deux heures réelles par jour. Il touche le salaire de base, ne joue pas au casino et ne fait pas de gros achats. Un bilan vous attend au retour."
+      ]
+    },
+    "tags": [
+      "systems",
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": {
+      "en": "Sleeping under the duvet",
+      "zh-Hans": "盖着被子睡觉",
+      "zh-Hant": "蓋著被子睡覺",
+      "es": "Dormir bajo el edredón",
+      "ja": "布団にくるまって眠る",
+      "ko": "이불을 덮고 자요",
+      "ru": "Сон под одеялом",
+      "fr": "Sous la couette"
+    },
+    "body": {
+      "en": [
+        "Beds used to swallow everyone but their heads. Now you can see the shape of the body under the duvet, the cover folds back at the chest, and shoulders and hands stay on top.",
+        "Getting in and out of bed has its own little motion, and it works the same in single beds, double beds, hotel rooms and the studio."
+      ],
+      "zh-Hans": [
+        "以前躺上床只剩一颗头露在外面。现在被子底下看得出身体轮廓，被角折在胸口，肩膀和双手露在上面。",
+        "上床、下床也有自己的小动作，单人床、双人床、酒店和小公寓都一样。"
+      ],
+      "zh-Hant": [
+        "以前躺上床只剩一顆頭露在外面。現在被子底下看得出身體輪廓，被角折在胸口，肩膀和雙手露在上面。",
+        "上床、下床也有自己的小動作，單人床、雙人床、酒店和小公寓都一樣。"
+      ],
+      "es": [
+        "Antes apenas se veía la cabeza. Ahora el edredón sigue la silueta y se dobla sobre el pecho, dejando al aire manos y hombros. Añadimos movimientos al acostarse y levantarse en camas individuales y dobles, hoteles y estudios."
+      ],
+      "ja": [
+        "頭だけでなく、布団の下の体の輪郭が見えるようになりました。胸元を折り返し、肩と手が出ます。ホテルやワンルームのシングル、ダブルの両方に寝起きの動作を加えました。"
+      ],
+      "ko": [
+        "예전에는 머리만 보였지만 이제 이불 아래 몸의 윤곽이 드러나요. 가슴께를 접어 어깨와 손이 보여요. 호텔과 원룸의 싱글 침대와 더블 침대에 눕고 일어나는 동작도 넣었어요."
+      ],
+      "ru": [
+        "Теперь из-под одеяла видна не только голова. Ткань повторяет очертания тела, край отогнут на груди, плечи и руки открыты. Появились движения при укладывании и подъёме на односпальных и двуспальных кроватях в отелях и студиях."
+      ],
+      "fr": [
+        "Au lieu d’une tête seule sur l’oreiller, on devine la silhouette sous la couette repliée à hauteur de poitrine. Les épaules et les mains dépassent. Le coucher et le lever sont animés dans les lits simples et doubles, à l’hôtel et en studio."
+      ]
+    },
+    "tags": [
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": {
+      "en": "What you buy is what you wear",
+      "zh-Hans": "买到的就是穿上的",
+      "zh-Hant": "買到的就是穿上的",
+      "es": "Lo que ves es lo que te pones",
+      "ja": "試着したままの着こなし",
+      "ko": "보고 산 옷 그대로",
+      "ru": "Одежда как на витрине",
+      "fr": "Essayé en boutique, porté en ville"
+    },
+    "body": {
+      "en": [
+        "Shop pictures and the clothes on your character now come from the same 3D model, so the cream sunglasses in the shop are the cream sunglasses on your face.",
+        "Every item was checked on every body type, hairstyle and pose: nothing floats, clips through or shows skin where it shouldn't, and a render check catches it if it ever does."
+      ],
+      "zh-Hans": [
+        "商店里的图片和穿在角色身上的衣服，现在用的是同一个立体模型。商店里看到奶油色框的墨镜，戴上就是那副墨镜。",
+        "每件衣服都在每种体型、发型和动作下检查过：不会浮起来、不会穿模，也不会露出不该露的地方。以后如果出问题，自动渲染检查会拦下来。"
+      ],
+      "zh-Hant": [
+        "商店裡的圖片和穿在角色身上的衣服，現在用的是同一個立體模型。商店裡看到奶油色框的墨鏡，戴上就是那副墨鏡。",
+        "每件衣服都在每種體型、髮型和動作下檢查過：不會浮起來、不會穿模，也不會露出不該露的地方。以後如果出問題，自動算圖檢查會攔下來。"
+      ],
+      "es": [
+        "La tienda y el personaje usan el mismo modelo tridimensional, hasta para las gafas de montura crema. Comprobamos cada prenda con cada cuerpo, peinado y movimiento para evitar huecos, cruces y zonas descubiertas. Las pruebas automáticas vigilarán los nuevos cambios."
+      ],
+      "ja": [
+        "店頭の商品と着用時の服に同じ立体モデルを使っています。クリーム色のサングラスも見たままです。全ての体形、髪形、動作で浮きや食い込み、露出がないか調べ、今後は描画テストでも確認します。"
+      ],
+      "ko": [
+        "상점과 캐릭터가 같은 입체 모델을 써서 크림색 테 선글라스도 본 그대로 착용해요. 체형, 머리 모양, 동작에 따라 옷이 뜨거나 겹치고 살이 드러나지 않는지 확인했어요. 앞으로는 자동으로 화면을 검사해요."
+      ],
+      "ru": [
+        "В магазине и на персонаже используется одна объёмная модель вещи, вплоть до очков в кремовой оправе. Все наряды проверены с разным телосложением, причёсками и движениями на зазоры, пересечения и лишние просветы. Новые ошибки будет искать автоматическая проверка изображений."
+      ],
+      "fr": [
+        "Les vêtements en boutique et sur le personnage utilisent le même modèle en trois dimensions, jusqu’aux lunettes crème. Nous avons vérifié chaque tenue avec toutes les silhouettes, coiffures et poses pour éviter les décalages et les chevauchements. Des contrôles visuels automatiques prennent le relais."
+      ]
+    },
+    "tags": [
+      "characters",
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": {
+      "en": "A new City Map",
+      "zh-Hans": "全新的城市地图",
+      "zh-Hant": "全新的城市地圖",
+      "es": "Un mapa ilustrado",
+      "ja": "イラストの街マップ",
+      "ko": "그림으로 보는 도시 지도",
+      "ru": "Рисованная карта города",
+      "fr": "Une carte illustrée"
+    },
+    "body": {
+      "en": [
+        "Press M and the City Map is now a clean illustrated map: districts in soft colours, the main streets, pins for homes, food, shops and work, and your friends.",
+        "Drag to explore, scroll to zoom and search for a place by name. The weather icon in the top-left corner now has every kind of weather by day and night, and the food trucks were rebuilt as little toy kitchens."
+      ],
+      "zh-Hans": [
+        "按地图键打开的城市地图换成了清爽的插画地图：街区用柔和的颜色区分，画出主要街道，还标出了家、吃的、商店、上班地点和朋友的位置。",
+        "可以拖动、滚轮缩放，也可以直接搜索地名。左上角的天气图标补齐了白天和夜晚的各种天气，餐车也重新做成了小玩具厨房。"
+      ],
+      "zh-Hant": [
+        "按地圖鍵開啟的城市地圖換成了清爽的插畫地圖：街區用柔和的顏色區分，畫出主要街道，還標出了家、吃的、商店、上班地點和朋友的位置。",
+        "可以拖動、滾輪縮放，也可以直接搜尋地名。左上角的天氣圖示補齊了白天和夜晚的各種天氣，餐車也重新做成了小玩具廚房。"
+      ],
+      "es": [
+        "El mapa distingue los barrios por colores suaves y muestra calles, casa, restaurantes, tiendas, trabajos y amigos. Puedes arrastrarlo, ampliar con la rueda y buscar lugares. Completamos los iconos del tiempo diurnos y nocturnos y convertimos los puestos móviles en pequeñas cocinas."
+      ],
+      "ja": [
+        "地区ごとに淡い色を使い、大通り、自宅、飲食店、店、職場、友達を表示。ドラッグやホイールで移動、拡大でき、地名も検索できます。昼夜の天気アイコンをそろえ、移動販売車も小さなキッチンに作り替えました。"
+      ],
+      "ko": [
+        "부드러운 색으로 동네를 구분하고 큰길과 집, 식당, 가게, 직장, 친구를 표시했어요. 끌어서 이동하고 휠로 확대하거나 지명을 검색할 수 있어요. 낮과 밤의 날씨 아이콘을 채우고 푸드 트럭을 작은 장난감 주방처럼 꾸몄어요."
+      ],
+      "ru": [
+        "Мягкие цвета разделяют кварталы. На карте видны дороги, дом, кафе, магазины, работа и друзья. Можно перемещать карту, менять масштаб колёсиком и искать по названию. Добавили дневные и ночные значки погоды и переделали фургоны с едой в миниатюрные кухни."
+      ],
+      "fr": [
+        "Les quartiers ont des couleurs douces et la carte indique rues, domicile, restaurants, boutiques, travail et amis. Faites-la glisser, zoomez avec la molette ou cherchez un lieu. Les icônes météo couvrent le jour et la nuit et les camions de restauration ressemblent à de petites cuisines."
+      ]
+    },
+    "tags": [
+      "ui",
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": {
+      "en": "Lucky Palms, an Art Deco casino",
+      "zh-Hans": "Lucky Palms：装饰艺术风的赌场",
+      "zh-Hant": "Lucky Palms：裝飾藝術風的賭場",
+      "es": "Lucky Palms al estilo art déco",
+      "ja": "アールデコの Lucky Palms",
+      "ko": "아르데코 카지노 Lucky Palms",
+      "ru": "Lucky Palms в стиле ар-деко",
+      "fr": "Lucky Palms, un casino art déco"
+    },
+    "body": {
+      "en": [
+        "Mid-City has a casino now. The building glows at night: an ivory front, a teal tower, a gold CASINO sign and a marquee full of warm bulbs.",
+        "Inside there are slot machines, a roulette table, a cashier booth and a teal lounge. The blackjack tables are the real thing: up to three players per table, and resident players fill the empty seats so a game can always start."
+      ],
+      "zh-Hans": [
+        "中城开了一家赌场。夜里整栋楼都会亮：象牙白的外墙、孔雀绿的塔楼、金色的赌场招牌，还有一圈暖光灯泡的雨棚。",
+        "里面有老虎机、轮盘桌、筹码兑换柜台和孔雀绿的休息区。21 点是真的能玩的：每桌最多 3 个玩家，人不够时会有居民坐上来补位，随时都能开局。"
+      ],
+      "zh-Hant": [
+        "中城開了一家賭場。夜裡整棟樓都會亮：象牙白的外牆、孔雀綠的塔樓、金色的賭場招牌，還有一圈暖光燈泡的雨棚。",
+        "裡面有老虎機、輪盤桌、籌碼兌換櫃檯和孔雀綠的休息區。21 點是真的能玩的：每桌最多 3 個玩家，人不夠時會有居民坐上來補位，隨時都能開局。"
+      ],
+      "es": [
+        "El nuevo casino del centro luce fachadas marfil, torres verdes, letras doradas y una marquesina iluminada. Dentro hay máquinas, ruletas, cambio de fichas y un salón verde. Las mesas de veintiuno admiten tres personas y los vecinos ocupan los asientos libres."
+      ],
+      "ja": [
+        "街の中心にカジノが開きました。夜には象牙色の壁、青緑の塔、金色の看板と電球のひさしが輝きます。中にはスロット、ルーレット、両替所、ラウンジがあります。ブラックジャックは三人まで遊べて、空席には住民が座ります。"
+      ],
+      "ko": [
+        "도심에 상아색 외벽과 청록색 탑, 금빛 간판, 전구가 달린 차양이 밤을 밝히는 카지노가 생겼어요. 안에는 슬롯머신, 룰렛, 칩 교환대와 라운지가 있어요. 블랙잭은 세 명까지 플레이하며 빈자리는 주민들이 채워요."
+      ],
+      "ru": [
+        "В центре открылось казино. По ночам светятся кремовые стены, бирюзовые башни, золотая вывеска и навес с лампочками. Внутри есть автоматы, рулетка, обмен фишек и зелёная гостиная. В блэкджек играют до трёх человек, свободные места занимают горожане."
+      ],
+      "fr": [
+        "Au centre de la ville, façades ivoire, tours vert paon, lettres dorées et auvent lumineux s’allument la nuit. À l’intérieur se trouvent machines, roulettes, comptoir de jetons et salon vert. Les tables de vingt-et-un accueillent trois joueurs et les habitants occupent les sièges libres."
+      ]
+    },
+    "tags": [
+      "buildings",
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": {
+      "en": "Jobs you actually play",
+      "zh-Hans": "上班不再挂机",
+      "zh-Hant": "上班不再掛機",
+      "es": "Trabajar jugando",
+      "ja": "遊べる仕事",
+      "ko": "직접 해 보는 일",
+      "ru": "Работа в виде мини-игр",
+      "fr": "Des métiers qui se jouent"
+    },
+    "body": {
+      "en": [
+        "Work is a little game now. Couriers pick up several orders at once, each with a real door and a countdown: on time earns a bonus and a tip, late costs that order's bonus, and a perfect run pays extra.",
+        "Supermarket staff scan baskets and restock shelves with a shared queue of shoppers, and the café's baristas play quick connect-two rounds that get harder and pay more. A rough shift still pays the base wage."
+      ],
+      "zh-Hans": [
+        "上班变成了小游戏。外卖骑手一次接好几单，每单都有真实的送达门口和倒计时：准时有奖金和小费，迟到扣那一单的奖金，全部准时还有额外奖励。",
+        "超市店员要给排队的顾客扫码结账、给货架补货；咖啡店店员玩连连看，关卡越往后越难，奖励也越高。就算发挥不好，底薪照样拿。"
+      ],
+      "zh-Hant": [
+        "上班變成了小遊戲。外賣騎手一次接好幾單，每單都有真實的送達門口和倒計時：準時有獎金和小費，遲到扣那一單的獎金，全部準時還有額外獎勵。",
+        "超市店員要給排隊的顧客掃碼結賬、給貨架補貨；咖啡館店員玩連連看，關卡越往後越難，獎勵也越高。就算發揮不好，底薪照樣拿。"
+      ],
+      "es": [
+        "Los repartidores llevan varios pedidos con puerta y plazo propios. La puntualidad da propinas y primas, y completar todos a tiempo tiene premio extra. El retraso solo cuesta la prima de ese pedido. En el supermercado cobras y repones productos. En la cafetería emparejas fichas por niveles cada vez más difíciles y mejor pagados. Siempre cobras el sueldo base."
+      ],
+      "ja": [
+        "配達は注文ごとに届け先と制限時間があります。時間内ならチップとボーナス、全件間に合えば追加報酬。遅れてもその注文のボーナスだけを失います。スーパーでは会計と品出し、カフェでは難易度と報酬が上がる絵合わせに挑戦。基本給は保証されます。"
+      ],
+      "ko": [
+        "배달 주문마다 도착할 문과 제한 시간이 있어요. 제시간에 배달하면 팁과 보너스를 받고 전부 성공하면 추가 보상도 있어요. 늦으면 그 주문의 보너스만 잃어요. 마트에서는 계산과 진열을, 카페에서는 난이도와 보상이 올라가는 짝 맞추기를 해요. 기본급은 항상 받아요."
+      ],
+      "ru": [
+        "У курьера несколько заказов с отдельными дверями и сроками. За точность дают премии и чаевые, за всю доставку вовремя — ещё один бонус. Опоздание лишает премии только за этот заказ. В магазине вы работаете на кассе и пополняете полки, в кафе ищете пары за всё большую награду. Оклад сохраняется всегда."
+      ],
+      "fr": [
+        "En livraison, plusieurs commandes ont chacune leur porte et leur délai. Les tournées ponctuelles rapportent primes et pourboires, avec un bonus si tout arrive à temps. Un retard coûte seulement la prime correspondante. Au supermarché, tenez la caisse et remplissez les rayons. Au café, associez des paires pour gagner davantage à chaque niveau. Le salaire de base reste acquis."
+      ]
+    },
+    "tags": [
+      "systems",
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": {
+      "en": "Paint, sell, and play Draw & Guess",
+      "zh-Hans": "画画、卖画，还有你画我猜",
+      "zh-Hant": "畫畫、賣畫，還有你畫我猜",
+      "es": "Pintar, vender y adivinar",
+      "ja": "絵を描いて売って、当てっこ",
+      "ko": "그림 그리기, 판매와 맞히기",
+      "ru": "Рисуйте, продавайте и угадывайте",
+      "fr": "Dessiner, vendre et faire deviner"
+    },
+    "body": {
+      "en": [
+        "Set up an easel in a park or the museum and paint on a real little canvas. Hang your work at home or put it up in the Art Market with a fixed price or an auction.",
+        "The city calendar now lists group events, starting with Draw & Guess: teams of two take turns drawing and guessing, and the winning pair takes home 500 coins."
+      ],
+      "zh-Hans": [
+        "在公园或博物馆支起画架，在真的小画布上画画。画好的作品可以挂在家里，也可以拿去艺术集市，自己定价或者拍卖。",
+        "城市日历上有了团体活动，第一个是你画我猜：两人一队，轮流画和猜，赢的一队拿走 500 金币。"
+      ],
+      "zh-Hant": [
+        "在公園或博物館支起畫架，在真的小畫布上畫畫。畫好的作品可以掛在家裡，也可以拿去藝術集市，自己定價或者拍賣。",
+        "城市日曆上有了團體活動，第一個是你畫我猜：兩人一隊，輪流畫和猜，贏的一隊拿走 500 金幣。"
+      ],
+      "es": [
+        "Monta el caballete en el parque o el museo. Cuelga tus cuadros en casa, ponles precio o subástalos en el mercado del arte. El calendario de la ciudad estrena un juego por parejas donde se turnan para dibujar y adivinar. La pareja ganadora recibe 500 monedas."
+      ],
+      "ja": [
+        "公園や美術館で絵を描き、自宅に飾ったり市場で値段を付けたり競売に出せます。街の予定表には二人一組で交代で絵を描いて当てる大会が登場。優勝賞金は500コインです。"
+      ],
+      "ko": [
+        "공원이나 미술관에 이젤을 펴고 그림을 그려 집에 걸거나 미술 장터에서 직접 가격을 매기고 경매에 부칠 수 있어요. 도시 일정에는 두 명씩 번갈아 그림을 그리고 맞히는 행사가 생겼어요. 우승 팀은 500코인을 받아요."
+      ],
+      "ru": [
+        "Поставьте мольберт в парке или музее. Картину можно повесить дома, продать по своей цене или выставить на торги. В городском календаре появилась игра для команд из двух человек. Участники по очереди рисуют и угадывают. Победителям достаются 500 монет."
+      ],
+      "fr": [
+        "Installez un chevalet au parc ou au musée, puis exposez vos tableaux chez vous ou vendez-les au marché de l’art, à prix fixe ou aux enchères. Le calendrier accueille un jeu de dessin par équipes de deux. Chacun dessine et devine à son tour. La victoire rapporte 500 pièces."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": {
+      "en": "Coin runs on the boardwalk",
+      "zh-Hans": "海边步道上的金币跑酷",
+      "zh-Hant": "海邊步道上的金幣跑酷",
+      "es": "Carreras de monedas junto al mar",
+      "ja": "海辺のコイン集め",
+      "ko": "해변 산책로의 코인 달리기",
+      "ru": "Забег за монетами у моря",
+      "fr": "Course aux pièces en bord de mer"
+    },
+    "body": {
+      "en": [
+        "Jogging can be a game now. Pick a goal of 20 to 100 coins, then run down the boardwalk, a park path or a city street: switch lanes, jump the benches and grab the coins.",
+        "Hit your goal and the jog's reward gets a 10% bonus. Collect half and you get half."
+      ],
+      "zh-Hans": [
+        "慢跑可以变成小游戏了。先选一个目标，20 到 100 枚金币，然后在海边步道、公园小路或城市街道上跑：换道、跳过长椅、吃金币。",
+        "达到目标，慢跑奖励额外加 10%；只吃到一半，就拿一半。"
+      ],
+      "zh-Hant": [
+        "慢跑可以變成小遊戲了。先選一個目標，20 到 100 枚金幣，然後在海邊步道、公園小路或城市街道上跑：換道、跳過長椅、吃金幣。",
+        "達到目標，慢跑獎勵額外加 10%；只吃到一半，就拿一半。"
+      ],
+      "es": [
+        "Elige entre 20 y 100 monedas y corre por el paseo, el parque o la ciudad. Cambia de carril y salta los bancos. Al completar el objetivo ganas un 10 % adicional. Con la mitad de las monedas recibes la mitad del extra."
+      ],
+      "ja": [
+        "20～100枚の目標を決め、遊歩道、公園、市街地を走ります。コースを変え、ベンチを飛び越えてコインを回収。達成するとジョギング報酬が10％増え、半分なら追加報酬も半分です。"
+      ],
+      "ko": [
+        "20~100코인 중 목표를 고르고 해변, 공원이나 거리에서 달려요. 길을 바꾸고 벤치를 뛰어넘어 코인을 모으세요. 목표를 채우면 조깅 보상이 10% 늘고 절반을 모으면 추가 보상도 절반이에요."
+      ],
+      "ru": [
+        "Выберите цель от 20 до 100 монет и бегите по набережной, парку или улицам. Меняйте дорожки и перепрыгивайте скамейки. За всю цель награда за пробежку увеличивается на 10 %, за половину полагается половина прибавки."
+      ],
+      "fr": [
+        "Visez entre 20 et 100 pièces et courez sur la promenade, dans le parc ou en ville. Changez de file et sautez par-dessus les bancs. Atteindre l’objectif ajoute 10 % à la récompense. À mi-parcours, vous gagnez la moitié du bonus."
+      ]
+    },
+    "tags": [
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": {
+      "en": "Parking, Palm Motors and cozier nights",
+      "zh-Hans": "停车场、Palm Motors，还有更舒服的夜晚",
+      "zh-Hant": "停車場、Palm Motors，還有更舒服的夜晚",
+      "es": "Aparcamiento, Palm Motors y noches cómodas",
+      "ja": "駐車場と Palm Motors、快適な夜",
+      "ko": "주차장, Palm Motors와 편안한 밤",
+      "ru": "Парковка, Palm Motors и уютные ночи",
+      "fr": "Parking, Palm Motors et nuits douillettes"
+    },
+    "body": {
+      "en": [
+        "Hollywood has public parking and Palm Motors, a car dealership where you can browse, pick a paint colour and take a test drive.",
+        "Double beds really fit two now, and you sleep under the duvet. We also closed the gaps in every hairstyle, put a carousel hall on the pier, and the Status page now tells you where to go to raise each need or skill."
+      ],
+      "zh-Hans": [
+        "好莱坞有了公共停车场和 Palm Motors 车行：可以看车、挑车漆颜色，还能试驾。",
+        "双人床现在真的能睡两个人，而且是盖着被子睡。我们还修好了所有发型露头皮的地方，码头上多了一座旋转木马馆；状态页也会告诉你，想提升哪项需求或技能该去哪里。"
+      ],
+      "zh-Hant": [
+        "好萊塢有了公共停車場和 Palm Motors 車行：可以看車、挑車漆顏色，還能試駕。",
+        "雙人床現在真的能睡兩個人，而且是蓋著被子睡。我們還修好了所有髮型露頭皮的地方，碼頭上多了一座旋轉木馬館；狀態頁也會告訴你，想提升哪項需求或技能該去哪裡。"
+      ],
+      "es": [
+        "Hollywood cuenta con aparcamiento público y el concesionario Palm Motors, donde puedes elegir pintura y probar coches. Ya caben dos personas bajo el edredón. Arreglamos huecos en los peinados, añadimos el salón del carrusel y mostramos dónde mejorar necesidades y habilidades."
+      ],
+      "ja": [
+        "ハリウッドに公共駐車場と Palm Motors が登場。車の色を選び試乗もできます。ダブルベッドには二人で入れます。髪の隙間を直し、桟橋に回転木馬のホールを追加。状態画面では欲求を満たしたりスキルを上げたりできる場所も案内します。"
+      ],
+      "ko": [
+        "할리우드에 공영 주차장과 자동차 색을 고르고 시승할 수 있는 Palm Motors가 생겼어요. 이불을 덮고 둘이 잘 수 있게 했고 머리카락 사이 빈 곳도 고쳤어요. 부두에 회전목마 건물을 추가하고 상태 화면에 욕구와 기술을 채울 장소를 표시했어요."
+      ],
+      "ru": [
+        "В Голливуде появились общественная парковка и салон Palm Motors с выбором краски и пробными поездками. Теперь вдвоём можно спать под одеялом. Исправили просветы в причёсках, добавили павильон карусели на пирсе и подсказки о развитии навыков и потребностях."
+      ],
+      "fr": [
+        "Hollywood accueille un parking public et Palm Motors. Choisissez une peinture et essayez une voiture. Deux personnes peuvent dormir sous la même couette. Nous avons corrigé les coiffures, ajouté le pavillon du manège sur la jetée et indiqué où satisfaire les besoins et progresser."
+      ]
+    },
+    "tags": [
+      "buildings",
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "title": {
+      "en": "LA became a planet",
+      "zh-Hans": "洛杉矶变成了一颗星球",
+      "zh-Hant": "洛杉磯變成了一顆星球",
+      "es": "Los Ángeles se vuelve un planeta",
+      "ja": "ロサンゼルスが惑星に",
+      "ko": "행성이 된 로스앤젤레스",
+      "ru": "Лос-Анджелес стал планетой",
+      "fr": "Los Angeles devient une planète"
+    },
+    "body": {
+      "en": [
+        "The city no longer ends at an edge. Los Angeles now wraps around a small planet, the streets have three times the room, and there's open land waiting for new neighborhoods.",
+        "A day also moves faster: a full 24 hours now takes 15 real minutes. Friends who share their location show up on the City Map, so you can tap one and walk over. Bus stops are fewer now, and you can board at every one."
+      ],
+      "zh-Hans": [
+        "城市不再有尽头。洛杉矶现在绕着一颗小星球连成一圈，街道之间的空间是原来的三倍，还留了空地给以后的新街区。",
+        "时间也过得更快了：现实 15 分钟就是游戏里一整天。开了位置分享的好友会出现在城市地图上，点一下就能走过去找对方。公交站少了，但每一站都能上车。"
+      ],
+      "zh-Hant": [
+        "城市不再有盡頭。洛杉磯現在繞著一顆小星球連成一圈，街道之間的空間是原來的三倍，還留了空地給以後的新街區。",
+        "時間也過得更快了：現實 15 分鐘就是遊戲裡一整天。開了位置分享的好友會出現在城市地圖上，點一下就能走過去找對方。公車站少了，但每一站都能上車。"
+      ],
+      "es": [
+        "La ciudad rodea un planeta pequeño. Las calles tienen el triple de espacio y quedan terrenos para nuevos barrios. Un día dura 15 minutos reales. Si tus amigos comparten su ubicación, puedes tocar su marcador para ir a verlos. Hay menos paradas de autobús, pero todas funcionan."
+      ],
+      "ja": [
+        "小さな惑星を街が一周し、通りの間隔は三倍に。新しい地区の余地も残しました。実時間15分で一日が過ぎます。位置を共有した友達は地図から会いに行けます。バス停は減りましたが、どこからでも乗車できます。"
+      ],
+      "ko": [
+        "도시가 작은 행성을 한 바퀴 둘러싸요. 거리 사이 공간은 세 배로 넓어졌고 새 구역을 위한 땅도 있어요. 실제 15분이 게임 속 하루예요. 위치를 공유한 친구를 지도에서 누르면 찾아갈 수 있어요. 버스 정류장은 줄었지만 어디서나 탈 수 있어요."
+      ],
+      "ru": [
+        "Город огибает маленькую планету. Между улицами втрое больше места, есть и земля для новых районов. Игровые сутки длятся 15 реальных минут. Коснитесь значка друга, который поделился местоположением, чтобы пойти к нему. Остановок стало меньше, но на каждой можно сесть в автобус."
+      ],
+      "fr": [
+        "La ville fait le tour d’une petite planète. Les rues ont trois fois plus d’espace et de futurs quartiers ont déjà leur place. Une journée dure 15 minutes réelles. Les amis qui partagent leur position apparaissent sur la carte. Touchez-les pour les rejoindre. Il y a moins d’arrêts de bus, mais tous fonctionnent."
+      ]
+    },
+    "tags": [
+      "world",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Every window got the Home Shop look",
+      "zh-Hans": "所有弹窗都换上了 Home Shop 的新衣服",
+      "zh-Hant": "所有彈窗都換上了 Home Shop 的新衣服",
+      "es": "Ventanas al estilo de Home Shop",
+      "ja": "画面を Home Shop 風に統一",
+      "ko": "모든 창에 적용한 Home Shop 디자인",
+      "ru": "Все окна в стиле Home Shop",
+      "fr": "Des fenêtres aux couleurs de Home Shop"
+    },
+    "body": {
+      "en": [
+        "Shops, your bag, the phone apps, Settings, the map and the Together menus now share one look: the soft pink Home Shop style, with rounded shelves, chunky coin prices and big friendly buttons.",
+        "It works on phones too. Headers keep your coins and the close button on screen, and everything is easier to tap."
+      ],
+      "zh-Hans": [
+        "商店、背包、手机应用、设置、地图，还有“一起玩”的各种菜单，现在都是同一种风格：柔和的粉色 Home Shop 样式，圆圆的货架、大大的金币价格和好按的按钮。",
+        "手机上也一样好用：标题栏始终显示金币和关闭按钮，所有按钮都更容易点到。"
+      ],
+      "zh-Hant": [
+        "商店、揹包、手機應用程式、設定、地圖，還有“一起玩”的各種選單，現在都是同一種風格：柔和的粉色 Home Shop 樣式，圓圓的貨架、大大的金幣價格和好按的按鈕。",
+        "手機上也一樣好用：標題欄始終顯示金幣和關閉按鈕，所有按鈕都更容易點到。"
+      ],
+      "es": [
+        "Tiendas, mochila, teléfono, ajustes, mapa y actividades compartidas adoptan los tonos rosados de Home Shop, estantes redondeados, precios grandes y botones cómodos. En el móvil, el saldo y el botón de cierre quedan siempre a mano."
+      ],
+      "ja": [
+        "店、バッグ、スマートフォン、設定、地図や交流メニューを淡いピンクに統一。丸い棚、大きな価格表示と押しやすいボタンを採用しました。スマートフォンでも所持金と閉じるボタンが常に見えます。"
+      ],
+      "ko": [
+        "상점, 가방, 휴대전화, 설정, 지도와 함께 놀기 메뉴에 부드러운 분홍빛과 둥근 진열대, 큼직한 가격과 버튼을 적용했어요. 모바일에서도 코인 수와 닫기 버튼이 늘 보여요."
+      ],
+      "ru": [
+        "Магазины, рюкзак, телефон, настройки, карта и меню совместных занятий получили розовые оттенки, округлые полки, крупные цены и удобные кнопки. На телефоне всегда видны баланс и кнопка закрытия."
+      ],
+      "fr": [
+        "Boutiques, inventaire, téléphone, réglages, carte et activités entre amis reprennent le rose tendre, les étagères arrondies, les grands prix et les boutons de Home Shop. Sur téléphone, le solde et le bouton de fermeture restent visibles."
+      ]
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "LA has a soundtrack now",
+      "zh-Hans": "洛杉矶有了自己的配乐",
+      "zh-Hant": "洛杉磯有了自己的配樂",
+      "es": "Música para Los Ángeles",
+      "ja": "ロサンゼルスの音楽",
+      "ko": "로스앤젤레스의 음악",
+      "ru": "Музыка Лос-Анджелеса",
+      "fr": "La musique de Los Angeles"
+    },
+    "body": {
+      "en": [
+        "Every neighborhood has its own music: a breezy beach track in Santa Monica and Venice, a bit of sparkle for Hollywood, a Koreatown groove, a Downtown beat, and a quiet night theme once it's past 8 pm.",
+        "Your home, cafés, work shifts and parties get their own tracks too. The music waits for your first click or tap, so nothing blares when the game opens.",
+        "On top of that: more than 35 little sound effects, footsteps that change on wood, tile and pavement, and soft background sounds for the street, the beach, the parks, cafés and the night. Turn any of it up or down in Settings."
+      ],
+      "zh-Hans": [
+        "每个街区都有了自己的音乐：圣莫尼卡和威尼斯是轻快的海边曲子，好莱坞闪闪发光，韩国城有自己的律动，市中心节奏感十足，晚上 8 点以后换成安静的夜晚主题。",
+        "家里、咖啡店、上班和派对也各有一首。音乐会等你第一次点击后才开始，打开游戏时不会突然很吵。",
+        "另外还有 35 个以上的小音效，脚步声会随着木地板、瓷砖和马路变化，街道、海滩、公园、咖啡店和夜晚都有轻柔的环境声。在设置里可以分别调大调小。"
+      ],
+      "zh-Hant": [
+        "每個街區都有了自己的音樂：聖塔莫尼卡和威尼斯是輕快的海邊曲子，好萊塢閃閃發光，韓國城有自己的律動，市中心節奏感十足，晚上 8 點以後換成安靜的夜晚主題。",
+        "家裡、咖啡館、上班和派對也各有一首。音樂會等你第一次點選後才開始，開啟遊戲時不會突然很吵。",
+        "另外還有 35 個以上的小音效，腳步聲會隨著木地板、瓷磚和馬路變化，街道、海灘、公園、咖啡館和夜晚都有輕柔的環境聲。在設定裡可以分別調大調小。"
+      ],
+      "es": [
+        "Cada barrio tiene su música, desde el ritmo playero de Santa Mónica y Venice hasta el brillo de Hollywood, los compases de Koreatown y el pulso del centro. A las 20:00 suena el tema nocturno. Casa, café, trabajo y fiestas tienen temas propios. La música empieza al tocar por primera vez. Más de 35 efectos incluyen pisadas sobre madera, baldosa y asfalto y ambientes de calle, playa, parque, café y noche, con volúmenes independientes."
+      ],
+      "ja": [
+        "海辺の軽い曲、ハリウッドのきらめき、コリアタウンや中心街のリズムなど、地区ごとに音楽を用意。20時以降は静かな夜の曲に変わります。家、カフェ、仕事、パーティーにも専用曲があります。最初の操作後に再生が始まり、床材ごとの足音など35種類以上の効果音と、街や海辺、公園、カフェ、夜の環境音を別々に調整できます。"
+      ],
+      "ko": [
+        "산타모니카와 베니스에는 경쾌한 해변 음악, 할리우드에는 화려한 선율, 코리아타운과 도심에는 각자의 리듬이 흘러요. 오후 8시부터는 차분한 밤 음악이 나와요. 집, 카페, 일터와 파티 음악도 따로 준비했어요. 첫 조작 뒤에 음악이 시작돼요. 바닥에 따라 달라지는 발소리 등 효과음 35가지 이상과 거리, 해변, 공원, 카페, 밤의 환경음도 따로 조절할 수 있어요."
+      ],
+      "ru": [
+        "У каждого района своя мелодия, от лёгких пляжных мотивов Санта-Моники и Вениса до блеска Голливуда и ритмов Корейского квартала и центра. После 20:00 звучит тихая ночная тема. Дом, кафе, работа и вечеринки тоже получили музыку. Она начинается после первого нажатия. Среди более чем 35 звуков есть шаги по дереву, плитке и асфальту. Громкость музыки, эффектов и звуков улицы, пляжа, парка, кафе и ночи настраивается отдельно."
+      ],
+      "fr": [
+        "Santa Monica et Venice ont des airs de plage, Hollywood scintille, Koreatown a son rythme et le centre pulse. Après 20 h, la musique s’apaise. Maison, café, travail et fêtes ont aussi leur thème. La musique attend le premier geste. Plus de 35 sons distinguent notamment le bois, le carrelage et la rue sous les pas. Les ambiances de la ville, de la plage, du parc, du café et de la nuit sont réglables séparément."
+      ]
+    },
+    "tags": [
+      "audio"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Tap a player: the social wheel",
+      "zh-Hans": "点一下玩家：社交轮盘",
+      "zh-Hant": "點一下玩家：社交輪盤",
+      "es": "El menú social circular",
+      "ja": "輪になった交流メニュー",
+      "ko": "원형 소셜 메뉴",
+      "ru": "Круговое меню общения",
+      "fr": "La roue des rencontres"
+    },
+    "body": {
+      "en": [
+        "Click or tap another player and a little wheel of round buttons opens beside them. From there you can add them as a friend, send a message, invite them to hang out, take a photo together, or go for a wave, a fist bump or a high five.",
+        "Messages unlock once you're friends. A hang-out invite lets you pick the plan, like a coffee at the café around the corner.",
+        "On phones, the first tap lights a button up and the second one picks it, so nobody gets an accidental high five."
+      ],
+      "zh-Hans": [
+        "点一下其他玩家，旁边就会弹出一圈圆圆的按钮：加好友、发消息、约出去玩、一起拍照，或者挥挥手、碰个拳、击个掌。",
+        "成为好友之后才能发消息。约人出去玩的时候可以选好计划，比如去街角的咖啡店喝一杯。",
+        "在手机上，第一下点亮按钮，第二下才确认，不会一不小心就击掌了。"
+      ],
+      "zh-Hant": [
+        "點一下其他玩家，旁邊就會彈出一圈圓圓的按鈕：加好友、發訊息、約出去玩、一起拍照，或者揮揮手、碰個拳、擊個掌。",
+        "成為好友之後才能發訊息。約人出去玩的時候可以選好計劃，比如去街角的咖啡館喝一杯。",
+        "在手機上，第一下點亮按鈕，第二下才確認，不會一不小心就擊掌了。"
+      ],
+      "es": [
+        "Toca a otra persona para añadirla, escribirle cuando seáis amigos, proponerle un plan como ir al café, hacer una foto, saludar o chocar los puños o las manos. En el móvil un toque destaca la opción y otro la confirma."
+      ],
+      "ja": [
+        "プレイヤーをタップして友達に追加したり、カフェへ誘ったり、一緒に撮影したり、手を振ったり、拳や手のひらを合わせたりできます。メッセージは友達になってから。スマートフォンでは一度目で選択、二度目で決定します。"
+      ],
+      "ko": [
+        "다른 플레이어를 누르면 친구 추가, 메시지, 약속, 사진 찍기, 손 흔들기, 주먹 인사, 손뼉 맞대기가 나타나요. 메시지는 친구끼리만 보낼 수 있고 카페 같은 약속 장소도 정할 수 있어요. 휴대전화에서는 한 번 눌러 고르고 다시 눌러 확인해요."
+      ],
+      "ru": [
+        "Нажмите на игрока, чтобы предложить дружбу, позвать в кафе, сделать фото, помахать, стукнуться кулаками или дать пять. Писать можно после добавления в друзья. На телефоне первое касание выбирает действие, второе подтверждает."
+      ],
+      "fr": [
+        "Touchez un joueur pour l’ajouter, lui écrire une fois amis, proposer un café, prendre une photo, saluer ou taper dans la main ou le poing. Sur téléphone, un premier geste sélectionne l’action et le second la confirme."
+      ]
+    },
+    "tags": [
+      "interactions"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Ten new neighbors",
+      "zh-Hans": "十位新邻居",
+      "zh-Hant": "十位新鄰居",
+      "es": "Diez nuevos vecinos",
+      "ja": "十人の新しいご近所さん",
+      "ko": "새 이웃 열 명",
+      "ru": "Десять новых соседей",
+      "fr": "Dix nouveaux voisins"
+    },
+    "body": {
+      "en": [
+        "Ten new citizens moved in: Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin and Roxy. You'll run into them around Koreatown, Downtown, Santa Monica, Venice and Hollywood.",
+        "Look out for Lupe's flowered sun hat, Hank's beach shirt, Keoni's basketball jersey and Roxy's teal curls."
+      ],
+      "zh-Hans": [
+        "十位新居民搬来了：Jiwoo、Marcus、Lupe、Hank、Kiran、Layla、Keoni、Imani、Sungmin 和 Roxy。在韩国城、市中心、圣莫尼卡、威尼斯和好莱坞都能遇到他们。",
+        "留意一下 Lupe 插着花的遮阳帽、Hank 的海滩衬衫、Keoni 的篮球背心，还有 Roxy 的一头青绿色卷发。"
+      ],
+      "zh-Hant": [
+        "十位新居民搬來了：Jiwoo、Marcus、Lupe、Hank、Kiran、Layla、Keoni、Imani、Sungmin 和 Roxy。在韓國城、市中心、聖塔莫尼卡、威尼斯和好萊塢都能遇到他們。",
+        "留意一下 Lupe 插著花的遮陽帽、Hank 的海灘襯衫、Keoni 的籃球背心，還有 Roxy 的一頭青綠色捲髮。"
+      ],
+      "es": [
+        "Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin y Roxy viven entre Koreatown, el centro, Santa Mónica, Venice y Hollywood. Busca las flores del sombrero de Lupe, la camisa playera de Hank, la camiseta de baloncesto de Keoni y los rizos turquesa de Roxy."
+      ],
+      "ja": [
+        "Jiwoo、Marcus、Lupe、Hank、Kiran、Layla、Keoni、Imani、Sungmin、Roxy がコリアタウン、中心街、サンタモニカ、ベニス、ハリウッドに引っ越してきました。花付きの帽子、アロハシャツ、バスケのユニフォーム、青緑の巻き毛を探してみてください。"
+      ],
+      "ko": [
+        "Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin, Roxy가 코리아타운, 도심, 산타모니카, 베니스와 할리우드로 이사 왔어요. Lupe의 꽃모자와 Hank의 해변 셔츠, Keoni의 농구복, Roxy의 청록색 곱슬머리를 찾아보세요."
+      ],
+      "ru": [
+        "В Корейский квартал, центр, Санта-Монику, Венис и Голливуд приехали Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin и Roxy. Ищите шляпу с цветами у Lupe, пляжную рубашку у Hank, баскетбольную майку у Keoni и бирюзовые кудри у Roxy."
+      ],
+      "fr": [
+        "Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin et Roxy emménagent à Koreatown, au centre, à Santa Monica, Venice et Hollywood. Repérez le chapeau fleuri de Lupe, la chemise de plage de Hank, le maillot de basket de Keoni et les boucles turquoise de Roxy."
+      ]
+    },
+    "tags": [
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Hot water, finally",
+      "zh-Hans": "终于有热水了",
+      "zh-Hant": "終於有熱水了",
+      "es": "Por fin hay agua caliente",
+      "ja": "やっとお湯が出ます",
+      "ko": "드디어 나오는 따뜻한 물",
+      "ru": "Наконец-то горячая вода",
+      "fr": "Enfin de l’eau chaude"
+    },
+    "body": {
+      "en": [
+        "Showers actually run now. Step in and the water streams down, steam fogs up the glass, and it all fades away after you step out.",
+        "Taps and tubs pour too (a bath slowly fills while you wait), and the outdoor showers by the beach work after a swim."
+      ],
+      "zh-Hans": [
+        "淋浴终于会出水了。走进去，水哗哗地流下来，玻璃上起了一层雾，走出来之后再慢慢消失。",
+        "水龙头和浴缸也会放水（浴缸会一点点装满），海边的露天淋浴也能在游完泳后冲一冲。"
+      ],
+      "zh-Hant": [
+        "淋浴終於會出水了。走進去，水嘩嘩地流下來，玻璃上起了一層霧，走出來之後再慢慢消失。",
+        "水龍頭和浴缸也會放水（浴缸會一點點裝滿），海邊的露天淋浴也能在游完泳後衝一衝。"
+      ],
+      "es": [
+        "Al entrar en la ducha cae agua y el cristal se empaña. Al salir se despeja poco a poco. Los grifos funcionan, la bañera se llena y puedes quitarte la sal en las duchas de la playa."
+      ],
+      "ja": [
+        "シャワーを浴びるとガラスが曇り、出ると少しずつ晴れます。蛇口からも水が出て浴槽に少しずつたまります。泳いだ後にはビーチの屋外シャワーも使えます。"
+      ],
+      "ko": [
+        "샤워실에 들어서면 물이 쏟아지고 유리에 김이 서려요. 나오면 서서히 사라져요. 수도꼭지에서 물이 나오고 욕조는 서서히 채워져요. 수영 뒤에는 해변 야외 샤워실도 이용하세요."
+      ],
+      "ru": [
+        "В душе пошла вода. Стекло запотевает и постепенно очищается, когда вы выходите. Из кранов течёт вода, ванна наполняется, а на пляже можно ополоснуться после купания."
+      ],
+      "fr": [
+        "L’eau coule sous la douche et la vitre se couvre de buée, qui se dissipe à votre sortie. Les robinets fonctionnent et la baignoire se remplit peu à peu. Des douches permettent de se rincer après la baignade à la plage."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Things to do together",
+      "zh-Hans": "和朋友一起做的事",
+      "zh-Hant": "和朋友一起做的事",
+      "es": "Planes entre amigos",
+      "ja": "友達と楽しむこと",
+      "ko": "친구와 함께할 일",
+      "ru": "Вместе с друзьями",
+      "fr": "Des activités à partager"
+    },
+    "body": {
+      "en": [
+        "The new Together menu is home base for everything you do with friends: take photos together and keep them in your album, fill memory books, check the city feed, and set a status so friends know what you're up to.",
+        "Catch a sunset at the shore with a friend and you'll get a postcard of it.",
+        "Hosts got proper house rules too: lock your door, let each visitor in when they knock, and choose what guests may use."
+      ],
+      "zh-Hans": [
+        "新的“一起”菜单，装下了和朋友一起做的所有事：一起拍照并收进相册、做回忆册、看城市动态，还能设置状态，让朋友知道你在忙什么。",
+        "和朋友一起在海边看日落，会收到一张那一刻的明信片。",
+        "房主也有了自己的规矩：可以锁门，每位访客敲门时由你决定让不让进，还能设置客人可以用哪些东西。"
+      ],
+      "zh-Hant": [
+        "新的“一起”選單，裝下了和朋友一起做的所有事：一起拍照並收進相簿、做回憶冊、看城市動態，還能設定狀態，讓朋友知道你在忙什麼。",
+        "和朋友一起在海邊看日落，會收到一張那一刻的明信片。",
+        "房主也有了自己的規矩：可以鎖門，每位訪客敲門時由你決定讓不讓進，還能設定客人可以用哪些東西。"
+      ],
+      "es": [
+        "El menú de actividades reúne fotos y álbumes, recuerdos, novedades de la ciudad y estados. Al ver juntos la puesta de sol recibís una postal. En casa puedes cerrar la puerta, decidir quién entra cuando llaman y qué pueden usar las visitas."
+      ],
+      "ja": [
+        "一緒に撮った写真や思い出のアルバム、街の近況、自分の状態を一つのメニューにまとめました。海辺で一緒に夕日を見ると絵はがきが届きます。家では鍵をかけて、誰を招くか、何を使えるかも決められます。"
+      ],
+      "ko": [
+        "사진, 앨범, 추억 만들기, 도시 소식과 상태 설정을 한 메뉴에 모았어요. 해변에서 함께 노을을 보면 엽서가 도착해요. 집주인은 문을 잠그고 누가 들어올지, 손님이 무엇을 쓸 수 있을지 정할 수 있어요."
+      ],
+      "ru": [
+        "В одном меню собраны снимки, альбомы воспоминаний, городские новости и статусы. За совместный закат на пляже вы получите открытку. Дома можно запирать дверь, решать, кого впускать, и выбирать доступные гостям предметы."
+      ],
+      "fr": [
+        "Un menu regroupe photos, album de souvenirs, vie du quartier et statut pour les amis. Regardez le coucher du soleil ensemble pour recevoir une carte postale. Chez vous, verrouillez la porte, choisissez qui peut entrer et ce que les invités peuvent utiliser."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": {
+      "en": "Karaoke rooms, a hotel lobby and a gallery",
+      "zh-Hans": "卡拉歌厅包厢、酒店大堂和美术馆",
+      "zh-Hant": "卡拉歌廳包廂、酒店大堂和美術館",
+      "es": "Karaoke, hotel y galería",
+      "ja": "カラオケ、ホテル、美術館",
+      "ko": "노래방과 호텔 로비, 미술관",
+      "ru": "Караоке, гостиница и галерея",
+      "fr": "Karaoké, hôtel et galerie"
+    },
+    "body": {
+      "en": [
+        "Three new places for a night out: book a private room at Nora Karaoke inside Star Karaoke, meet up in the Mirador lobby at the Hollywood boulevard hotel, or wander through Form Space at the art museum.",
+        "A booked karaoke room becomes a party for the host's friends."
+      ],
+      "zh-Hans": [
+        "三个晚上出去玩的新去处：在 Star Karaoke 里的 Nora Karaoke 订一间包厢，在好莱坞大道上的老牌酒店的 Mirador 大堂碰头，或者去 美术馆 的 Form Space 逛一逛。",
+        "订好的 卡拉歌厅包厢会变成房主好友们的派对。"
+      ],
+      "zh-Hant": [
+        "三個晚上出去玩的新去處：在 Star Karaoke 裡的 Nora Karaoke 訂一間包廂，在好萊塢大道上的老牌酒店的 Mirador 大堂碰頭，或者去 美術館 的 Form Space 逛一逛。",
+        "訂好的 卡拉歌廳包廂會變成房主好友們的派對。"
+      ],
+      "es": [
+        "Reserva una sala en Nora Karaoke dentro de Star Karaoke, queda en el vestíbulo Mirador del hotel del bulevar de Hollywood o visita Form Space en el museo. Las salas reservadas se convierten en fiestas para los amigos del anfitrión."
+      ],
+      "ja": [
+        "Star Karaoke の Nora Karaoke で個室を予約したり、ハリウッドのホテルのロビー Mirador で待ち合わせたり、美術館の Form Space を訪れたりできます。予約した個室は友達とのパーティー会場になります。"
+      ],
+      "ko": [
+        "Star Karaoke 안의 Nora Karaoke에 방을 예약하거나 할리우드 호텔의 Mirador 로비에서 만나고 미술관의 Form Space를 둘러보세요. 예약한 방에서는 방장의 친구들과 파티를 열 수 있어요."
+      ],
+      "ru": [
+        "Забронируйте комнату Nora Karaoke в Star Karaoke, встретьтесь в холле Mirador отеля на бульваре в Голливуде или загляните в Form Space в музее. В забронированной комнате можно устроить вечеринку для друзей хозяина."
+      ],
+      "fr": [
+        "Réservez un salon Nora Karaoke chez Star Karaoke, retrouvez-vous dans le hall Mirador de l’hôtel du boulevard à Hollywood ou visitez Form Space au musée. Un salon réservé devient une fête pour les amis de l’hôte."
+      ]
+    },
+    "tags": [
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "title": {
+      "en": "New spots on the block",
+      "zh-Hans": "街上开了好多新店",
+      "zh-Hant": "街上開了好多新店",
+      "es": "Tiendas del barrio",
+      "ja": "街の新しい店",
+      "ko": "거리의 새 가게들",
+      "ru": "Новые магазины на улице",
+      "fr": "Du nouveau dans la rue"
+    },
+    "body": {
+      "en": [
+        "Koreatown got Level Up Arcade and Side B Records, Venice got Curb Skate Supply, and Santa Monica got Sol Citrus, a juice bar in a sunny courtyard.",
+        "Also new: Side A Records in Hollywood, the Stem & Story florist in Koreatown and the Shift Cycle Works bike shop downtown, plus fresh layouts for a tea bar, a gelato shop, a rice-roll diner and the Venice taco stand."
+      ],
+      "zh-Hans": [
+        "韩国城开了 Level Up Arcade 电玩城和 Side B Records 唱片行，威尼斯开了 Curb Skate Supply 滑板店，圣莫尼卡多了一家开在阳光庭院里的果汁吧 Sol Citrus。",
+        "还有好莱坞的 Side A Records 唱片行、韩国城的 Stem & Story 花店、市中心的 Shift Cycle Works 自行车行；奶茶吧、意式冰淇淋店、饭卷小馆和威尼斯的塔可摊也都换了新布局。"
+      ],
+      "zh-Hant": [
+        "韓國城開了 Level Up Arcade 電玩城和 Side B Records 唱片行，威尼斯開了 Curb Skate Supply 滑板店，聖塔莫尼卡多了一家開在陽光庭院裡的果汁吧 Sol Citrus。",
+        "還有好萊塢的 Side A Records 唱片行、韓國城的 Stem & Story 花店、市中心的 Shift Cycle Works 腳踏車行；奶茶吧、意式冰淇淋店、飯卷小館和威尼斯的塔可攤也都換了新佈局。"
+      ],
+      "es": [
+        "En Koreatown abren Level Up Arcade, Side B Records y la floristería Stem & Story. En Venice llega Curb Skate Supply y en Santa Mónica el patio soleado de Sol Citrus. También abren Side A Records en Hollywood y Shift Cycle Works en el centro. Renovamos la tetería, la heladería, el local de rollos de arroz y el puesto de tacos."
+      ],
+      "ja": [
+        "コリアタウンに Level Up Arcade、Side B Records、花屋の Stem & Story、ベニスに Curb Skate Supply、サンタモニカに Sol Citrus が開店。ハリウッドには Side A Records、中心街には Shift Cycle Works が加わり、茶店、ジェラート店、のり巻き店、タコス屋台の配置も変わりました。"
+      ],
+      "ko": [
+        "코리아타운에 Level Up Arcade, Side B Records와 꽃집 Stem & Story가 문을 열었어요. 베니스에는 Curb Skate Supply, 산타모니카에는 햇살 드는 안뜰의 Sol Citrus, 할리우드에는 Side A Records, 도심에는 Shift Cycle Works가 생겼어요. 찻집, 젤라토 가게, 김밥집과 타코 가판대도 재배치했어요."
+      ],
+      "ru": [
+        "В Корейском квартале открылись Level Up Arcade, Side B Records и цветочный магазин Stem & Story. В Венисе появился Curb Skate Supply, в Санта-Монике — солнечный дворик Sol Citrus, в Голливуде — Side A Records, а в центре — Shift Cycle Works. Изменилась планировка чайной, кафе с мороженым, закусочной с рисовыми рулетами и киоска тако."
+      ],
+      "fr": [
+        "Koreatown accueille Level Up Arcade, Side B Records et le fleuriste Stem & Story. Venice reçoit Curb Skate Supply et Santa Monica le patio de Sol Citrus. Side A Records ouvre à Hollywood et Shift Cycle Works au centre. Le salon de thé, le glacier, le restaurant de rouleaux de riz et le stand de tacos ont été réaménagés."
+      ]
+    },
+    "tags": [
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "title": {
+      "en": "A real building to come home to",
+      "zh-Hans": "回家，有了真正的公寓楼",
+      "zh-Hant": "回家，有了真正的公寓樓",
+      "es": "Una torre donde vivir",
+      "ja": "帰る場所は高層住宅",
+      "ko": "집으로 돌아갈 아파트",
+      "ru": "Дом, куда хочется вернуться",
+      "fr": "Un immeuble où rentrer"
+    },
+    "body": {
+      "en": [
+        "Every new player now gets a studio in one of four starter towers: Wilshire in Koreatown, Marquee in Hollywood, Coastline in Santa Monica and Foundry in Downtown.",
+        "Each has a lobby with a concierge, lifts up all 55 floors of homes, corridors where friends can knock on your door, a shared laundry, and rooms for residents: a cowork space, a club, a parcel room and a reuse room.",
+        "Back in your studio, decorate mode lets you pick one of three floor plans and fill it from the Home Shop."
+      ],
+      "zh-Hans": [
+        "现在每位新玩家都会在四栋公寓楼之一拿到一间小公寓：韩国城的 Wilshire、好莱坞的 Marquee、圣莫尼卡的 Coastline 和市中心的 Foundry。",
+        "每栋楼都有带前台的大堂、能到 55 层住户楼层的电梯、朋友可以来敲门的走廊、共用洗衣房，还有住户专属的房间：共享办公室、俱乐部、快递室和二手交换室。",
+        "回到自己的小公寓，用布置模式从三种户型里选一种，再去 Home Shop 把家填满。"
+      ],
+      "zh-Hant": [
+        "現在每位新玩家都會在四棟公寓樓之一拿到一間小公寓：韓國城的 Wilshire、好萊塢的 Marquee、聖塔莫尼卡的 Coastline 和市中心的 Foundry。",
+        "每棟樓都有帶前臺的大堂、能到 55 層住戶樓層的電梯、朋友可以來敲門的走廊、共用洗衣房，還有住戶專屬的房間：共享辦公室、俱樂部、快遞室和二手交換室。",
+        "回到自己的小公寓，用佈置模式從三種戶型裡選一種，再去 Home Shop 把家填滿。"
+      ],
+      "es": [
+        "Al empezar recibes un estudio en Wilshire, Marquee, Coastline o Foundry, en Koreatown, Hollywood, Santa Mónica o el centro. Hay conserjería, ascensores para 55 plantas, puertas donde llamar, lavandería y espacios para trabajar, reunirse, recibir paquetes e intercambiar objetos. Elige una de tres distribuciones y amuebla tu casa en Home Shop."
+      ],
+      "ja": [
+        "最初の部屋はコリアタウンの Wilshire、ハリウッドの Marquee、サンタモニカの Coastline、中心街の Foundry のいずれか。受付、55階までのエレベーター、友達が訪ねられる廊下、洗濯室のほか、仕事、交流、宅配、交換用の部屋があります。三つの間取りから選び、Home Shop で家具をそろえられます。"
+      ],
+      "ko": [
+        "처음에는 코리아타운의 Wilshire, 할리우드의 Marquee, 산타모니카의 Coastline, 도심의 Foundry 중 한 곳에서 원룸을 받아요. 안내 데스크와 55층까지 가는 엘리베이터, 친구가 노크할 수 있는 복도, 세탁실, 공유 사무실, 모임방, 택배실과 나눔방이 있어요. 평면 세 가지 중 하나를 고르고 Home Shop에서 가구를 채워요."
+      ],
+      "ru": [
+        "Новичкам достаётся студия в одном из четырёх домов — Wilshire в Корейском квартале, Marquee в Голливуде, Coastline в Санта-Монике или Foundry в центре. В каждом есть консьерж, лифты на 55 жилых этажей, двери для визитов друзей, прачечная и комнаты для работы, встреч, посылок и обмена вещами. Выберите одну из трёх планировок и мебель из Home Shop."
+      ],
+      "fr": [
+        "Chaque nouveau joueur reçoit un studio à Wilshire, Marquee, Coastline ou Foundry, à Koreatown, Hollywood, Santa Monica ou au centre. Il y a une conciergerie, des ascenseurs pour 55 étages, des portes où frapper, une buanderie et des salles pour travailler, se retrouver, retirer des colis ou échanger des objets. Trois plans et Home Shop permettent de personnaliser le studio."
+      ]
+    },
+    "tags": [
+      "buildings",
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "title": {
+      "en": "Faces with feelings",
+      "zh-Hans": "会表达心情的脸",
+      "zh-Hant": "會表達心情的臉",
+      "es": "Caras que expresan emociones",
+      "ja": "表情豊かな顔",
+      "ko": "표정이 살아난 얼굴",
+      "ru": "Лица с характером",
+      "fr": "Des visages expressifs"
+    },
+    "body": {
+      "en": [
+        "Characters got new faces in the style of our poster: bigger eyes, little drawn mouths and brows, soft blush, and expressions that change when they laugh or chat.",
+        "Skin tones are brighter and less orange, and everyone has a softer, matte toy finish."
+      ],
+      "zh-Hans": [
+        "角色们换上了和海报一样风格的新脸：更大的眼睛、画出来的小嘴巴和眉毛、淡淡的腮红，聊天和大笑时表情也会跟着变。",
+        "肤色更明亮，不再偏橙，每个人都有一层柔和的哑光玩具质感。"
+      ],
+      "zh-Hant": [
+        "角色們換上了和海報一樣風格的新臉：更大的眼睛、畫出來的小嘴巴和眉毛、淡淡的腮紅，聊天和大笑時表情也會跟著變。",
+        "膚色更明亮，不再偏橙，每個人都有一層柔和的啞光玩具質感。"
+      ],
+      "es": [
+        "Ojos más grandes, cejas y bocas dibujadas y un toque de rubor acercan las caras al estilo del cartel. Cambian al hablar o reír. Aclaramos los tonos de piel, redujimos el naranja y suavizamos el acabado mate."
+      ],
+      "ja": [
+        "ポスターに合わせて目を大きくし、口や眉を描き、頬に少し色を足しました。話したり笑ったりすると表情が変わります。肌色はオレンジを抑えて明るくし、柔らかなつや消しに仕上げました。"
+      ],
+      "ko": [
+        "포스터처럼 눈을 키우고 입과 눈썹을 그리고 볼에 색을 더했어요. 대화하거나 웃을 때 표정도 달라져요. 피부는 주황빛을 줄이고 밝게 조정해 부드러운 무광 질감을 냈어요."
+      ],
+      "ru": [
+        "Крупные глаза, нарисованные брови, губы и лёгкий румянец напоминают героев плаката. Выражения меняются при разговоре и смехе. Оттенки кожи стали светлее и менее оранжевыми, с мягкой матовой поверхностью."
+      ],
+      "fr": [
+        "De grands yeux, une bouche et des sourcils dessinés et un léger blush rappellent les affiches. Les expressions suivent la parole et les rires. Les teints sont plus clairs, moins orangés, avec un fini mat tout doux."
+      ]
+    },
+    "tags": [
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "title": {
+      "en": "A warmer, toy-town LA",
+      "zh-Hans": "更温暖的玩具小镇洛杉矶",
+      "zh-Hant": "更溫暖的玩具小鎮洛杉磯",
+      "es": "Una ciudad de juguete más cálida",
+      "ja": "温かみのあるミニチュアの街",
+      "ko": "더 따뜻해진 장난감 도시",
+      "ru": "Тёплые краски игрушечного города",
+      "fr": "Une ville miniature plus chaleureuse"
+    },
+    "body": {
+      "en": [
+        "The whole city went through a few art passes: warmer colors, rounder toy-like buildings, and streets that feel much closer to the real Melrose Avenue.",
+        "LA's trees arrived too: fan palms, date palms, flowering jacarandas and leafy street trees. Shops and homes now sit on a pale-blue backdrop instead of a dark stage."
+      ],
+      "zh-Hans": [
+        "整座城市经过了几轮美术打磨：颜色更暖，建筑更圆润、更像玩具，街道也更接近真实的 梅尔罗斯大道。",
+        "洛杉矶的树也种上了：扇叶棕榈、海枣、开花的蓝花楹，还有枝叶茂盛的行道树。商店和家里的背景从暗色舞台换成了浅蓝色。"
+      ],
+      "zh-Hant": [
+        "整座城市經過了幾輪美術打磨：顏色更暖，建築更圓潤、更像玩具，街道也更接近真實的 梅爾羅斯大道。",
+        "洛杉磯的樹也種上了：扇葉棕櫚、海棗、開花的藍花楹，還有枝葉茂盛的行道樹。商店和家裡的背景從暗色舞臺換成了淺藍色。"
+      ],
+      "es": [
+        "Dimos calidez y curvas a los edificios y acercamos las calles al aspecto de Melrose Avenue. Plantamos palmeras de abanico, datileras, jacarandas y árboles frondosos. Las tiendas y viviendas cambiaron el fondo oscuro por azul claro."
+      ],
+      "ja": [
+        "配色を温かくし、建物に丸みを加え、通りをメルローズアベニューに近づけました。扇形のヤシ、ナツメヤシ、ジャカランダや街路樹を植え、店や家の背景を暗い色から水色に変えました。"
+      ],
+      "ko": [
+        "색을 따뜻하게 하고 건물을 둥글게 다듬었어요. 거리는 멜로즈 애비뉴에 가깝게 바꾸고 부채야자, 대추야자, 자카란다와 풍성한 가로수를 심었어요. 상점과 집의 어두운 배경은 하늘색으로 바꿨어요."
+      ],
+      "ru": [
+        "Мы сделали цвета теплее, здания округлее, а улицы ближе к Мелроуз-авеню. Появились веерные и финиковые пальмы, цветущие жакаранды и тенистые деревья. В домах и магазинах тёмный фон сменился голубым."
+      ],
+      "fr": [
+        "Nous avons réchauffé les couleurs, arrondi les bâtiments et rapproché les rues de Melrose Avenue. Palmiers éventails, dattiers, jacarandas et grands arbres bordent les rues. Les arrière-plans sombres des commerces et logements sont devenus bleu clair."
+      ]
+    },
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": {
+      "en": "Hello, Los Angeles",
+      "zh-Hans": "你好，洛杉矶",
+      "zh-Hant": "你好，洛杉磯",
+      "es": "Hola, Los Ángeles",
+      "ja": "こんにちは、ロサンゼルス",
+      "ko": "안녕, 로스앤젤레스",
+      "ru": "Здравствуй, Лос-Анджелес",
+      "fr": "Bonjour, Los Angeles"
+    },
+    "body": {
+      "en": [
+        "LetsMeetVerse started as a small online life sim set in real Los Angeles: Santa Monica, Venice, Hollywood, Koreatown, Downtown and Mid-City, all on one map.",
+        "From the first day you could rent a bike, skate in Venice, take a surf lesson, sing karaoke, and play on your phone or your computer.",
+        "This is how the pier looked back then. It has come a long way."
+      ],
+      "zh-Hans": [
+        "LetsMeetVerse 一开始是一个小小的线上生活模拟游戏，设定在真实的洛杉矶：圣莫尼卡、威尼斯、好莱坞、韩国城、市中心和中城，都在同一张地图上。",
+        "第一天就可以租单车、去威尼斯玩滑板、上冲浪课、唱歌，手机和电脑都能玩。",
+        "这是当时码头的样子。之后变化可大了。"
+      ],
+      "zh-Hant": [
+        "LetsMeetVerse 一開始是一個小小的線上生活模擬遊戲，設定在真實的洛杉磯：聖塔莫尼卡、威尼斯、好萊塢、韓國城、市中心和中城，都在同一張地圖上。",
+        "第一天就可以租單車、去威尼斯玩滑板、上衝浪課、唱歌，手機和電腦都能玩。",
+        "這是當時碼頭的樣子。之後變化可大了。"
+      ],
+      "es": [
+        "LetsMeetVerse empezó como un pequeño simulador en línea con Santa Mónica, Venice, Hollywood, Koreatown, el centro y la zona central en el mismo mapa. Desde el primer día podías alquilar bicis, patinar en Venice, aprender a surfear y cantar en el karaoke desde el móvil o el ordenador. El muelle ha cambiado mucho desde entonces."
+      ],
+      "ja": [
+        "LetsMeetVerse はサンタモニカ、ベニス、ハリウッド、コリアタウン、中心街とミッドシティを一枚の地図に収めた小さなゲームから始まりました。初日からスマートフォンとパソコンで自転車、スケートボード、サーフィン教室、カラオケが楽しめました。当時から桟橋も大きく変わりました。"
+      ],
+      "ko": [
+        "LetsMeetVerse는 산타모니카와 베니스, 할리우드, 코리아타운, 도심과 미드시티를 한 지도에 담은 작은 게임으로 시작했어요. 첫날부터 모바일과 컴퓨터에서 자전거를 빌리고 베니스에서 보드를 타고 서핑을 배우거나 노래를 부를 수 있었어요. 그 뒤로 부두도 많이 변했어요."
+      ],
+      "ru": [
+        "LetsMeetVerse начиналась с небольшой карты, объединившей Санта-Монику, Венис, Голливуд, Корейский квартал, центр и Мид-Сити. С первого дня на телефоне и компьютере можно было брать велосипед, кататься на скейте в Венисе, учиться сёрфингу и петь в караоке. С тех пор пирс сильно изменился."
+      ],
+      "fr": [
+        "LetsMeetVerse a débuté avec Santa Monica, Venice, Hollywood, Koreatown, le centre et les quartiers centraux sur une carte. Dès le premier jour, on pouvait louer un vélo, faire du skate à Venice, apprendre le surf et chanter sur téléphone et ordinateur. La jetée a bien changé depuis."
+      ]
+    },
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": {
+      "en": "Landmarks you'll recognize",
+      "zh-Hans": "一眼就能认出的地标",
+      "zh-Hant": "一眼就能認出的地標",
+      "es": "Lugares que reconocerás",
+      "ja": "見覚えのある街の名所",
+      "ko": "낯익은 명소들",
+      "ru": "Знакомые достопримечательности",
+      "fr": "Des repères familiers"
+    },
+    "body": {
+      "en": [
+        "Hollywood got the grand movie palace, a classic stage theatre, an old picture house and a historic boulevard hotel, with a pool, a bar and rooms for the night.",
+        "Downtown got Silverwave Hall, Central Commons Market, the Ironcourt building and the Jade Clock tower, and Koreatown got its malls with food courts."
+      ],
+      "zh-Hans": [
+        "好莱坞有了电影宫、老牌舞台剧院、老电影院和大道上的老牌酒店，酒店里有泳池、酒吧，还能住一晚。",
+        "市中心有了Silverwave Hall、Central Commons Market、Ironcourt 大楼和 Jade Clock 钟楼，韩国城也有了带美食广场的商场。"
+      ],
+      "zh-Hant": [
+        "好萊塢有了電影宮、老牌舞臺劇院、老電影院和大道上的老牌酒店，酒店裡有泳池、酒吧，還能住一晚。",
+        "市中心有了Silverwave Hall、Central Commons Market、Ironcourt 大樓和 Jade Clock 鐘樓，韓國城也有了帶美食廣場的商場。"
+      ],
+      "es": [
+        "Hollywood estrenó un palacio del cine, un teatro clásico, un cine antiguo y un hotel histórico con piscina, bar y habitaciones. El centro recibió Silverwave Hall, Central Commons Market, Ironcourt y la torre Jade Clock. En Koreatown abrieron centros comerciales con zonas de restauración."
+      ],
+      "ja": [
+        "ハリウッドに豪華な映画館、舞台劇場、古い映画館、プールやバーのある老舗ホテルが加わりました。中心街には Silverwave Hall、Central Commons Market、Ironcourt、Jade Clock の塔、コリアタウンには飲食広場付きの商業施設ができました。"
+      ],
+      "ko": [
+        "할리우드에 대형 영화관, 고전 극장, 옛 영화관과 수영장, 바, 객실이 있는 유서 깊은 호텔을 더했어요. 도심에는 Silverwave Hall, Central Commons Market, Ironcourt와 Jade Clock 시계탑이, 코리아타운에는 푸드 코트가 있는 쇼핑몰이 생겼어요."
+      ],
+      "ru": [
+        "В Голливуде появились кинодворец, классический театр, старый кинотеатр и исторический отель с бассейном, баром и номерами. В центре открылись Silverwave Hall, Central Commons Market, здание Ironcourt и башня Jade Clock. В Корейском квартале есть торговые центры с ресторанными двориками."
+      ],
+      "fr": [
+        "Hollywood a reçu un palais du cinéma, un théâtre classique, un vieux cinéma et un hôtel historique avec piscine, bar et chambres. Au centre, on trouve Silverwave Hall, Central Commons Market, Ironcourt et la tour Jade Clock. Koreatown a ses centres commerciaux et ses espaces de restauration."
+      ]
+    },
+    "tags": [
+      "buildings"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": {
+      "en": "Own a piece of the city",
+      "zh-Hans": "买下城市的一角",
+      "zh-Hant": "買下城市的一角",
+      "es": "Un rincón de la ciudad en propiedad",
+      "ja": "街の一角を自分のものに",
+      "ko": "도시 한편을 내 것으로",
+      "ru": "Свой уголок города",
+      "fr": "Un bout de ville à vous"
+    },
+    "body": {
+      "en": [
+        "Every shop, home and landmark goes up for auction. Win one and it's yours to keep: collect income from the business inside, run your own counter with your own products and prices, or sell it on.",
+        "Billboards are auctions too. Win a board and your picture goes up over the street. And money is now coins, with a rich list for the city's biggest savers."
+      ],
+      "zh-Hans": [
+        "每一家店、每一处住宅和地标都可以拍卖。拍下来就永远是你的：可以收店里的生意分成，开一个自己的柜台、自己定商品和价格，也可以转手卖掉。",
+        "广告牌也能竞拍，拍下后你的图片就会挂在街上。游戏里的钱换成了金币，还有一个城市富豪榜。"
+      ],
+      "zh-Hant": [
+        "每一家店、每一處住宅和地標都可以拍賣。拍下來就永遠是你的：可以收店裡的生意分成，開一個自己的櫃檯、自己定商品和價格，也可以轉手賣掉。",
+        "廣告牌也能競拍，拍下後你的圖片就會掛在街上。遊戲裡的錢換成了金幣，還有一個城市富豪榜。"
+      ],
+      "es": [
+        "Puedes conseguir tiendas, casas y edificios emblemáticos en subasta. Son tuyos hasta que los vendas. Recibe parte de los ingresos o abre un mostrador con tus productos y precios. También puedes pujar por vallas para mostrar imágenes. La ciudad estrena monedas y una clasificación de fortunas."
+      ],
+      "ja": [
+        "店や家、名所を競売で落札し、手放すまで所有できます。売上の一部を受け取ったり、自分の売り場で商品と価格を決めたりできます。看板を落札して画像を掲示することもできます。通貨はコインになり、資産ランキングも登場しました。"
+      ],
+      "ko": [
+        "상점, 주택과 명소를 경매에서 사면 다시 팔 때까지 소유해요. 수익을 나눠 받거나 직접 판매대를 열고 상품과 가격을 정할 수 있어요. 광고판도 낙찰받아 이미지를 걸 수 있어요. 게임 화폐는 코인으로 바뀌었고 부자 순위도 생겼어요."
+      ],
+      "ru": [
+        "Магазины, дома и достопримечательности можно приобрести на торгах и владеть ими до перепродажи. Получайте долю выручки или открывайте прилавок со своими товарами и ценами. На торгах доступны и щиты для ваших изображений. Появились монеты и рейтинг богатейших жителей."
+      ],
+      "fr": [
+        "Achetez boutiques, logements et monuments aux enchères. Vous les gardez jusqu’à la revente et pouvez percevoir une part des recettes ou choisir produits et prix à votre comptoir. Les panneaux aussi se louent aux enchères pour afficher vos images. Les pièces et le classement des fortunes font leur apparition."
+      ]
+    },
+    "tags": [
+      "systems"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": {
+      "en": "Getting around, and a dog of your own",
+      "zh-Hans": "出门的方式，还有属于你的狗狗",
+      "zh-Hant": "出門的方式，還有屬於你的狗狗",
+      "es": "Cómo moverte y adoptar un perro",
+      "ja": "街の移動と愛犬",
+      "ko": "이동 수단과 나만의 반려견",
+      "ru": "Транспорт и собственная собака",
+      "fr": "Se déplacer avec son chien"
+    },
+    "body": {
+      "en": [
+        "Buses run along the big boulevards, taxis and rideshares pick you up at the curb, bike-share docks are all over town, and you can carpool with friends in an open-top car where everyone can see you. Cars need fuel, so the gas stations matter now.",
+        "You can also adopt a dog at a pet shop. It trots after you wherever you go, and the new parks have dog runs, playgrounds and half-courts for pickup basketball."
+      ],
+      "zh-Hans": [
+        "大马路上有公交车，出租车和网约车在路边接你，共享单车到处都有，还能和朋友开敞篷车拼车，路上的人都看得到你们。车要加油，加油站也派上用场了。",
+        "还可以在宠物店领养一只狗狗，你走到哪它就跟到哪。新开的公园里有遛狗区、游乐场和可以打街头篮球的半场。"
+      ],
+      "zh-Hant": [
+        "大馬路上有公車，計程車和網約車在路邊接你，共享單車到處都有，還能和朋友開敞篷車拼車，路上的人都看得到你們。車要加油，加油站也派上用場了。",
+        "還可以在寵物店領養一隻狗狗，你走到哪它就跟到哪。新開的公園裡有遛狗區、遊樂場和可以打街頭籃球的半場。"
+      ],
+      "es": [
+        "Hay autobuses, taxis y coches con conductor, bicicletas compartidas y descapotables para viajar con amigos a la vista de todos. Los coches necesitan combustible. Puedes adoptar un perro que te siga y visitar el parque con zona canina, juegos infantiles y media pista de baloncesto."
+      ],
+      "ja": [
+        "バス、タクシー、配車サービス、レンタサイクル、友達と乗れるオープンカーがあります。車には給油が必要です。ペットショップで迎えた犬は後をついてきます。公園にはドッグラン、遊び場、バスケのハーフコートを設けました。"
+      ],
+      "ko": [
+        "버스와 택시, 호출 차량, 공유 자전거가 생겼어요. 친구와 오픈카를 타면 지나가는 사람들도 볼 수 있어요. 자동차에는 주유가 필요해요. 동물 가게에서 입양한 개는 어디든 따라와요. 공원에는 반려견 놀이터와 어린이 놀이터, 농구 반코트가 있어요."
+      ],
+      "ru": [
+        "Есть автобусы, такси, машины по вызову, прокатные велосипеды и кабриолеты, в которых все видят вас с друзьями. Машинам нужно топливо. Собака из зоомагазина будет ходить за вами. В парке есть место для выгула, детская площадка и половина баскетбольной площадки."
+      ],
+      "fr": [
+        "Bus, taxis, voitures avec chauffeur, vélos partagés et cabriolets permettent de circuler entre amis, à la vue de tous. Les voitures ont besoin de carburant. Adoptez un chien qui vous suivra partout. Le parc propose un espace canin, des jeux et un demi-terrain de basket."
+      ]
+    },
+    "tags": [
+      "world",
+      "characters"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": {
+      "en": "Friends, family and the Match app",
+      "zh-Hans": "朋友、家人和交友应用",
+      "zh-Hant": "朋友、家人和交友應用程式",
+      "es": "Amistad, familia y citas",
+      "ja": "友達、家族、出会い",
+      "ko": "친구, 가족과 만남",
+      "ru": "Друзья, семья и знакомства",
+      "fr": "Amis, famille et rencontres"
+    },
+    "body": {
+      "en": [
+        "Friendships grow in levels now, and you can build a family tree: partner, spouse, siblings, parents and children.",
+        "Visit a friend's studio when they're home, throw a party, join the daily city events, or open the Match app to find people who like the same things you do (dating is 18+ only)."
+      ],
+      "zh-Hans": [
+        "友情现在会一级一级地升温，还可以组建家族树：伴侣、配偶、兄弟姐妹、父母和孩子。",
+        "朋友在家时可以去串门，可以开派对、参加每天的城市活动，也可以打开交友应用 找兴趣相投的人（恋爱功能仅限 18 岁以上）。"
+      ],
+      "zh-Hant": [
+        "友情現在會一級一級地升溫，還可以組建家族樹：伴侶、配偶、兄弟姐妹、父母和孩子。",
+        "朋友在家時可以去串門，可以開派對、參加每天的城市活動，也可以開啟交友應用程式 找興趣相投的人（戀愛功能僅限 18 歲以上）。"
+      ],
+      "es": [
+        "Las amistades avanzan por niveles. Tu árbol familiar admite parejas, cónyuges, hermanos, padres e hijos. Puedes visitar a tus amigos si están en casa, organizar fiestas, sumarte a eventos diarios y buscar afinidades en la aplicación de citas. El romance es para mayores de edad a partir de los 18 años."
+      ],
+      "ja": [
+        "親しさには段階があり、恋人、配偶者、きょうだい、親子で家系図を作れます。在宅の友達を訪ね、パーティーや日替わり行事に参加し、出会いのアプリで趣味の合う人を探せます。恋愛機能は18歳以上限定です。"
+      ],
+      "ko": [
+        "우정이 단계별로 깊어지고 연인, 배우자, 형제자매, 부모와 자녀로 가계도를 만들 수 있어요. 친구가 집에 있으면 놀러 가고 파티와 매일 열리는 도시 행사에도 참여해요. 관심사가 맞는 사람을 만나는 앱의 연애 기능은 만 18세 이상만 쓸 수 있어요."
+      ],
+      "ru": [
+        "Дружба развивается по уровням. В семейное древо входят партнёры, супруги, братья, сёстры, родители и дети. Навещайте друзей, когда они дома, устраивайте вечеринки и участвуйте в ежедневных событиях. Приложение знакомств ищет людей с общими интересами. Романтические отношения доступны с 18 лет."
+      ],
+      "fr": [
+        "Les amitiés évoluent par niveaux et l’arbre familial accueille partenaires, conjoints, frères, sœurs, parents et enfants. Rendez visite aux amis présents, organisez des fêtes et participez aux événements quotidiens. L’application de rencontres rapproche les personnes ayant les mêmes centres d’intérêt. Les relations amoureuses sont réservées aux 18 ans et plus."
+      ]
+    },
+    "tags": [
+      "interactions",
+      "systems"
+    ]
+  }
 ]

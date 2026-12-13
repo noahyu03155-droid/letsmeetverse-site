@@ -1,87 +1,286 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Dev Diary · LetsMeetVerse</title>
-  <meta name="description" content="Notes and short films from the people building Santa Monica Date Night, Bellwater and the worlds of LetsMeetVerse.">
-  <meta name="theme-color" content="#110f21">
-  <link rel="canonical" href="https://letsmeetverse.com/diary/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LetsMeetVerse">
-  <meta property="og:title" content="Dev Diary · LetsMeetVerse">
-  <meta property="og:description" content="Notes and short films from the people building Santa Monica Date Night, Bellwater and the worlds of LetsMeetVerse.">
-  <meta property="og:url" content="https://letsmeetverse.com/diary/">
-  <meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lights in the carousel hall on Seabreeze Pier at dusk">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-  <link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/date-night/fonts/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" href="/fonts/cjk.css">
-  <link rel="stylesheet" href="/assets/pier/coast.css">
-  <script defer src="/assets/date-night/site.js"></script>
-  <link rel="alternate" type="application/json" href="/diary/entries.json" title="LetsMeetVerse Dev Diary">
-  <link rel="stylesheet" href="/diary/diary.css">
-  <script defer src="/diary/diary.js"></script>
-  <script defer src="/hit.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dev Diary · LetsMeetVerse</title>
+<meta name="description" content="Notes and short films from the places we’re building.">
+<meta name="theme-color" content="#100f22">
+
+<link rel="canonical" href="https://letsmeetverse.com/diary/">
+<link rel="alternate" hreflang="en" href="https://letsmeetverse.com/diary/">
+<link rel="alternate" hreflang="zh-Hans" href="https://letsmeetverse.com/zh-Hans/diary/">
+<link rel="alternate" hreflang="zh-Hant" href="https://letsmeetverse.com/zh-Hant/diary/">
+<link rel="alternate" hreflang="es" href="https://letsmeetverse.com/es/diary/">
+<link rel="alternate" hreflang="ja" href="https://letsmeetverse.com/ja/diary/">
+<link rel="alternate" hreflang="ko" href="https://letsmeetverse.com/ko/diary/">
+<link rel="alternate" hreflang="ru" href="https://letsmeetverse.com/ru/diary/">
+<link rel="alternate" hreflang="fr" href="https://letsmeetverse.com/fr/diary/">
+<link rel="alternate" hreflang="x-default" href="https://letsmeetverse.com/diary/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LetsMeetVerse">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://letsmeetverse.com/diary/">
+<meta property="og:title" content="Dev Diary · LetsMeetVerse">
+<meta property="og:description" content="Notes and short films from the places we’re building.">
+<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
+<meta property="og:image:alt" content="Light spills through the arched windows of the carousel hall at dusk">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dev Diary · LetsMeetVerse">
+<meta name="twitter:description" content="Notes and short films from the places we’re building.">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
+<meta name="twitter:image:alt" content="Light spills through the arched windows of the carousel hall at dusk">
+<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<script src="/assets/pier/site.js"></script>
+<link rel="stylesheet" href="/fonts/cjk.css">
+<link rel="stylesheet" href="/assets/pier/coast.css">
+
+<script type="application/json" id="words">{"lang":"en"}</script>
+<script defer src="/assets/pier/coast.js"></script>
+<script defer src="/diary/diary.js"></script>
+<script defer src="/hit.js"></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
-  <header>
-    <nav class="wrap" aria-label="Main">
-      <a class="brand" href="/"><img width="44" height="38" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
-      <details class="home-menu" open>
-        <summary><span class="hamburger"></span><span class="sr" data-zh="菜单">Menu</span></summary>
-        <div class="links">
-          <a href="/#date-night" data-zh="约会之夜">Date Night</a>
-          <a href="/#places" data-zh="探索世界">Worlds</a>
-          <a href="/diary/" aria-current="page" data-zh="开发日志">Dev Diary</a>
-          <a href="/early-access/" data-zh="抢先体验">Early Access</a>
-          <a href="/login/" class="login" data-zh="登录">Log in</a>
-        </div>
-      </details>
-      <div class="home-register">
-        <div class="language" role="group" aria-label="Language">
-          <button type="button" lang="en" data-lang="en">EN</button>
-          <button type="button" lang="zh-CN" data-lang="zh">中文</button>
-        </div>
-        <a class="small button" href="/#preregister" data-zh="免费预约">Pre-register</a>
-      </div>
-    </nav>
-  </header>
-  <main id="main">
-    <div class="journal">
-      <p class="kicker" data-zh="开发中预览">Previews in development</p>
-      <h1 data-zh="开发日志">Dev Diary</h1>
-      <div id="entries" aria-live="polite">
-        <p data-zh="正在加载开发日志…">Loading the diary…</p>
-      </div>
-      <noscript><a href="entries.json">Read the diary as text / 阅读日志原文</a></noscript>
-      <details id="archive">
-        <summary data-zh="早期原型日志 · 2026 年 11 月">Prototype archive · November 2026</summary>
-        <p data-zh="以下记录来自早期原型，其中的功能可能已改变。">These notes describe an earlier prototype. Features have changed since then.</p>
-        <label for="topic" data-zh="按主题筛选">Filter by topic</label>
-        <select id="topic"></select>
-        <div id="older"></div>
-      </details>
-      <div class="actions">
-        <a class="button" href="/#preregister" data-zh="免费预约">Pre-register free</a>
-        <a class="button outline" href="/login/#invite" data-zh="使用邀请码">Use an invite code</a>
-      </div>
-    </div>
-  </main>
-  <footer class="wrap">
-    <a class="brand" href="/"><img width="34" height="29" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
-    <a href="/diary/" data-zh="开发日志">Dev Diary</a>
-    <a href="/early-access/" data-zh="抢先体验">Early Access</a>
-    <a href="/login/" data-zh="登录">Log in</a>
-    <a href="/privacy/" data-zh="隐私">Privacy</a>
-    <a href="/terms/" data-zh="条款">Terms</a>
-    <a href="/delete-account/" data-zh="删除账号">Delete account</a>
-    <small>© 2026 LetsMeetVerse</small>
-  </footer>
-</body>
-</html>
+<body class="inside">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="Site menu"><a href="/#places">Places</a><a href="/diary/" aria-current="page">Dev Diary</a><a href="/early-access/">Early Access</a></nav>
+<div class="tools">
+<details id="language"><summary aria-label="Language · English"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>English</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/diary/" hreflang="en" aria-current="true">English<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans">Chinese (Simplified)</a>
+<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant">Chinese (Traditional)</a>
+<a data-lang="es" href="/es/diary/" hreflang="es">Spanish</a>
+<a data-lang="ja" href="/ja/diary/" hreflang="ja">Japanese</a>
+<a data-lang="ko" href="/ko/diary/" hreflang="ko">Korean</a>
+<a data-lang="ru" href="/ru/diary/" hreflang="ru">Russian</a>
+<a data-lang="fr" href="/fr/diary/" hreflang="fr">French</a></div></details>
+<a class="login" href="/login/">Log in</a><details id="menu"><summary aria-label="Site menu"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/#places">Places</a><a href="/diary/" aria-current="page">Dev Diary</a><a href="/early-access/">Early Access</a><a class="login" href="/login/">Log in</a></div></details>
+</div></div></header>
+<main id="main"><div class="prose diary"><h1>Dev Diary</h1><p>Notes and short films from the places we’re building.</p>
+<section id="entries"><article><time datetime="2026-12-13">December 13, 2026</time><h2>Window shopping on Third Street</h2>
+<p>Third Street looks different after dark. In the afternoon, you can see the buildings opposite reflected in the shop windows. By evening, the lamps pick out the books and plants inside.</p>
+<p>We also walked Seabreeze Pier again. Look down at the boards to see where the sun has bleached the wood.</p>
+<figure><video preload="none" playsinline controls poster="/assets/pier/third.webp" src="/assets/pier/third.mp4" aria-label="Preview in development · Window shopping on Third Street"></video><figcaption>Preview in development</figcaption></figure></article>
+<article><time datetime="2026-12-12">December 12, 2026</time><h2>The clock at Bellwater’s gate</h2>
+<p>On Seabreeze Pier, you can now see the carousel horses through the glass at dusk. Below the waves, the clock at Bellwater’s entrance has stopped at 11:21.</p>
+<p>Salt clouds the ticket booth glass and copper shows through the paint. Watch the dark gap in the gate. A few seconds later, a school of glowing fish fills the opening.</p>
+<p>On Wonder Island, we lowered the camera almost to the water. Rain rings spread under a broken branch before the view lifts past wet leaves into the mist.</p>
+<figure><video preload="none" playsinline controls poster="/assets/pier/bellwater.webp" src="/assets/pier/bellwater.mp4" aria-label="Preview in development · The clock at Bellwater’s gate"></video><figcaption>Preview in development</figcaption></figure></article>
+<article><time datetime="2026-12-11">December 11, 2026</time><h2>Two carousels, one above the waves</h2>
+<p>We walked Seabreeze Pier twice. In daylight you can see the ocean through the arch. At dusk, light from the carousel hall spills onto the boards.</p>
+<p>Below the waves, Bellwater’s Pearl Carousel has seahorses under a glowing canopy. The plan for Finwake puts its first climb beside them.</p>
+<p>We also filmed the rain on Wonder Island and the same Hong Kong street by day and night.</p>
+<figure><video preload="none" playsinline controls poster="/assets/pier/pier.webp" src="/assets/pier/pier.mp4" aria-label="Preview in development · Two carousels, one above the waves"></video><figcaption>Preview in development</figcaption></figure></article>
+<article><time datetime="2026-12-03">December 3, 2026</time><h2>Tables for two at the café</h2>
+<p>The café now has tables for two, a place to sit down together on a date.</p>
+</article>
+<article><time datetime="2026-12-02">December 2, 2026</time><h2>Grass for Bluff Park</h2>
+<p>We added grass along the walk above the beach in Bluff Park.</p>
+</article>
+<article><time datetime="2026-12-01">December 1, 2026</time><h2>The club lights switch on</h2>
+<p>The lights are on over the dance floor in Santa Monica.</p>
+</article></section>
+<details id="archive"><summary>November archive · 48 <svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<p>These notes describe an earlier prototype. Some places and features have changed since then.</p>
+<label for="topic">Filter by topic</label> <select id="topic"><option value="all">All topics</option><option value="buildings">Buildings</option><option value="interactions">Social activities</option><option value="characters">Characters</option><option value="audio">Sound</option><option value="ui">Interface</option><option value="world">Places</option><option value="systems">Game systems</option></select>
+<div id="older"><article data-topics="systems buildings"><time datetime="2026-11-20">November 20, 2026</time><h2>Police arrive in LA</h2>
+<p>I added a police station downtown. Reach three wanted stars and a patrol car comes out. If an officer arrests you, you'll be booked at the station. You can wait for release or pay bail to leave sooner.</p>
+<p>I also smoothed out click-to-walk. Your character keeps walking through the turns on the way to where you clicked.</p>
+</article>
+<article data-topics="world systems"><time datetime="2026-11-17">November 17, 2026</time><h2>A drive above the city</h2>
+<p>I opened up more of the freeway network. Take an on-ramp from the street, follow the lanes above the city, and use an exit to get back down.</p>
+<p>At the big interchanges you can take a connector straight from one freeway to another.</p>
+</article>
+<article data-topics="interactions characters"><time datetime="2026-11-17">November 17, 2026</time><h2>A little street slapstick</h2>
+<p>I gave the streets a bit of slapstick. A shove can make a citizen stagger, and a car bump can send one tumbling. They get back up on their own.</p>
+<p>People nearby may stop, come over and pull out their phones.</p>
+</article>
+<article data-topics="buildings interactions world"><time datetime="2026-11-17">November 17, 2026</time><h2>A patch of land to call home</h2>
+<p>I opened the first home lots. Walk up to a for-sale board to see the lot and buy it, then make the yard your own with paths, plants or a fence.</p>
+<p>I left the walk to the front door and the building pad clear. For now you can buy the land and work on the yard.</p>
+</article>
+<article data-topics="ui systems"><time datetime="2026-11-16">November 16, 2026</time><h2>The phone app build</h2>
+<p>I put together phone app builds for internal testing. They play sideways and use the same city and account as the browser game.</p>
+<p>I set the controls away from the edges of the screen and added a Retry screen for when the connection drops.</p>
+</article>
+<article data-topics="ui systems"><time datetime="2026-11-16">November 16, 2026</time><h2>Account settings and chat safety</h2>
+<p>I made names in chat clickable. Tap a name to open a player card, where you can block or report them. You can also delete your account from Settings in the game.</p>
+</article>
+<article data-topics="interactions ui"><time datetime="2026-11-16">November 16, 2026</time><h2>One tile, more than one winner</h2>
+<p>I fixed how the table shows a winning tile. A robbed kong passes the tile to the winning hand. In Sichuan rules, several players can still win on one discard, and the table shows the shared tile in each winning hand.</p>
+</article>
+<article data-topics="world buildings"><time datetime="2026-11-16">November 16, 2026</time><h2>Tidying up the curb</h2>
+<p>I spaced out bins, hydrants and meters and cleaned up the short bits of road that stopped just past an intersection. I also separated the drive-through roofs and signs so they sit on their own buildings.</p>
+<p>Storefront lettering stays in English as you walk around the city.</p>
+</article>
+<article data-topics="world buildings interactions"><time datetime="2026-11-13">November 13, 2026</time><h2>Signs you can read from either side</h2>
+<p>I fixed street signs that read backward from behind and filled in walls and floors on buildings in the distance. Openings in the parking garage now show the deck and its lights.</p>
+<p>I also tidied shrub beds, made the fuel prompt easier to find and fixed where your character stands or sits at a few interaction spots.</p>
+</article>
+<article data-topics="world systems"><time datetime="2026-11-12">November 12, 2026</time><h2>Wheels that turn on their own axles</h2>
+<p>I rebuilt the wheels around their axles so they roll in place and clear the wheel arches. The front wheels also steer more steadily as you watch another driver turn.</p>
+</article>
+<article data-topics="world interactions"><time datetime="2026-11-12">November 12, 2026</time><h2>From the pump to the beach</h2>
+<p>I moved refueling to the pump and tidied the service lots, lawns and parking garage. I fixed patches of beach sand, the seat by the skate area and how rain shows up on the pond.</p>
+</article>
+<article data-topics="characters systems"><time datetime="2026-11-12">November 12, 2026</time><h2>Easing into a walk</h2>
+<p>I softened the way your character sets off, stops and turns. Steps follow the ground you cover, and more of the street can load a bit at a time as you move.</p>
+</article>
+<article data-topics="world"><time datetime="2026-11-12">November 12, 2026</time><h2>Parked cars along the curb</h2>
+<p>I turned the parked cars along the shopping street so they line up with the curb.</p>
+</article>
+<article data-topics="ui interactions"><time datetime="2026-11-11">November 11, 2026</time><h2>Mahjong from your own seat</h2>
+<p>The mahjong screen at Four Corners is now the table itself, seen from your seat. Your hand runs along the bottom in big tiles, the three other players sit around the felt with their faces and names, and everyone’s discards lie in front of them where you’d expect.</p>
+<p>When it’s your turn, pick a tile and a Discard bubble pops up. When someone throws a tile you can take, Pong, Kong, Chow, Win and Pass appear as round bubbles in the middle of the table with their own countdown.</p>
+<p>Table settings, tea and both rule sheets moved into a drawer behind the menu button, so the table stays clear. It works the same for Hong Kong and Sichuan rules, on a computer or a phone held sideways.</p>
+</article>
+<article data-topics="systems"><time datetime="2026-11-11">November 11, 2026</time><h2>A fairer stock market</h2>
+<p>Investing had become a sure thing: news about a company was good more often than bad, and each piece of good news moved the price a lot, so nearly anything you held for a few days went up.</p>
+<p>Now news is as likely to be bad as good, and its size fits the company: the index fund barely moves on a headline, single shares move more, and LA Coin swings hardest. Shares also move together when the whole market has a good or a bad day, so buying a bit of everything no longer removes the risk.</p>
+<p>The index fund still pays more than the bank on average, but you can lose money in any week. Savings in the bank still earn steady interest with no risk.</p>
+</article>
+<article data-topics="systems ui"><time datetime="2026-11-11">November 11, 2026</time><h2>Account sign-in and a short film</h2>
+<p>We added a third-party sign-in option for reservations and accounts.</p>
+<p>The website has a privacy policy and terms of service, linked from the bottom of every page.</p>
+<p>There’s also a new 20-second animated short on the home page, Starlit Rooftop Party: two friends, string lights and a shooting star over the LA coast.</p>
+</article>
+<article data-topics="ui"><time datetime="2026-11-10">November 10, 2026</time><h2>A new logo</h2>
+<p>LetsMeetVerse has a new logo: puffy pink, sky-blue and butter-yellow letters with a little heart speech bubble on top.</p>
+<p>You’ll find it on the sign-in screen, in the character creator, on this website and its banner, and on the app icons for your phone’s home screen and the desktop app (the small icons carry just the heart bubble, so it stays clear).</p>
+</article>
+<article data-topics="systems ui"><time datetime="2026-11-10">November 10, 2026</time><h2>Pre-registration is open</h2>
+<p>You can now pre-register right here on the website: leave your email, and you’ll be the first to know when more of LA opens its doors. We only email you about LetsMeetVerse, and you can unsubscribe any time.</p>
+<p>Third-party sign-in for reservations and the game is coming next.</p>
+</article>
+<article data-topics="world buildings"><time datetime="2026-11-10">November 10, 2026</time><h2>Fixing the map: Ocean Avenue, the pier and the car lots</h2>
+<p>Ocean Avenue sat on a 6-metre plateau, with steep paved slopes and little cliffs all around its edges. Now only the bluff-top park is raised, climbing up from the sand; the street, the café, Coastline Studios and the blocks behind them are back on level ground.</p>
+<p>The pier’s deck and the carousel’s platform now meet, so there’s no strip of sea between them any more. Buildings also stop turning see-through when you stand at their door.</p>
+<p>Gas stations, car washes, drive-thrus and public car parks used to sit in the far corner of a huge empty lot. They now stand right on their street, and the spare asphalt behind them has become a little green with shade trees.</p>
+</article>
+<article data-topics="interactions"><time datetime="2026-11-09">November 9, 2026</time><h2>Hop, and Sichuan mahjong at Four Corners</h2>
+<p>Press Space or the jump button to hop. Everyone nearby sees it, so you can wave hello with a little bounce.</p>
+<p>Four Corners Mahjong Club now has Sichuan tables (blood battle to the end): 108 tiles, swap three tiles, pick a suit to give up, and play keeps going after the first player wins until three have won or the wall runs out. Hong Kong style tables are still there.</p>
+</article>
+<article data-topics="world audio"><time datetime="2026-11-09">November 9, 2026</time><h2>Livelier driving, rain you can see, and Santa Monica’s new look</h2>
+<p>Cars now steer with turning wheels and a bit of suspension bounce. Press E to get in or out, and invite friends to ride along.</p>
+<p>Rain falls in soft streaks with little splash rings on the pavement, puddles reflect the sky, and everyone carries an umbrella, with new recorded sounds for rain and cars.</p>
+<p>Santa Monica got new hand-made 3D buildings and street pieces, everything across LA now shares one consistent scale, and the City Map has a pin for every place plus a list by category.</p>
+</article>
+<article data-topics="interactions ui"><time datetime="2026-11-08">November 8, 2026</time><h2>Palm Fortune slots and a real roulette wheel</h2>
+<p>The slot machines and the roulette table at Lucky Palms are real games now. Palm Fortune has three reels, bet sizes and a paytable you can open any time.</p>
+<p>Roulette is the European single-zero wheel. Up to six players share a table and bet on numbers, red or black, odd or even, high or low, dozens and columns. Everything is played with in-game coins only, and the gaming floor is for players 18 and over.</p>
+</article>
+<article data-topics="systems characters"><time datetime="2026-11-08">November 8, 2026</time><h2>Autopilot: your character lives on for two hours a day</h2>
+<p>Busy? Switch on Autopilot from the phone and your character carries on without you: they go to their shift, eat, rest, wash and hang out, even after you close the game.</p>
+<p>Everyone gets two real hours a day. Autopilot work pays the base wage only, it never gambles or buys anything big, and when you come back a &quot;While you were away&quot; card tells you what happened.</p>
+</article>
+<article data-topics="characters"><time datetime="2026-11-08">November 8, 2026</time><h2>Sleeping under the duvet</h2>
+<p>Beds used to swallow everyone but their heads. Now you can see the shape of the body under the duvet, the cover folds back at the chest, and shoulders and hands stay on top.</p>
+<p>Getting in and out of bed has its own little motion, and it works the same in single beds, double beds, hotel rooms and the studio.</p>
+</article>
+<article data-topics="characters ui"><time datetime="2026-11-08">November 8, 2026</time><h2>What you buy is what you wear</h2>
+<p>Shop pictures and the clothes on your character now come from the same 3D model, so the cream sunglasses in the shop are the cream sunglasses on your face.</p>
+<p>Every item was checked on every body type, hairstyle and pose: nothing floats, clips through or shows skin where it shouldn't, and a render check catches it if it ever does.</p>
+</article>
+<article data-topics="ui world"><time datetime="2026-11-08">November 8, 2026</time><h2>A new City Map</h2>
+<p>Press M and the City Map is now a clean illustrated map: districts in soft colours, the main streets, pins for homes, food, shops and work, and your friends.</p>
+<p>Drag to explore, scroll to zoom and search for a place by name. The weather icon in the top-left corner now has every kind of weather by day and night, and the food trucks were rebuilt as little toy kitchens.</p>
+</article>
+<article data-topics="buildings interactions"><time datetime="2026-11-07">November 7, 2026</time><h2>Lucky Palms, an Art Deco casino</h2>
+<p>Mid-City has a casino now. The building glows at night: an ivory front, a teal tower, a gold CASINO sign and a marquee full of warm bulbs.</p>
+<p>Inside there are slot machines, a roulette table, a cashier booth and a teal lounge. The blackjack tables are the real thing: up to three players per table, and resident players fill the empty seats so a game can always start.</p>
+</article>
+<article data-topics="systems interactions"><time datetime="2026-11-07">November 7, 2026</time><h2>Jobs you actually play</h2>
+<p>Work is a little game now. Couriers pick up several orders at once, each with a real door and a countdown: on time earns a bonus and a tip, late costs that order's bonus, and a perfect run pays extra.</p>
+<p>Supermarket staff scan baskets and restock shelves with a shared queue of shoppers, and the café's baristas play quick connect-two rounds that get harder and pay more. A rough shift still pays the base wage.</p>
+</article>
+<article data-topics="interactions systems"><time datetime="2026-11-07">November 7, 2026</time><h2>Paint, sell, and play Draw &amp; Guess</h2>
+<p>Set up an easel in a park or the museum and paint on a real little canvas. Hang your work at home or put it up in the Art Market with a fixed price or an auction.</p>
+<p>The city calendar now lists group events, starting with Draw &amp; Guess: teams of two take turns drawing and guessing, and the winning pair takes home 500 coins.</p>
+</article>
+<article data-topics="interactions"><time datetime="2026-11-07">November 7, 2026</time><h2>Coin runs on the boardwalk</h2>
+<p>Jogging can be a game now. Pick a goal of 20 to 100 coins, then run down the boardwalk, a park path or a city street: switch lanes, jump the benches and grab the coins.</p>
+<p>Hit your goal and the jog's reward gets a 10% bonus. Collect half and you get half.</p>
+</article>
+<article data-topics="buildings world"><time datetime="2026-11-07">November 7, 2026</time><h2>Parking, Palm Motors and cozier nights</h2>
+<p>Hollywood has public parking and Palm Motors, a car dealership where you can browse, pick a paint colour and take a test drive.</p>
+<p>Double beds really fit two now, and you sleep under the duvet. We also closed the gaps in every hairstyle, put a carousel hall on the pier, and the Status page now tells you where to go to raise each need or skill.</p>
+</article>
+<article data-topics="world systems"><time datetime="2026-11-06">November 6, 2026</time><h2>LA became a planet</h2>
+<p>The city no longer ends at an edge. Los Angeles now wraps around a small planet, the streets have three times the room, and there's open land waiting for new neighborhoods.</p>
+<p>A day also moves faster: a full 24 hours now takes 15 real minutes. Friends who share their location show up on the City Map, so you can tap one and walk over. Bus stops are fewer now, and you can board at every one.</p>
+</article>
+<article data-topics="ui"><time datetime="2026-11-05">November 5, 2026</time><h2>Every window got the Home Shop look</h2>
+<p>Shops, your bag, the phone apps, Settings, the map and the Together menus now share one look: the soft pink Home Shop style, with rounded shelves, chunky coin prices and big friendly buttons.</p>
+<p>It works on phones too. Headers keep your coins and the close button on screen, and everything is easier to tap.</p>
+</article>
+<article data-topics="audio"><time datetime="2026-11-05">November 5, 2026</time><h2>LA has a soundtrack now</h2>
+<p>Every neighborhood has its own music: a breezy beach track in Santa Monica and Venice, a bit of sparkle for Hollywood, a Koreatown groove, a Downtown beat, and a quiet night theme once it's past 8 pm.</p>
+<p>Your home, cafés, work shifts and parties get their own tracks too. The music waits for your first click or tap, so nothing blares when the game opens.</p>
+<p>On top of that: more than 35 little sound effects, footsteps that change on wood, tile and pavement, and soft background sounds for the street, the beach, the parks, cafés and the night. Turn any of it up or down in Settings.</p>
+</article>
+<article data-topics="interactions"><time datetime="2026-11-05">November 5, 2026</time><h2>Tap a player: the social wheel</h2>
+<p>Click or tap another player and a little wheel of round buttons opens beside them. From there you can add them as a friend, send a message, invite them to hang out, take a photo together, or go for a wave, a fist bump or a high five.</p>
+<p>Messages unlock once you're friends. A hang-out invite lets you pick the plan, like a coffee at the café around the corner.</p>
+<p>On phones, the first tap lights a button up and the second one picks it, so nobody gets an accidental high five.</p>
+</article>
+<article data-topics="characters"><time datetime="2026-11-05">November 5, 2026</time><h2>Ten new neighbors</h2>
+<p>Ten new citizens moved in: Jiwoo, Marcus, Lupe, Hank, Kiran, Layla, Keoni, Imani, Sungmin and Roxy. You'll run into them around Koreatown, Downtown, Santa Monica, Venice and Hollywood.</p>
+<p>Look out for Lupe's flowered sun hat, Hank's beach shirt, Keoni's basketball jersey and Roxy's teal curls.</p>
+</article>
+<article data-topics="interactions world"><time datetime="2026-11-05">November 5, 2026</time><h2>Hot water, finally</h2>
+<p>Showers actually run now. Step in and the water streams down, steam fogs up the glass, and it all fades away after you step out.</p>
+<p>Taps and tubs pour too (a bath slowly fills while you wait), and the outdoor showers by the beach work after a swim.</p>
+</article>
+<article data-topics="interactions systems"><time datetime="2026-11-05">November 5, 2026</time><h2>Things to do together</h2>
+<p>The new Together menu is home base for everything you do with friends: take photos together and keep them in your album, fill memory books, check the city feed, and set a status so friends know what you're up to.</p>
+<p>Catch a sunset at the shore with a friend and you'll get a postcard of it.</p>
+<p>Hosts got proper house rules too: lock your door, let each visitor in when they knock, and choose what guests may use.</p>
+</article>
+<article data-topics="buildings"><time datetime="2026-11-05">November 5, 2026</time><h2>Karaoke rooms, a hotel lobby and a gallery</h2>
+<p>Three new places for a night out: book a private room at Nora Karaoke inside Star Karaoke, meet up in the Mirador lobby at the Hollywood boulevard hotel, or wander through Form Space at the art museum.</p>
+<p>A booked karaoke room becomes a party for the host's friends.</p>
+</article>
+<article data-topics="buildings"><time datetime="2026-11-04">November 4, 2026</time><h2>New spots on the block</h2>
+<p>Koreatown got Level Up Arcade and Side B Records, Venice got Curb Skate Supply, and Santa Monica got Sol Citrus, a juice bar in a sunny courtyard.</p>
+<p>Also new: Side A Records in Hollywood, the Stem &amp; Story florist in Koreatown and the Shift Cycle Works bike shop downtown, plus fresh layouts for a tea bar, a gelato shop, a rice-roll diner and the Venice taco stand.</p>
+</article>
+<article data-topics="buildings world"><time datetime="2026-11-04">November 4, 2026</time><h2>A real building to come home to</h2>
+<p>Every new player now gets a studio in one of four starter towers: Wilshire in Koreatown, Marquee in Hollywood, Coastline in Santa Monica and Foundry in Downtown.</p>
+<p>Each has a lobby with a concierge, lifts up all 55 floors of homes, corridors where friends can knock on your door, a shared laundry, and rooms for residents: a cowork space, a club, a parcel room and a reuse room.</p>
+<p>Back in your studio, decorate mode lets you pick one of three floor plans and fill it from the Home Shop.</p>
+</article>
+<article data-topics="characters"><time datetime="2026-11-04">November 4, 2026</time><h2>Faces with feelings</h2>
+<p>Characters got new faces in the style of our poster: bigger eyes, little drawn mouths and brows, soft blush, and expressions that change when they laugh or chat.</p>
+<p>Skin tones are brighter and less orange, and everyone has a softer, matte toy finish.</p>
+</article>
+<article data-topics="world"><time datetime="2026-11-04">November 4, 2026</time><h2>A warmer, toy-town LA</h2>
+<p>The whole city went through a few art passes: warmer colors, rounder toy-like buildings, and streets that feel much closer to the real Melrose Avenue.</p>
+<p>LA's trees arrived too: fan palms, date palms, flowering jacarandas and leafy street trees. Shops and homes now sit on a pale-blue backdrop instead of a dark stage.</p>
+</article>
+<article data-topics="world"><time datetime="2026-11-03">November 3, 2026</time><h2>Hello, Los Angeles</h2>
+<p>LetsMeetVerse started as a small online life sim set in real Los Angeles: Santa Monica, Venice, Hollywood, Koreatown, Downtown and Mid-City, all on one map.</p>
+<p>From the first day you could rent a bike, skate in Venice, take a surf lesson, sing karaoke, and play on your phone or your computer.</p>
+<p>This is how the pier looked back then. It has come a long way.</p>
+</article>
+<article data-topics="buildings"><time datetime="2026-11-03">November 3, 2026</time><h2>Landmarks you'll recognize</h2>
+<p>Hollywood got the grand movie palace, a classic stage theatre, an old picture house and a historic boulevard hotel, with a pool, a bar and rooms for the night.</p>
+<p>Downtown got Silverwave Hall, Central Commons Market, the Ironcourt building and the Jade Clock tower, and Koreatown got its malls with food courts.</p>
+</article>
+<article data-topics="systems"><time datetime="2026-11-03">November 3, 2026</time><h2>Own a piece of the city</h2>
+<p>Every shop, home and landmark goes up for auction. Win one and it's yours to keep: collect income from the business inside, run your own counter with your own products and prices, or sell it on.</p>
+<p>Billboards are auctions too. Win a board and your picture goes up over the street. And money is now coins, with a rich list for the city's biggest savers.</p>
+</article>
+<article data-topics="world characters"><time datetime="2026-11-03">November 3, 2026</time><h2>Getting around, and a dog of your own</h2>
+<p>Buses run along the big boulevards, taxis and rideshares pick you up at the curb, bike-share docks are all over town, and you can carpool with friends in an open-top car where everyone can see you. Cars need fuel, so the gas stations matter now.</p>
+<p>You can also adopt a dog at a pet shop. It trots after you wherever you go, and the new parks have dog runs, playgrounds and half-courts for pickup basketball.</p>
+</article>
+<article data-topics="interactions systems"><time datetime="2026-11-03">November 3, 2026</time><h2>Friends, family and the Match app</h2>
+<p>Friendships grow in levels now, and you can build a family tree: partner, spouse, siblings, parents and children.</p>
+<p>Visit a friend's studio when they're home, throw a party, join the daily city events, or open the Match app to find people who like the same things you do (dating is 18+ only).</p>
+</article></div><p id="empty" hidden>No entries for this topic yet.</p></details></div></main>
+<footer class="wrap"><a class="brand" href="/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/#places">Places</a><a href="/diary/" aria-current="page">Dev Diary</a><a href="/early-access/">Early Access</a><a class="login" href="/login/">Log in</a></div>
+<div><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/delete-account/">Delete account</a></div>
+<small>© 2026 LetsMeetVerse</small></footer>
+</body></html>

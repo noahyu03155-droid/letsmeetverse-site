@@ -1,124 +1,115 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Log in · LetsMeetVerse</title>
-  <meta name="description" content="Log in to LetsMeetVerse or create an account with an invite code.">
-  <meta name="theme-color" content="#110f21">
-  <link rel="canonical" href="https://letsmeetverse.com/login/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LetsMeetVerse">
-  <meta property="og:title" content="Log in · LetsMeetVerse">
-  <meta property="og:description" content="Log in to LetsMeetVerse or create an account with an invite code.">
-  <meta property="og:url" content="https://letsmeetverse.com/login/">
-  <meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lights in the carousel hall on Seabreeze Pier at dusk">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-  <link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/date-night/fonts/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" href="/fonts/cjk.css">
-  <link rel="stylesheet" href="/assets/pier/coast.css">
-  <script defer src="/assets/date-night/site.js"></script>
-  <link rel="stylesheet" href="/login/account.css">
-  <script defer src="/assets/date-night/account.js"></script>
-  <script defer src="/hit.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Log in · LetsMeetVerse</title>
+<meta name="description" content="Enter your Early Access code to create a LetsMeetVerse account.">
+<meta name="theme-color" content="#100f22">
+
+<link rel="canonical" href="https://letsmeetverse.com/login/">
+<link rel="alternate" hreflang="en" href="https://letsmeetverse.com/login/">
+<link rel="alternate" hreflang="zh-Hans" href="https://letsmeetverse.com/zh-Hans/login/">
+<link rel="alternate" hreflang="zh-Hant" href="https://letsmeetverse.com/zh-Hant/login/">
+<link rel="alternate" hreflang="es" href="https://letsmeetverse.com/es/login/">
+<link rel="alternate" hreflang="ja" href="https://letsmeetverse.com/ja/login/">
+<link rel="alternate" hreflang="ko" href="https://letsmeetverse.com/ko/login/">
+<link rel="alternate" hreflang="ru" href="https://letsmeetverse.com/ru/login/">
+<link rel="alternate" hreflang="fr" href="https://letsmeetverse.com/fr/login/">
+<link rel="alternate" hreflang="x-default" href="https://letsmeetverse.com/login/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LetsMeetVerse">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://letsmeetverse.com/login/">
+<meta property="og:title" content="Log in · LetsMeetVerse">
+<meta property="og:description" content="Enter your Early Access code to create a LetsMeetVerse account.">
+<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
+<meta property="og:image:alt" content="Light spills through the arched windows of the carousel hall at dusk">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Log in · LetsMeetVerse">
+<meta name="twitter:description" content="Enter your Early Access code to create a LetsMeetVerse account.">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
+<meta name="twitter:image:alt" content="Light spills through the arched windows of the carousel hall at dusk">
+<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<script src="/assets/pier/site.js"></script>
+<link rel="stylesheet" href="/fonts/cjk.css">
+<link rel="stylesheet" href="/assets/pier/coast.css">
+<link rel="stylesheet" href="/login/account.css">
+<script type="application/json" id="words">{"lang":"en","account":{"busy":"Please wait…","signed":"You’re signed in. LetsMeetVerse is in development.","created":"Account created. You’re signed in.","bad":"Check your email address and password.","eacode":"Check the invite code and try again.","eawait":"Too many attempts. Please try again later.","taken":"That username is taken.","emailtaken":"This email is registered. Use the login tab.","nametaken":"That display name is taken.","username":"Use 3–16 Latin letters, digits or underscores.","name":"Enter a display name of up to 12 characters.","failed":"The service is unavailable. Please try again later.","password":"Use a password of 6–64 characters."},"validity":{"missing":"Please complete this field.","email":"Enter a valid email address.","username":"Use 3–16 Latin letters, digits or underscores.","name":"Enter a display name of up to 12 characters.","password":"Use a password of 6–64 characters.","checkbox":"Please accept the community rules to continue."}}</script>
+<script defer src="/assets/pier/coast.js"></script>
+<script defer src="/assets/pier/account.js"></script>
+<script defer src="/hit.js"></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main" data-zh="跳到正文">Skip to content</a>
-  <header>
-    <nav class="wrap" aria-label="Main">
-      <a class="brand" href="/"><img width="44" height="38" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
-      <details class="home-menu" open>
-        <summary><span class="hamburger"></span><span class="sr" data-zh="菜单">Menu</span></summary>
-        <div class="links">
-          <a href="/#date-night" data-zh="约会之夜">Date Night</a>
-          <a href="/#places" data-zh="探索世界">Worlds</a>
-          <a href="/diary/" data-zh="开发日志">Dev Diary</a>
-          <a href="/early-access/" data-zh="抢先体验">Early Access</a>
-          <a href="/login/" class="login" data-zh="登录">Log in</a>
-        </div>
-      </details>
-      <div class="home-register">
-        <div class="language" role="group" aria-label="Language">
-          <button type="button" lang="en" data-lang="en">EN</button>
-          <button type="button" lang="zh-CN" data-lang="zh">中文</button>
-        </div>
-        <a class="small button" href="/#preregister" data-zh="免费预约">Pre-register</a>
-      </div>
-    </nav>
-  </header>
-  <main id="main">
-    <div class="hero account">
-      <div class="scene"><img src="/assets/pier/dusk.webp" alt="" width="1280" height="720"></div>
-      <div class="wrap">
-        <div class="panel">
+<body class="inside">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="Site menu"><a href="/#places">Places</a><a href="/diary/">Dev Diary</a><a href="/early-access/">Early Access</a></nav>
+<div class="tools">
+<details id="language"><summary aria-label="Language · English"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>English</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/login/" hreflang="en" aria-current="true">English<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="zh-Hans" href="/zh-Hans/login/" hreflang="zh-Hans">Chinese (Simplified)</a>
+<a data-lang="zh-Hant" href="/zh-Hant/login/" hreflang="zh-Hant">Chinese (Traditional)</a>
+<a data-lang="es" href="/es/login/" hreflang="es">Spanish</a>
+<a data-lang="ja" href="/ja/login/" hreflang="ja">Japanese</a>
+<a data-lang="ko" href="/ko/login/" hreflang="ko">Korean</a>
+<a data-lang="ru" href="/ru/login/" hreflang="ru">Russian</a>
+<a data-lang="fr" href="/fr/login/" hreflang="fr">French</a></div></details>
+<a class="login" href="/login/">Log in</a><details id="menu"><summary aria-label="Site menu"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/#places">Places</a><a href="/diary/">Dev Diary</a><a href="/early-access/">Early Access</a><a class="login" href="/login/">Log in</a></div></details>
+</div></div></header>
+<main id="main"><div class="account"><div class="wrap"><div class="panel">
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: rgba(255,255,255,0.08); border-radius: 999px; padding: 4px" role="tablist" aria-label="Account">
-        <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0" data-zh="登录">Log in</button>
-        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1" data-zh="邀请码">Invite code</button>
+        <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0">Log in</button>
+        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">Invite code</button>
       </div>
 
       <div id="pane-login" role="tabpanel" aria-labelledby="tab-login">
-        <form style="display: flex; flex-direction: column; gap: 16px" method="post" data-account="login">
-          <h1 data-zh="欢迎回来">Welcome back</h1>
+        <form style="display: flex; flex-direction: column; gap: 16px" method="post" novalidate data-account="login">
+          <h1>Welcome back</h1>
           <div style="display: flex; flex-direction: column; gap: 6px">
-            <label for="login-user" style="font-size: 14px; font-weight: 600" data-zh="邮箱">Email</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" placeholder="you@email.com" name="username" required="required">
+            <label for="login-user" style="font-size: 14px; font-weight: 600">Email address</label>
+            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
           </div>
           <div style="display: flex; flex-direction: column; gap: 6px">
-            <div style="display: flex; justify-content: space-between; align-items: baseline">
-              <label for="login-password" style="font-size: 14px; font-weight: 600" data-zh="密码">Password</label>
-              <a href="mailto:noahyu0315@gmail.com?subject=LetsMeetVerse%20account%20help" style="font-size: 13px" data-zh="忘记密码？">Forgot?</a>
+            <div class="password-row">
+              <label for="login-password" style="font-size: 14px; font-weight: 600">Password</label>
+              <a href="mailto:noahyu0315@gmail.com" style="font-size: 13px">Forgot your password?</a>
             </div>
             <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
           </div>
-          <button type="submit" class="button" style="margin-top: 6px" data-zh="登录">Log in</button>
-          <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.8); text-align: center"><span data-zh="第一次来？">New here?</span> <a href="/#preregister" data-zh="预约领取邀请">Pre-register for an invite</a></p>
+          <button type="submit" class="button" style="margin-top: 6px">Log in</button>
+          <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.8); text-align: center"><a href="/#preregister">Pre-register free</a></p>
         </form>
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form style="display: flex; flex-direction: column; gap: 16px" method="post" data-account="invite">
-          <h1 data-zh="收到邀请了？">Got an invite?</h1>
-          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.85)" data-zh="输入抢先体验邀请码，创建账号。">Enter your Early Access code to create your account for Santa Monica Date Night.</p>
+        <form style="display: flex; flex-direction: column; gap: 16px" method="post" novalidate data-account="invite">
+          <h1>Got an invite?</h1>
+          <p style="margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.85)">Enter your Early Access code to create a LetsMeetVerse account.</p>
           <div style="display: flex; flex-direction: column; gap: 6px">
-            <label for="register-code" style="font-size: 14px; font-weight: 600" data-zh="邀请码">Invite code</label>
-            <input id="register-code" class="fld" type="text" placeholder="XXXX-XXXX" style="font-size: 18px; letter-spacing: 3px; text-transform: uppercase" name="code" required="required" maxlength="64">
+            <label for="register-code" style="font-size: 14px; font-weight: 600">Invite code</label>
+            <input id="register-code" class="fld" type="text" style="font-size: 18px; letter-spacing: 3px; text-transform: uppercase" name="code" required="required" maxlength="64">
           </div>
           <div style="display: flex; flex-direction: column; gap: 6px">
-            <label for="register-email" style="font-size: 14px; font-weight: 600" data-zh="邮箱">Email</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" placeholder="you@email.com" name="email" required="required" maxlength="160">
+            <label for="register-email" style="font-size: 14px; font-weight: 600">Email address</label>
+            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
           </div>
-          <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,0.88)"><input type="checkbox" style="width: 18px; height: 18px; margin-top: 2px; accent-color: var(--rose)" required="required"> <span data-zh="我同意社区守则。约会功能仅对年满 18 岁的玩家开放。">I agree to the community rules. Dating features unlock only for players 18+.</span></label>
-          <fieldset id="account-details" hidden disabled><legend data-zh="账号信息">Account details</legend>
-            <label for="register-user" data-zh="用户名">Username</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help" data-zh="使用 3 至 16 个英文字母、数字或下划线。">3–16 letters, numbers or underscores.</small>
-            <label for="register-name" data-zh="显示名称">Display name</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password" data-zh="密码">Password</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
+          <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,0.88)"><input type="checkbox" style="width: 18px; height: 18px; margin-top: 2px; accent-color: var(--rose)" required="required"> <span>I agree to the community rules. Dating is restricted to players aged 18 and over.</span></label>
+          <fieldset id="account-details" hidden disabled><legend>Account details</legend>
+            <label for="register-user">Username</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">Use 3–16 Latin letters, digits or underscores.</small>
+            <label for="register-name">Display name</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
+            <label for="register-password">Password</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
           </fieldset>
           <button type="submit" class="button">
-            <span class="continue" data-zh="继续">Continue</span>
-            <span class="create" data-zh="创建账号">Create my account</span>
+            <span class="continue">Continue</span>
+            <span class="create">Create my account</span>
           </button>
         </form>
       </div>
 
-      <div class="result"><p id="account-status" role="status"></p><button hidden type="button" id="account-signout" data-zh="在此设备上退出">Sign out on this device</button></div><p class="fine"><span data-zh="电脑与浏览器 ·">PC and browser ·</span> <a href="/privacy/" data-zh="隐私">Privacy</a></p>
-        </div>
-      </div>
-    </div>
-  </main>
-  <footer class="wrap">
-    <a class="brand" href="/"><img width="34" height="29" src="/assets/pier/heart.svg" alt="">LetsMeet<span>Verse</span></a>
-    <a href="/diary/" data-zh="开发日志">Dev Diary</a>
-    <a href="/early-access/" data-zh="抢先体验">Early Access</a>
-    <a href="/login/" data-zh="登录">Log in</a>
-    <a href="/privacy/" data-zh="隐私">Privacy</a>
-    <a href="/terms/" data-zh="条款">Terms</a>
-    <a href="/delete-account/" data-zh="删除账号">Delete account</a>
-    <small>© 2026 LetsMeetVerse</small>
-  </footer>
-</body>
-</html>
+      <div class="result"><p id="account-status" role="status"></p><button hidden type="button" id="account-signout">Sign out on this device</button></div>
+</div></div></div></main>
+<footer class="wrap"><a class="brand" href="/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/#places">Places</a><a href="/diary/">Dev Diary</a><a href="/early-access/">Early Access</a><a class="login" href="/login/">Log in</a></div>
+<div><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/delete-account/">Delete account</a></div>
+<small>© 2026 LetsMeetVerse</small></footer>
+</body></html>

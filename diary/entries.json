@@ -1,20 +1,104 @@
 [
   {
+    "date": "2026-12-13",
+    "title": {
+      "en": "Window shopping on Third Street",
+      "zh-Hans": "逛逛第三街的橱窗",
+      "zh-Hant": "逛逛第三街的櫥窗",
+      "es": "De escaparates por Third Street",
+      "ja": "サードストリートでウィンドウショッピング",
+      "ko": "서드 스트리트의 쇼윈도",
+      "ru": "У витрин на Третьей улице",
+      "fr": "Les vitrines de Third Street"
+    },
+    "body": {
+      "en": [
+        "Third Street looks different after dark. In the afternoon, you can see the buildings opposite reflected in the shop windows. By evening, the lamps pick out the books and plants inside.",
+        "We also walked Seabreeze Pier again. Look down at the boards to see where the sun has bleached the wood."
+      ],
+      "zh-Hans": [
+        "白天走过第三街，橱窗里映出对面的楼房。到了晚上，店里的灯一亮，书架和盆栽就清晰起来了。",
+        "我们还重走了 Seabreeze Pier。低头看看木板，有些地方已被阳光晒得发白。"
+      ],
+      "zh-Hant": [
+        "白天走過第三街，櫥窗映著對街的樓房。入夜後，店裡亮起燈，書架和盆栽也變得清晰了。",
+        "我們也重走了一趟 Seabreeze Pier。低頭看看腳下的木板，有些地方已被陽光曬得泛白。"
+      ],
+      "es": [
+        "Por la tarde, los escaparates de Third Street reflejan las fachadas de enfrente. Al anochecer se encienden las lámparas y se distinguen los libros y las plantas del interior.",
+        "También volvimos a recorrer Seabreeze Pier. Fíjate en las tablas que el sol ha ido aclarando."
+      ],
+      "ja": [
+        "昼間のショーウィンドウには、通りの向かいの建物が映ります。夕方になって店内に明かりがともると、本や鉢植えがくっきりと見えてきます。",
+        "Seabreeze Pier も歩き直しました。足元の板には、日差しで色が抜けたところがあります。"
+      ],
+      "ko": [
+        "낮에는 서드 스트리트 쇼윈도에 맞은편 건물이 비쳐요. 저녁이 되어 매장에 불이 들어오면 안에 있는 책과 화분이 또렷하게 보여요.",
+        "Seabreeze Pier도 다시 걸었어요. 발밑을 보면 햇볕에 하얗게 바랜 나무판자가 눈에 띄어요."
+      ],
+      "ru": [
+        "Днём в витринах Третьей улицы отражаются дома напротив. К вечеру в магазинах зажигают свет, и за стеклом становятся видны книги и растения.",
+        "Мы снова прошлись по пирсу Seabreeze Pier. Посмотрите под ноги — некоторые доски выгорели на солнце."
+      ],
+      "fr": [
+        "L’après-midi, les vitrines de Third Street reflètent les façades d’en face. Le soir, les lampes éclairent les livres et les plantes à l’intérieur des boutiques.",
+        "Nous avons aussi refait un tour sur Seabreeze Pier. Sous vos pieds, certaines planches ont blanchi au soleil."
+      ]
+    },
+    "film": "third"
+  },
+  {
     "date": "2026-12-12",
     "title": {
       "en": "The clock at Bellwater’s gate",
-      "zh": "铃海乐园门口的时钟"
+      "zh-Hans": "Bellwater 门口的时钟",
+      "zh-Hant": "Bellwater 門口的時鐘",
+      "es": "El reloj de la entrada de Bellwater",
+      "ja": "Bellwater の門の時計",
+      "ko": "Bellwater 입구의 시계",
+      "ru": "Часы у ворот Bellwater",
+      "fr": "L’horloge à l’entrée de Bellwater"
     },
     "body": {
       "en": [
         "On Seabreeze Pier, you can now see the carousel horses through the glass at dusk. Below the waves, the clock at Bellwater’s entrance has stopped at 11:21.",
-        "In today’s entrance study, salt clouds the ticket booth glass and copper shows through the paint. Watch the dark gap in the gate. A few seconds later, a school of glowing fish fills the whole opening.",
-        "On Wonder Island, we lowered the camera almost to the water. You can see rain rings spread under a broken branch before the view lifts past the wet leaves into the mist."
+        "Salt clouds the ticket booth glass and copper shows through the paint. Watch the dark gap in the gate. A few seconds later, a school of glowing fish fills the opening.",
+        "On Wonder Island, we lowered the camera almost to the water. Rain rings spread under a broken branch before the view lifts past wet leaves into the mist."
       ],
-      "zh": [
-        "黄昏时走上海风码头，现在能透过玻璃看见大厅里的旋转木马。海面下，铃海乐园入口的时钟停在了 11 点 21 分。",
-        "今天的入口设计预览里，售票亭的玻璃蒙上了盐霜，剥落的油漆下露出了铜色。留意大门中间那片黑暗。几秒后，发光的鱼群就会游过整个门洞。",
-        "在奇遇岛的雨林里，我们把镜头放低，几乎贴到水面。断枝下，雨点激起的涟漪一圈圈散开。镜头缓缓抬起，越过沾满雨水的叶片，望向雾中的树林。"
+      "zh-Hans": [
+        "黄昏时走上 Seabreeze Pier，现在能透过玻璃看见大厅里的旋转木马。海面下，Bellwater 入口的时钟停在了 11 点 21 分。",
+        "售票亭的玻璃蒙上了盐霜，剥落的油漆下露出了铜色。留意大门中间那片黑暗。几秒后，发光的鱼群就会游过整个门洞。",
+        "在 Wonder Island 的雨林里，我们把镜头放低，几乎贴到水面。断枝下，雨点激起的涟漪一圈圈散开。镜头缓缓抬起，越过沾满雨水的叶片，望向雾中的树林。"
+      ],
+      "zh-Hant": [
+        "黃昏時走上 Seabreeze Pier，現在能透過玻璃看見大廳裡的旋轉木馬。海面下，Bellwater 入口的時鐘停在了 11 點 21 分。",
+        "售票亭的玻璃蒙上鹽霜，剝落的油漆下露出銅色。留意門口那片黑暗，幾秒後發光的魚群就會游過整個入口。",
+        "在 Wonder Island 的雨林裡，我們把鏡頭放低，幾乎貼著水面。斷枝下的漣漪一圈圈散開，鏡頭緩緩抬起，越過濕潤的葉片，望向霧中的樹林。"
+      ],
+      "es": [
+        "Al anochecer ya se ven los caballos del carrusel tras las ventanas de Seabreeze Pier. Bajo el mar, el reloj de la entrada de Bellwater se ha parado a las 11:21.",
+        "La sal empaña los cristales de la taquilla y el cobre asoma bajo la pintura. Mira el hueco oscuro de la entrada. En unos segundos se llena de peces luminosos.",
+        "En Wonder Island bajamos la cámara a ras del agua. La lluvia dibuja círculos bajo una rama rota antes de que la vista se eleve entre las hojas mojadas y la niebla."
+      ],
+      "ja": [
+        "夕暮れの Seabreeze Pier では、ガラス越しに回転木馬が見えるようになりました。海の中、Bellwater の入口の時計は11時21分で止まっています。",
+        "切符売り場のガラスは塩で曇り、剥がれた塗装の下から銅がのぞきます。暗い門の奥に注目してください。数秒後、光る魚の群れが入口いっぱいに広がります。",
+        "Wonder Island では水面すれすれにカメラを下げました。折れた枝の下に波紋が広がり、視線は濡れた葉を越えて霧の中へと上がります。"
+      ],
+      "ko": [
+        "해 질 무렵 Seabreeze Pier의 유리창 너머로 회전목마가 보여요. 물속 Bellwater 입구의 시계는 11시 21분에 멈췄어요.",
+        "매표소 유리에는 소금기가 끼고 벗겨진 페인트 사이로 구릿빛이 드러나요. 어두운 입구를 지켜보세요. 잠시 뒤 빛나는 물고기 떼가 가득 채워요.",
+        "Wonder Island에서는 카메라를 수면 가까이 내렸어요. 부러진 가지 아래 빗방울이 동그란 물결을 만들고, 시선은 젖은 잎 너머 안갯속으로 올라가요."
+      ],
+      "ru": [
+        "В сумерках сквозь окна на пирсе Seabreeze Pier теперь видны лошадки карусели. Под водой часы у входа в Bellwater застыли на 11:21.",
+        "Стекло кассы помутнело от соли, под краской видна медь. Присмотритесь к тёмному проёму ворот. Через несколько секунд его заполнит стая светящихся рыб.",
+        "На Wonder Island камеру опустили к самой воде. Под сломанной веткой расходятся круги от дождя, затем взгляд скользит вверх по мокрой листве в туман."
+      ],
+      "fr": [
+        "Au crépuscule, les chevaux du manège se devinent derrière les vitres de Seabreeze Pier. Sous les vagues, l’horloge de Bellwater s’est arrêtée à 11 h 21.",
+        "Le sel ternit les vitres du guichet et le cuivre affleure sous la peinture. Observez l’entrée sombre. Quelques secondes plus tard, un banc de poissons lumineux la traverse.",
+        "Sur Wonder Island, nous avons placé la caméra au ras de l’eau. La pluie forme des cercles sous une branche cassée, puis le regard remonte entre les feuilles mouillées jusqu’à la brume."
       ]
     },
     "film": "bellwater"
@@ -23,18 +107,54 @@
     "date": "2026-12-11",
     "title": {
       "en": "Two carousels, one above the waves",
-      "zh": "海上和海下的两座旋转木马"
+      "zh-Hans": "海上和海下的两座旋转木马",
+      "zh-Hant": "海上與海下的兩座旋轉木馬",
+      "es": "Dos carruseles a ambos lados del mar",
+      "ja": "海の上と下、二つのメリーゴーラウンド",
+      "ko": "바다 위와 아래, 두 회전목마",
+      "ru": "Две карусели над волнами и под водой",
+      "fr": "Deux manèges de part et d’autre des vagues"
     },
     "body": {
       "en": [
-        "We walked the same stretch of Seabreeze Pier twice today. In daylight you can see the ocean through the arch. At dusk the carousel hall lights up, and a pool of yellow light spills onto the boards.",
-        "Below the waves, we’re sketching out a second ride. Bellwater’s Pearl Carousel has seahorses under a glowing canopy. The plan for Finwake puts its first climb right beside them.",
-        "We also filmed the rain on Wonder Island and captured the same street in Hong Kong by day and by night. You can watch all three previews on the home page."
+        "We walked Seabreeze Pier twice. In daylight you can see the ocean through the arch. At dusk, light from the carousel hall spills onto the boards.",
+        "Below the waves, Bellwater’s Pearl Carousel has seahorses under a glowing canopy. The plan for Finwake puts its first climb beside them.",
+        "We also filmed the rain on Wonder Island and the same Hong Kong street by day and night."
       ],
-      "zh": [
-        "今天我们两次走过海风码头。白天能从拱门下望见大海。黄昏时，旋转木马大厅一盏盏亮起灯，木板上铺开一片暖黄色的光。",
-        "水面之下，另一座旋转木马也在设计中。铃海水下乐园的珍珠旋转木马有发光的顶棚和海马。按现在的方案，海豚过山车将在旁边开始第一次爬坡。",
-        "我们还拍下了奇遇岛的雨林，以及香港同一条街的昼夜景色。三个开发中预览都可以在首页观看。"
+      "zh-Hans": [
+        "今天我们两次走过 Seabreeze Pier。白天能从拱门下望见大海。黄昏时，旋转木马大厅的灯光洒在木板上。",
+        "水面之下，Bellwater 的 Pearl Carousel 有发光的顶棚和海马。按现在的方案，Finwake 将在旁边开始第一次爬坡。",
+        "我们还拍下了 Wonder Island 的雨景，以及香港同一条街的昼夜景色。"
+      ],
+      "zh-Hant": [
+        "今天我們兩度走上 Seabreeze Pier。白天從拱門望得見大海，黃昏時旋轉木馬大廳的燈光灑在木板上。",
+        "水面下，Bellwater 的 Pearl Carousel 有發光的頂棚和海馬。依目前規劃，Finwake 的第一段爬坡就在旁邊。",
+        "我們也拍下了 Wonder Island 的雨景和香港同一條街的日夜風貌。"
+      ],
+      "es": [
+        "Recorrimos Seabreeze Pier dos veces. De día se ve el mar bajo el arco. Al atardecer, el carrusel ilumina las tablas del muelle.",
+        "Bajo el agua, los caballitos de mar de Pearl Carousel en Bellwater giran bajo una cubierta luminosa. El primer ascenso de Finwake está previsto justo al lado.",
+        "También grabamos la lluvia en Wonder Island y una calle de Hong Kong de día y de noche."
+      ],
+      "ja": [
+        "Seabreeze Pier を二度歩きました。昼はアーチ越しに海が見え、夕方には回転木馬のホールから板張りの道に明かりがこぼれます。",
+        "海中の Bellwater では、Pearl Carousel の輝く屋根の下にタツノオトシゴが並びます。Finwake の最初の上り坂はその隣に設ける予定です。",
+        "Wonder Island の雨と、香港の同じ通りの昼と夜も撮影しました。"
+      ],
+      "ko": [
+        "Seabreeze Pier를 두 번 걸었어요. 낮에는 아치 너머로 바다가 보이고 저녁에는 회전목마 건물에서 빛이 새어 나와 나무 바닥을 비춰요.",
+        "물속 Bellwater의 Pearl Carousel에는 빛나는 지붕 아래 해마들이 있어요. Finwake의 첫 오르막은 바로 옆에 들어설 예정이에요.",
+        "Wonder Island에 내리는 비와 홍콩의 같은 거리를 낮과 밤에 촬영했어요."
+      ],
+      "ru": [
+        "Мы дважды прошли по пирсу Seabreeze Pier. Днём сквозь арку видно океан, а вечером свет от карусели ложится на доски настила.",
+        "В подводном парке Bellwater под сияющим навесом Pearl Carousel стоят морские коньки. Первый подъём Finwake планируется рядом с ними.",
+        "Мы также сняли дождь на Wonder Island и одну из улиц Гонконга днём и ночью."
+      ],
+      "fr": [
+        "Nous avons parcouru Seabreeze Pier à deux reprises. Le jour, on voit l’océan sous l’arche. Le soir, la lumière du manège se répand sur les planches.",
+        "Sous l’eau, à Bellwater, les hippocampes du Pearl Carousel se tiennent sous un toit lumineux. La première montée de Finwake est prévue juste à côté.",
+        "Nous avons aussi filmé la pluie sur Wonder Island et une rue de Hong Kong de jour comme de nuit."
       ]
     },
     "film": "pier"
@@ -42,30 +162,78 @@
   {
     "date": "2026-12-03",
     "title": {
-      "en": "The café gets tables for two",
-      "zh": "咖啡店添了双人桌"
+      "en": "Tables for two at the café",
+      "zh-Hans": "咖啡店添了双人桌",
+      "zh-Hant": "咖啡店添了雙人桌",
+      "es": "Mesas para dos en el café",
+      "ja": "カフェに二人席が登場",
+      "ko": "카페에 생긴 두 사람의 자리",
+      "ru": "Столики на двоих в кафе",
+      "fr": "Des tables pour deux au café"
     },
     "body": {
       "en": [
         "The café now has tables for two, a place to sit down together on a date."
       ],
-      "zh": [
+      "zh-Hans": [
         "咖啡店里添了双人桌，约会时可以坐下来聊聊天。"
+      ],
+      "zh-Hant": [
+        "咖啡店多了雙人桌，約會時可以坐下來聊聊天。"
+      ],
+      "es": [
+        "Ya hay mesas para dos donde sentarse a charlar durante una cita."
+      ],
+      "ja": [
+        "デートで向かい合って座れるテーブルをカフェに置きました。"
+      ],
+      "ko": [
+        "카페에 둘이 앉아 데이트를 즐길 수 있는 테이블을 놓았어요."
+      ],
+      "ru": [
+        "В кафе появились столики на двоих. Теперь там можно посидеть на свидании."
+      ],
+      "fr": [
+        "Le café dispose désormais de tables pour deux où s’installer lors d’un rendez-vous."
       ]
     }
   },
   {
     "date": "2026-12-02",
     "title": {
-      "en": "Bluff Park grows real grass",
-      "zh": "海岸公园长出了青草"
+      "en": "Grass for Bluff Park",
+      "zh-Hans": "Bluff Park 长出了青草",
+      "zh-Hant": "Bluff Park 長出了青草",
+      "es": "Césped en Bluff Park",
+      "ja": "Bluff Park に芝生を追加",
+      "ko": "Bluff Park에 자란 잔디",
+      "ru": "Газон в Bluff Park",
+      "fr": "Une pelouse à Bluff Park"
     },
     "body": {
       "en": [
-        "We added grass to the lawn at Bluff Park, on the walk above the beach."
+        "We added grass along the walk above the beach in Bluff Park."
       ],
-      "zh": [
-        "海滩上方的海岸公园步道旁铺上了青草。"
+      "zh-Hans": [
+        "海滩上方的 Bluff Park 步道旁铺上了青草。"
+      ],
+      "zh-Hant": [
+        "海灘上方的 Bluff Park 步道旁鋪上了青草。"
+      ],
+      "es": [
+        "Hemos añadido césped al paseo de Bluff Park que domina la playa."
+      ],
+      "ja": [
+        "ビーチを見下ろす Bluff Park の遊歩道に芝生を敷きました。"
+      ],
+      "ko": [
+        "해변이 내려다보이는 Bluff Park 산책로 옆에 잔디를 심었어요."
+      ],
+      "ru": [
+        "Вдоль дорожки над пляжем в Bluff Park теперь растёт трава."
+      ],
+      "fr": [
+        "Nous avons ajouté du gazon le long de la promenade qui surplombe la plage à Bluff Park."
       ]
     }
   },
@@ -73,14 +241,38 @@
     "date": "2026-12-01",
     "title": {
       "en": "The club lights switch on",
-      "zh": "舞池的灯亮了"
+      "zh-Hans": "舞池的灯亮了",
+      "zh-Hant": "舞池的燈亮了",
+      "es": "Se encienden las luces del club",
+      "ja": "クラブに明かりがともる",
+      "ko": "클럽에 켜진 조명",
+      "ru": "В клубе зажёгся свет",
+      "fr": "Les lumières du club s’allument"
     },
     "body": {
       "en": [
         "The lights are on over the dance floor in Santa Monica."
       ],
-      "zh": [
+      "zh-Hans": [
         "圣莫尼卡舞池上方的灯亮了。"
+      ],
+      "zh-Hant": [
+        "聖塔莫尼卡舞池上方的燈亮了。"
+      ],
+      "es": [
+        "La pista de baile de Santa Mónica ya está iluminada."
+      ],
+      "ja": [
+        "サンタモニカのダンスフロアに照明がつきました。"
+      ],
+      "ko": [
+        "산타모니카 댄스 플로어 위로 조명이 켜졌어요."
+      ],
+      "ru": [
+        "На танцполе в Санта-Монике включили освещение."
+      ],
+      "fr": [
+        "La piste de danse de Santa Monica est désormais éclairée."
       ]
     }
   }

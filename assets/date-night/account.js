@@ -6,7 +6,7 @@
   const sessionKey = 'lmv_site_session';
   const text = {
     busy: ['Please wait…','请稍候……'],
-    signed: ['You’re signed in. Santa Monica Date Night is in development.','登录成功。《圣莫尼卡约会之夜》正在开发中。'],
+    signed: ['You’re signed in. LetsMeetVerse is in development.','登录成功。LetsMeetVerse 正在开发中。'],
     created: ['Account created. You’re signed in.','注册成功，你已登录。'],
     bad: ['Check your username or email and password.','请检查用户名、邮箱和密码。'],
     eacode: ['Check the invite code and try again.','请检查邀请码后重试。'],

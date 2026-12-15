@@ -1,0 +1,5 @@
+/* Local subsets. See /fonts/noto-OFL.txt and /fonts/noto-sans-sc-OFL.txt. */
+@font-face{font-family:SC;src:url(sc-extra.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+4FBF,U+538B,U+542F,U+643A,U+672A,U+6821,U+7B7E,U+82E5,U+89E3,U+9F20}
+@font-face{font-family:TC;src:url(tc-extra.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+5468,U+58D3,U+60A8,U+672A,U+6821,U+6838,U+7C3D,U+7F72,U+82E5,U+89E3,U+9F20}
+@font-face{font-family:JP;src:url(jp-extra.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+5727,U+5C55,U+6E21,U+7B2C,U+7D30,U+8A73,U+8B77,U+975E}
+@font-face{font-family:KR;src:url(kr-extra.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+B05D,U+C12C,U+C555}

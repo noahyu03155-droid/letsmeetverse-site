@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-15",
+    "title": {
+      "en": "Follow the lights",
+      "zh-Hans": "跟着灯光走",
+      "zh-Hant": "跟著燈光走",
+      "es": "Sigue las luces",
+      "ja": "明かりをたどって",
+      "ko": "불빛을 따라",
+      "ru": "Вслед за огнями",
+      "fr": "Suivez les lumières"
+    },
+    "body": {
+      "en": [
+        "On the way to their first date at Heron & Ember, they each rehearsed an opening line. Once they sat down, they discovered they’d picked the same one.",
+        "For this development preview, we filmed the Ferris wheel by day and at night. Watch the lights trace its spokes, then follow the coaster train up the first hill.",
+        "In Bellwater, we’re testing a new effect for Heart of the Ocean. A ring of glowing jellyfish circles the diver, leaving little trails of pink and blue."
+      ],
+      "zh-Hans": [
+        "第一次约会，两人在去 Heron & Ember 的路上各自默念着开场白。等到面对面坐下，才发现准备的竟是同一句话。",
+        "这次的开发预览里，我们拍下了摩天轮的白天和夜晚。看灯光沿着轮辐亮起来，再跟着过山车爬上第一道坡。",
+        "在 Bellwater，我们正在测试“海洋之心”的新特效。一群发光的水母围着潜水员打转，身后拖着粉色和蓝色的微光。"
+      ],
+      "zh-Hant": [
+        "第一次約會，兩人在前往 Heron & Ember 的路上各自默念著開場白。面對面坐下後，才發現彼此準備的竟是同一句話。",
+        "這次的開發預覽裡，我們拍下了摩天輪白天和夜晚的模樣。看燈光沿著輪輻亮起，再跟著雲霄飛車爬上第一道坡。",
+        "在 Bellwater，我們正在測試「海洋之心」的新特效。一群發光的水母繞著潛水員打轉，身後拖著粉紅色和藍色的微光。"
+      ],
+      "es": [
+        "De camino a su primera cita en Heron & Ember, cada uno ensayó cómo romper el hielo. Al sentarse a la mesa, descubrieron que habían elegido la misma frase.",
+        "Para este avance del juego en desarrollo, filmamos la noria de día y de noche. Fíjate en cómo se iluminan los radios y sigue al tren de la montaña rusa en la primera subida.",
+        "En Bellwater estamos probando un nuevo efecto para el Corazón del Océano. Un grupo de medusas luminosas gira alrededor de la buceadora y deja estelas rosas y azules."
+      ],
+      "ja": [
+        "初デートの待ち合わせは Heron & Ember。店に向かう途中、二人はそれぞれ最初のひと言を練習していました。席に着いてみると、考えていたのはまったく同じひと言でした。",
+        "今回の開発中の映像では、昼と夜の観覧車を撮り比べました。スポークに沿って光が広がったら、次はジェットコースターの最初の上り坂です。",
+        "Bellwater では「海の心」の新しいエフェクトをテスト中です。光るクラゲがダイバーの周りをぐるりと泳ぎ、ピンクと青の光の尾を引きます。"
+      ],
+      "ko": [
+        "첫 데이트 장소인 Heron & Ember로 향하며 두 사람은 저마다 첫마디를 연습했어요. 막상 마주 앉고 보니 둘이 준비한 말이 똑같았죠.",
+        "이번 개발 영상에는 대관람차의 낮과 밤을 담았어요. 바퀴살을 따라 불이 켜지는 모습을 보고 나면 첫 오르막을 오르는 롤러코스터를 따라가 보세요.",
+        "Bellwater에서는 ‘바다의 심장’에 쓸 새 효과를 시험하고 있어요. 빛나는 해파리들이 잠수부 주위를 빙글빙글 돌며 분홍빛과 푸른빛의 잔상을 남겨요."
+      ],
+      "ru": [
+        "По пути на первое свидание в Heron & Ember каждый из них репетировал первую фразу. Когда они сели за столик, оказалось, что оба выбрали одни и те же слова.",
+        "Для этого ролика о разработке мы сняли колесо обозрения днём и ночью. Посмотрите, как загораются спицы колеса, а затем проследите за вагончиками на первом подъёме американских горок.",
+        "В Bellwater мы испытываем новый эффект для «Сердца океана». Светящиеся медузы кружат вокруг ныряльщицы, оставляя за собой розовые и голубые следы."
+      ],
+      "fr": [
+        "En chemin vers Heron & Ember pour leur premier rendez-vous, chacun répétait sa petite phrase pour briser la glace. Une fois à table, ils ont découvert qu’ils avaient choisi la même.",
+        "Pour cet aperçu du jeu en développement, nous avons filmé la grande roue de jour et de nuit. Regardez ses rayons s’illuminer, puis suivez le train des montagnes russes dans la première montée.",
+        "À Bellwater, nous testons un nouvel effet pour le Cœur de l’océan. Des méduses lumineuses tournent autour de la plongeuse en laissant derrière elles des traînées roses et bleues."
+      ]
+    },
+    "film": "follow-the-lights"
+  },
+  {
     "date": "2026-12-13",
     "title": {
       "en": "Window shopping on Third Street",

@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-16",
+    "title": {
+      "en": "After rain",
+      "zh-Hans": "雨后",
+      "zh-Hant": "雨後",
+      "es": "Después de la lluvia",
+      "ja": "雨上がり",
+      "ko": "비가 그친 뒤",
+      "ru": "После дождя",
+      "fr": "Après la pluie"
+    },
+    "body": {
+      "en": [
+        "The rain has stopped in Hong Kong. The repair shop has pulled down its shutters, but just past the stairwell the bookshop is still lit. Look under the green sign for the new arrivals.",
+        "We stocked four shops on Seabreeze Pier. Look for popcorn at Brine & Bread, stacks of folded shirts at Tidelark, kites at Kite Arcade and striped beach towels at Surf Club. We added 21 price tags across the four counters.",
+        "On Ocean Avenue, we walked past the arched windows by day and came back at dusk. We turned the lights down a little so you can see the furniture through the warm glow."
+      ],
+      "zh-Hans": [
+        "香港的雨停了。电器维修店已经拉下卷闸门，走过楼梯口，书店还亮着灯。绿色招牌下，几排新书等着人来翻。",
+        "Seabreeze Pier 码头的四家店都上货了。Brine & Bread 有爆米花，Tidelark 摞着叠好的上衣，Kite Arcade 挂着风筝，Surf Club 则摆满了条纹浴巾。四个柜台一共添了 21 张价签。",
+        "我们白天沿着海洋大道走过一排拱窗，傍晚又回来看看。把室内灯光稍微调暗后，隔着窗也能看清暖光里的家具了。"
+      ],
+      "zh-Hant": [
+        "香港的雨停了。電器維修店已經拉下鐵閘，走過樓梯口，書店還亮著燈。綠色招牌下，幾排新書等著人來翻。",
+        "Seabreeze Pier 碼頭的四家店都上架了新商品。Brine & Bread 有爆米花，Tidelark 擺著一疊疊上衣，Kite Arcade 掛著風箏，Surf Club 則擺滿了條紋浴巾。四個櫃位一共添了 21 張標價牌。",
+        "我們白天沿著海洋大道走過一排拱窗，傍晚又回來看看。把室內燈光稍微調暗後，隔著窗也能看清暖光裡的家具了。"
+      ],
+      "es": [
+        "Ha dejado de llover en Hong Kong. El taller de reparaciones ya ha bajado la persiana, pero al otro lado de la escalera la librería sigue iluminada. Busca las novedades bajo el letrero verde.",
+        "Ya hemos llenado las estanterías de cuatro tiendas de Seabreeze Pier. Hay palomitas en Brine & Bread, camisetas dobladas en Tidelark, cometas en Kite Arcade y toallas de rayas en Surf Club. Colocamos 21 etiquetas de precio entre los cuatro mostradores.",
+        "Paseamos de día junto a los ventanales en arco de Ocean Avenue y volvimos al anochecer. Bajamos un poco la intensidad de las luces para que se distingan los muebles tras el cristal sin perder la calidez."
+      ],
+      "ja": [
+        "雨上がりの香港。電器修理店のシャッターは下りていますが、階段を過ぎると、まだ明かりのともる書店が見えてきます。緑の看板の下には新刊がずらり。",
+        "Seabreeze Pier にある4軒の店に商品を並べました。Brine & Bread にはポップコーン、Tidelark には畳んだシャツの山、Kite Arcade には凧、Surf Club にはしま模様のビーチタオル。4つの売り場に合わせて21枚の値札を付けました。",
+        "昼間にオーシャンアベニューのアーチ窓の前を歩き、夕暮れにもう一度訪れました。室内の照明を少し落とすと、暖かな光の中に家具の形まで見えるようになりました。"
+      ],
+      "ko": [
+        "홍콩에 내리던 비가 그쳤어요. 전파사는 셔터를 내렸지만 계단 입구를 지나면 아직 불이 켜진 서점이 보여요. 초록색 간판 아래에 새로 나온 책들이 줄지어 있어요.",
+        "Seabreeze Pier 부두의 가게 네 곳에 상품을 채웠어요. Brine & Bread에는 팝콘, Tidelark에는 차곡차곡 갠 셔츠, Kite Arcade에는 연, Surf Club에는 줄무늬 비치 타월을 놓았죠. 네 매장에 가격표도 총 21개 달았어요.",
+        "낮에 오션 애비뉴의 아치형 창문을 따라 걷고 해 질 무렵에 다시 찾았어요. 실내 조명을 살짝 낮췄더니 따스한 불빛 너머로 가구까지 또렷하게 보여요."
+      ],
+      "ru": [
+        "В Гонконге прошёл дождь. В мастерской уже опустили жалюзи, а за лестницей всё ещё горит свет в книжном. Под зелёной вывеской выставили новинки.",
+        "Мы заполнили полки четырёх магазинов на пирсе Seabreeze Pier. В Brine & Bread появился попкорн, в Tidelark — стопки футболок, в Kite Arcade — воздушные змеи, а в Surf Club — полосатые пляжные полотенца. На четырёх прилавках мы расставили 21 ценник.",
+        "Днём мы прошли мимо арочных окон на Оушен-авеню, а в сумерках вернулись. Мы немного приглушили тёплый свет в комнатах, и теперь с улицы видна даже мебель."
+      ],
+      "fr": [
+        "La pluie a cessé à Hong Kong. Le réparateur a baissé son rideau de fer, mais de l’autre côté de l’escalier, la librairie est encore éclairée. Les nouveautés vous attendent sous l’enseigne verte.",
+        "Nous avons garni les étagères de quatre boutiques de Seabreeze Pier. On y trouve du pop-corn chez Brine & Bread, des piles de tee-shirts chez Tidelark, des cerfs-volants chez Kite Arcade et des serviettes de plage rayées chez Surf Club. Nous avons réparti 21 étiquettes de prix sur les quatre comptoirs.",
+        "Nous avons longé les fenêtres cintrées d’Ocean Avenue en plein jour, puis à la tombée de la nuit. En tamisant un peu la lumière, on distingue mieux les meubles derrière les vitres tout en gardant une ambiance chaleureuse."
+      ]
+    },
+    "film": "after-rain"
+  },
+  {
     "date": "2026-12-15",
     "title": {
       "en": "Follow the lights",

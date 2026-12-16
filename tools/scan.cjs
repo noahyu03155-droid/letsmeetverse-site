@@ -29,7 +29,7 @@ async function snapshot(){
  await document.fonts.ready;
  const strings=[document.title,document.body.innerText];
  for(const e of list('body *:not(script,style,svg)')){
-   for(const a of ['title','placeholder','aria-label','alt'])if(e.getAttribute(a))strings.push(e.getAttribute(a));
+   for(const a of ['title','placeholder','aria-label','alt','data-description','data-place'])if(e.getAttribute(a))strings.push(e.getAttribute(a));
    const wordmark=e.closest('a.brand b,.hero h1');
    if(wordmark)strings.push(wordmark.textContent);
    else for(const n of e.childNodes)if(n.nodeType===3&&n.textContent.trim())strings.push(n.textContent);

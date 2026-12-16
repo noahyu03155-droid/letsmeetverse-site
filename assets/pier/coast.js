@@ -48,25 +48,32 @@
     q('.where span').textContent=label;
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches)hero.animate([{opacity:.45},{opacity:1}],{duration:380});
   });
+  const choices=[...player.querySelectorAll('[data-cut]')];
   const show=(film)=>{
-    const sm=film==='pier'||film==='third';
-    const link=q('[data-film="'+(sm?'pier':film)+'"]');
-    title.textContent=link.querySelector('h3').textContent + (film==='island'?' · '+q('#egg').textContent:'');
-    q('#film-caption').textContent=link.nextElementSibling.textContent;
-    q('#cuts').hidden=!sm;
+    const selected=choices.find(b=>b.dataset.cut===film);
+    const place=selected.dataset.place;
+    title.textContent=place+(place===selected.textContent?'':' · '+selected.textContent);
+    q('#film-caption').textContent=selected.dataset.description;
+    const related=choices.filter(b=>b.dataset.place===place);
+    q('#cuts').hidden=related.length===1;
+    for(const b of choices){
+      b.hidden=!related.includes(b);
+      b.setAttribute('aria-pressed',String(selected===b));
+    }
     q('#plan').hidden=film!=='bellwater';
-    for(const b of player.querySelectorAll('[data-cut]'))b.setAttribute('aria-pressed',String(film===b.dataset.cut));
     video.poster='/assets/pier/'+film+'.webp';
     video.src='/assets/pier/'+film+'.mp4';
     video.setAttribute('aria-label',title.textContent);
     if(!player.open)player.showModal();
     video.play().catch(()=>{});
   };
-  for(const a of document.querySelectorAll('[data-film]'))a.addEventListener('click',e=>{
+  for(const a of document.querySelectorAll('[data-film],[data-more]'))a.addEventListener('click',e=>{
     if (!player.showModal || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault(); show(a.dataset.film);
+    const key=a.dataset.film||a.dataset.more;
+    if(!choices.some(b=>b.dataset.cut===key))return;
+    e.preventDefault(); show(key);
   });
-  for(const b of player.querySelectorAll('[data-cut]')) b.addEventListener('click',()=>show(b.dataset.cut));
+  for(const b of choices) b.addEventListener('click',()=>show(b.dataset.cut));
   q('.player-head button').addEventListener('click',()=>player.close());
   player.addEventListener('click',e=>{if(e.target===player)player.close()});
   player.addEventListener('close',()=>{video.pause();video.removeAttribute('src');video.load()});

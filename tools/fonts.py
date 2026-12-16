@@ -26,7 +26,7 @@ class Reader(HTMLParser):
     def handle_starttag(self,t,attrs):
         self.script=t=='script'
         a=dict(attrs)
-        for k in ['alt','aria-label','placeholder','title']:
+        for k in ['alt','aria-label','placeholder','title','data-description','data-place']:
             if k in a:self.text+=a[k]
         if t=='meta' and a.get('name',a.get('property','')) not in ['viewport','theme-color']:
             self.text+=a.get('content','')

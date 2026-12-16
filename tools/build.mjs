@@ -34,10 +34,19 @@ for (const [i,l] of locales.entries()) {
  const root=route(l);
  const date=iso=>`<time datetime="${iso}">${new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(iso+'T12:00Z'))}</time>`;
  const places=[
-   ['pier',t.sm,t.smText,t.smAlt,18],['hong-kong',t.hk,t.hkText,t.hkAlt,11],
-   ['bellwater','Bellwater',t.waterText,t.waterAlt,29],['island','Wonder Island',t.isleText,t.isleAlt,12]
+   [t.sm,[
+     ['pier-walk',t.pier,t.shopsText,t.wheelAlt,24],
+     ['ocean-avenue',t.ocean,t.oceanText,t.oceanAlt,18],
+     ['third',t.street,t.smText,t.thirdAlt,10]
+   ]],
+   [t.hk,[
+     ['rain-walk',t.rain,t.rainText,t.rainAlt,14],
+     ['hong-kong',t.mk,t.hkText,t.hkAlt,11]
+   ]],
+   ['Bellwater',[['bellwater','',t.waterText,t.waterAlt,29]]],
+   ['Wonder Island',[['island',t.egg,t.isleText,t.isleAlt,12]]]
  ];
- const slides=[['dusk',t.pier,t.duskAlt],['third',t.street,t.thirdAlt],['hong-kong',t.mk,t.hkAlt],['bellwater','Bellwater',t.waterAlt],['island','Wonder Island',t.isleAlt],['day',t.pier,t.smAlt]];
+ const slides=[['dusk',t.pier,t.duskAlt],['ocean-avenue',t.ocean,t.oceanAlt],['rain-walk',t.hk,t.rainAlt],['third',t.street,t.thirdAlt],['hong-kong',t.mk,t.hkAlt],['bellwater','Bellwater',t.waterAlt],['island','Wonder Island',t.isleAlt],['day',t.pier,t.smAlt]];
  const account=Object.fromEntries(['busy','signed','created','bad','eacode','eawait','taken','emailtaken','nametaken','username','name','failed'].map(k=>[k,t[k]]));
  account.password=t.pwLength;
  const signup={sending:t.sending,done:t.done,already:t.already,bad:t.invalid,wait:t.eawait,net:t.failed,google:t.provider,n:t.total};
@@ -50,12 +59,19 @@ for (const [i,l] of locales.entries()) {
  const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:''}>${date(item.date)}<h2>${esc(item.title[l])}</h2>
 ${item.body[l].map(p=>`<p>${esc(p)}</p>`).join('\n')}
 ${item.film?`<figure><video preload="none" playsinline controls poster="${assets}${item.film}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
- const card=([key,name,body,alt,duration])=>`<article class="card">
-<a class="poster" href="${assets}${key}.mp4" data-film="${key}" aria-label="${t.play} · ${name}">
-<img src="${assets}${key}.webp" alt="${alt}" width="800" height="450">
-<span class="timer">${svg('play')}${new Intl.NumberFormat(l).format(0)}:${duration}</span>
-<h3>${name}</h3></a>
-<p>${body}</p></article>`;
+ const card=([name,films])=>{
+   const [key,label,body,alt,duration]=films[0];
+   const watch=title=>esc([t.play,name,title].filter(Boolean).join(' · '));
+   const more=films.slice(1,2).map(([k,title,,description,seconds])=>`<a class="more-film" href="${assets}${k}.mp4" data-more="${k}" aria-label="${watch(title)}">
+<img loading="lazy" width="112" height="63" src="${assets}${k}.webp" alt="${esc(description)}">
+<strong>${esc(title)}</strong><span>${svg('play')}0:${seconds}</span></a>`).join('');
+   return `<article class="card">
+<a class="poster" href="${assets}${key}.mp4" data-film="${key}" aria-label="${watch(label)}">
+<img src="${assets}${key}.webp" alt="${esc(alt)}" width="800" height="450" loading="lazy">
+<span class="timer">${svg('play')}0:${duration}</span>
+<h3>${esc(name)}</h3>${label?`<span class="location">${esc(label)}</span>`:''}</a>
+<p>${esc(body)}</p>${more}</article>`;
+ };
  const home=`<section id="home" class="hero">
 <div class="scene"><img id="view" src="${assets}dusk.webp" alt="${t.duskAlt}" width="1280" height="720" fetchpriority="high"></div>
 <div class="wrap cover">
@@ -67,7 +83,7 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${assets
  </div>
  <div class="controls"><span class="where">${svg('pin')}<span aria-live="polite">${t.pier}</span></span><button data-step="-1" aria-label="${t.prev}">${svg('prev')}</button><button data-step="1" aria-label="${t.next}">${svg('next')}</button></div>
 </div></section>
-<section class="wrap" id="places"><div class="heading"><h2>${t.section}</h2><span>${svg('sparkle')}${svg('sparkle')}</span></div>
+<section class="wrap" id="places"><div class="heading"><h2>${t.section}</h2><span>${svg('sparkle')}${svg('sparkle')}</span><small>${t.preview}</small></div>
 <div class="films">${places.map(card).join('\n')}</div></section>
 <section class="wrap" id="diary">
 <div class="post"><a href="${root}diary/" tabindex="-1" aria-hidden="true"><img loading="lazy" alt="" width="1000" height="562" src="${assets}${news.film||'third'}.webp"></a>
@@ -85,8 +101,8 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${assets
 <div class="player-head"><div><h2 id="film-title"></h2><span>${t.preview}</span></div><button type="button" autofocus aria-label="${t.close}">${svg('close')}</button></div>
 <video playsinline controls preload="none" aria-describedby="film-caption"></video>
 <p id="film-caption"></p>
-<div id="cuts"><button data-cut="pier">${t.pier}</button><button data-cut="third">${t.street}</button></div>
-<p id="plan" hidden>${t.coaster}</p><span hidden id="egg">${t.egg}</span>
+<div id="cuts">${places.map(([name,films])=>films.map(([key,label,description])=>`<button data-cut="${key}" data-place="${esc(name)}" data-description="${esc(description)}" hidden>${esc(label||name)}</button>`).join('')).join('')}</div>
+<p id="plan" hidden>${t.coaster}</p>
 </dialog>`;
  const diary=`<div class="prose diary"><h1>${t.diary}</h1><p>${t.introDiary}</p>
 <section id="entries">${entries.map(item=>entry(item)).join('\n')}</section>
@@ -142,10 +158,10 @@ ${hrefs}
 <link rel="icon" href="${assets}heart.svg" type="image/svg+xml">
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="${assets}coast.css">
+<link rel="stylesheet" href="${assets}coast.css${!n?'?v=1216':''}">
 ${n===2?'<link rel="stylesheet" href="/login/account.css">':''}
 <script type="application/json" id="words">${JSON.stringify(!n?{lang:l,signup,slides}:n===2?{lang:l,account,validity}:{lang:l}).replaceAll('<','\\u003c')}</script>
-<script defer src="${assets}coast.js"></script>
+<script defer src="${assets}coast.js${!n?'?v=1216':''}"></script>
 ${!n?'<script defer src="/assets/pier/prereg.js"></script>':n===2?'<script defer src="/assets/pier/account.js"></script>':n===1?'<script defer src="/diary/diary.js"></script>':''}
 <script defer src="/hit.js"></script>
 </head>

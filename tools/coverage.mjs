@@ -5,6 +5,7 @@ import {forms} from './forms.mjs';
 import {extras} from './extras.mjs';
 import assert from 'node:assert/strict';
 export const names = [
+ 'Brine & Bread','Tidelark','Kite Arcade','Surf Club','Ocean Avenue',
  'Heron & Ember',
  'LetsMeetVerse','Santa Monica','Hong Kong','Seabreeze Pier','Third Street','Mong Kok','Bellwater','Wonder Island','Bluff Park','Pearl Carousel','Finwake','Four Corners','LA Coin','Coastline Studios','Palm Fortune','Lucky Palms','Palm Motors','Home Shop','Jiwoo','Marcus','Lupe','Hank','Kiran','Layla','Keoni','Imani','Sungmin','Roxy','Nora Karaoke','Star Karaoke','Mirador','Form Space','Level Up Arcade','Side B Records','Curb Skate Supply','Sol Citrus','Side A Records','Stem & Story','Shift Cycle Works','Wilshire','Marquee','Coastline','Foundry','Silverwave Hall','Central Commons Market','Ironcourt','Jade Clock'
 ];

@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-17",
+    "title": {
+      "en": "Which stall first?",
+      "zh-Hans": "先逛哪个摊位？",
+      "zh-Hant": "先逛哪一攤？",
+      "es": "¿Qué puesto visitas primero?",
+      "ja": "どの屋台から寄ってみる？",
+      "ko": "어느 가판대부터 들러 볼까요?",
+      "ru": "К какому киоску заглянем сначала?",
+      "fr": "Par quel stand commencer ?"
+    },
+    "body": {
+      "en": [
+        "Lemonade with a slice of lemon, corn hot off the grill or a cloud of pink cotton candy? Today’s film takes a closer look at three stalls on Seabreeze Pier.",
+        "We moved the camera right up to the counters. Look for the striped straws at Citrus Moon, the rows of golden corn kernels at Ember Kernel and the pink and white swirls at Cloud Drift."
+      ],
+      "zh-Hans": [
+        "杯沿夹着柠檬片的柠檬水、刚烤好的玉米，还是粉红色的棉花糖？今天的短片带你逛逛 Seabreeze Pier 码头上的三个小摊。",
+        "这次我们把镜头推到了柜台前。看看 Citrus Moon 杯子里的条纹吸管、Ember Kernel 烤玉米上一排排金黄的玉米粒，还有 Cloud Drift 一朵朵粉色和白色的棉花糖。"
+      ],
+      "zh-Hant": [
+        "杯緣夾著檸檬片的檸檬水、剛烤好的玉米，還是粉紅色的棉花糖？今天的短片帶你逛逛 Seabreeze Pier 碼頭上的三個小攤。",
+        "這次我們把鏡頭拉近到攤位前。仔細看，Citrus Moon 的杯子裡插著條紋吸管，Ember Kernel 的烤玉米上，金黃的玉米粒排得整整齊齊，Cloud Drift 則排著一朵朵粉色和白色的棉花糖。"
+      ],
+      "es": [
+        "¿Limonada con una rodaja de limón, una mazorca recién asada o una nube de algodón de azúcar rosa? En el corto de hoy recorremos tres puestos de Seabreeze Pier.",
+        "Acercamos la cámara a los mostradores. Fíjate en las pajitas de rayas de Citrus Moon, las hileras de granos dorados en las mazorcas de Ember Kernel y los copos de azúcar rosas y blancos de Cloud Drift."
+      ],
+      "ja": [
+        "レモンをひと切れ添えたレモネード、焼きたてのとうもろこし、それともふわふわのピンクのわたあめ？ 今日の映像では、Seabreeze Pier に並ぶ3つの屋台を巡ります。",
+        "今回はカメラをカウンターのすぐそばまで寄せました。Citrus Moon のしま模様のストロー、Ember Kernel の焼きとうもろこしに並ぶ黄金色の粒、Cloud Drift に並ぶピンクと白のわたあめにも注目してみてください。"
+      ],
+      "ko": [
+        "레몬 한 조각을 곁들인 레모네이드, 갓 구운 옥수수, 아니면 구름처럼 폭신한 분홍색 솜사탕? 오늘 영상에서는 Seabreeze Pier의 가판대 세 곳을 둘러봐요.",
+        "이번에는 카메라를 매대 바로 앞까지 가져갔어요. Citrus Moon의 줄무늬 빨대와 Ember Kernel의 가지런히 줄지은 노란 옥수수알, Cloud Drift에 나란히 놓인 분홍색과 흰색 솜사탕을 눈여겨보세요."
+      ],
+      "ru": [
+        "Лимонад с долькой лимона, кукуруза прямо с гриля или облачко розовой сахарной ваты? В сегодняшнем ролике заглянем в три киоска на пирсе Seabreeze Pier.",
+        "Мы подвели камеру к самому прилавку. В Citrus Moon видны полосатые трубочки в стаканах, в Ember Kernel — ровные ряды золотистых зёрен на початках, а в Cloud Drift — розовые и белые завитки сахарной ваты."
+      ],
+      "fr": [
+        "Une limonade avec sa rondelle de citron, un épi de maïs tout juste grillé ou un nuage de barbe à papa rose ? Le film du jour vous emmène à la découverte de trois stands de Seabreeze Pier.",
+        "Nous avons approché la caméra au plus près des comptoirs. Repérez les pailles rayées de Citrus Moon, les rangées de grains dorés sur les épis de maïs chez Ember Kernel et les volutes de sucre roses et blanches de Cloud Drift."
+      ]
+    },
+    "film": "which-stall-first",
+    "portrait": true
+  },
+  {
     "date": "2026-12-16",
     "title": {
       "en": "After rain",

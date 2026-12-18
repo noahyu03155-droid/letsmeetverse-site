@@ -56,8 +56,8 @@ for (const [i,l] of locales.entries()) {
  const enter=`<a class="button" href="${root}#preregister">${t.join}${svg('arrow')}</a>`;
  const code=`<a class="invite" href="${root}login/#invite">${t.invite}${svg('next')}</a>`;
  const news=entries[0];
- const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:''}>${date(item.date)}<h2>${esc(item.title[l])}</h2>
-${item.body[l].map(p=>`<p>${esc(p)}</p>`).join('\n')}
+ const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:''}${item.portrait?' class="portrait"':''}>${item.portrait?'<div>':''}${date(item.date)}<h2>${esc(item.title[l])}</h2>
+${item.body[l].map(p=>`<p>${esc(p)}</p>`).join('\n')}${item.portrait?'</div>':''}
 ${item.film?`<figure><video preload="none" playsinline controls poster="${assets}${item.film}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
  const card=([name,films])=>{
    const [key,label,body,alt,duration]=films[0];
@@ -86,7 +86,7 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${assets
 <section class="wrap" id="places"><div class="heading"><h2>${t.section}</h2><span>${svg('sparkle')}${svg('sparkle')}</span><small>${t.preview}</small></div>
 <div class="films">${places.map(card).join('\n')}</div></section>
 <section class="wrap" id="diary">
-<div class="post"><a href="${root}diary/" tabindex="-1" aria-hidden="true"><img loading="lazy" alt="" width="1000" height="562" src="${assets}${news.film||'third'}.webp"></a>
+<div class="post"><a href="${root}diary/" tabindex="-1" aria-hidden="true"><img loading="lazy" alt="" width="1000" height="562" src="${assets}${news.film||'third'}${news.portrait?'-cover':''}.webp"></a>
 <div id="news"><div class="kicker">${t.diary} <i></i> ${date(news.date)}</div><h2>${esc(news.title[l])}</h2><p>${esc(news.body[l][0])}</p><a class="text-link" href="${root}diary/">${t.read}${svg('arrow')}</a></div></div></section>
 <section id="preregister" class="prereg"><span id="signup"></span>
 <div class="kicker">${svg('sparkle')} ${t.early} ${svg('sparkle')}</div>
@@ -158,7 +158,7 @@ ${hrefs}
 <link rel="icon" href="${assets}heart.svg" type="image/svg+xml">
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="${assets}coast.css${!n?'?v=1216':''}">
+<link rel="stylesheet" href="${assets}coast.css${n<2?'?v=1217':''}">
 ${n===2?'<link rel="stylesheet" href="/login/account.css">':''}
 <script type="application/json" id="words">${JSON.stringify(!n?{lang:l,signup,slides}:n===2?{lang:l,account,validity}:{lang:l}).replaceAll('<','\\u003c')}</script>
 <script defer src="${assets}coast.js${!n?'?v=1216':''}"></script>

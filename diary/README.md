@@ -7,6 +7,8 @@ All eight home pages show the date, title and opening paragraph from the newest 
 3. For a silent, approved game preview, supply the stem of the film in `film`. The matching files go in `assets/pier/` as an MP4 and a 16∶9 WebP. Omit this property for a text entry. Use localized HTML captions. Keep reference photos, source packs, original masters, retired characters and unapproved imagery out of the site.
 4. From the repository root, run the commands below. Commit the updated JSON and generated pages together. Preview the homepage and diary in all eight languages. Submit the revision for review before publishing to the live Pages branch.
 
+For a native portrait film, set `"portrait": true` on the entry. Use a 9∶16 WebP poster with the same stem as the film and a separate landscape `<stem>-cover.webp` for the home card. Preserve the full frame and use manual playback.
+
 ```sh
 node diary/check.mjs
 node tools/build.mjs

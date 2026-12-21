@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-18",
+    "title": {
+      "en": "One for you",
+      "zh-Hans": "送你一枚",
+      "zh-Hant": "送你一枚",
+      "es": "Una para ti",
+      "ja": "ひとつは君に",
+      "ko": "하나는 너에게",
+      "ru": "Одна для тебя",
+      "fr": "Une pour toi"
+    },
+    "body": {
+      "en": [
+        "One shell for you, one for me. How long before the tide reaches our spot on the beach in Santa Monica?",
+        "We filmed each scallop shell up close to show how its ridges fan out. From above, you can see the heart drawn around the pair in the sand. Listen for the waves beneath the music."
+      ],
+      "zh-Hans": [
+        "一枚贝壳送给你，一枚留给我。在圣莫尼卡的沙滩上，潮水还要多久才会漫到我们脚边？",
+        "我们给两枚扇贝壳各拍了一个特写。凑近看，壳上的纹路像扇子一样展开。镜头转到正上方，沙滩上的一颗心也露了出来。仔细听，音乐里还伴着海浪声。"
+      ],
+      "zh-Hant": [
+        "一枚貝殼送給你，一枚留給我。在聖塔莫尼卡的沙灘上，潮水還要多久才會漫到我們腳邊？",
+        "我們為兩枚扇貝殼各拍了一個特寫。湊近看，殼上的紋路像扇子一樣展開。鏡頭轉到正上方，沙灘上的一顆心也映入眼簾。仔細聽，音樂裡還伴著海浪聲。"
+      ],
+      "es": [
+        "Una concha para ti y otra para mí. ¿Cuánto tardará la marea en llegar a nuestro rincón de la playa de Santa Monica?",
+        "En los primeros planos se ven las estrías de cada concha de vieira, abiertas en abanico. Desde arriba se descubre un corazón dibujado en la arena alrededor de las dos. Entre las notas de la música se oye el vaivén de las olas."
+      ],
+      "ja": [
+        "貝殻をひとつ、君に。もうひとつは私に。サンタモニカの浜辺で、波がここまで届くのはいつだろう？",
+        "ホタテの貝殻をひとつずつ、扇状に広がる筋が見えるほど近くから撮りました。真上からの映像に切り替わると、砂浜にハートが見えてきます。音楽の奥に聞こえる波の音にも耳を傾けてみてください。"
+      ],
+      "ko": [
+        "조개껍데기 하나는 너에게, 하나는 나에게. 산타모니카 해변에서 우리가 앉은 자리까지 물이 차오르려면 얼마나 걸릴까요?",
+        "가리비 껍데기 두 개를 하나씩 가까이서 담았어요. 부채처럼 펼쳐지는 결까지 보이죠. 바로 위에서 내려다보면 모래사장에 하트가 나타나요. 음악 사이로 들리는 파도 소리에도 귀를 기울여 보세요."
+      ],
+      "ru": [
+        "Одна ракушка тебе, другая мне. Сколько времени пройдёт, прежде чем прилив доберётся до нашего уголка на пляже Санта-Моники?",
+        "Мы сняли крупным планом две раковины морского гребешка. На каждой видно, как веером расходятся рёбрышки. А сверху видно сердце, нарисованное вокруг них на песке. Сквозь музыку слышен шум прибоя."
+      ],
+      "fr": [
+        "Une coquille pour toi, une pour moi. Combien de temps avant que la marée ne gagne notre petit coin de plage à Santa Monica ?",
+        "Nous avons filmé chaque coquille de près pour montrer ses fines côtes en éventail. La vue de dessus révèle un cœur tracé dans le sable autour des deux coquilles. Tendez l’oreille, le bruit des vagues se mêle à la musique."
+      ]
+    },
+    "film": "one-for-you",
+    "portrait": true
+  },
+  {
     "date": "2026-12-17",
     "title": {
       "en": "Which stall first?",

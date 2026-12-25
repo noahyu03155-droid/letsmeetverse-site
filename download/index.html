@@ -3,24 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#100f20">
+<meta name="theme-color" content="#121026">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <title>Download for PC · LetsMeetVerse</title>
 <link rel="canonical" href="https://letsmeetverse.com/download/">
-<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://letsmeetverse.com/download/?lang=en">
+<link rel="alternate" hreflang="zh-Hans" href="https://letsmeetverse.com/download/?lang=zh-Hans">
+<link rel="alternate" hreflang="zh-Hant" href="https://letsmeetverse.com/download/?lang=zh-Hant">
+<link rel="alternate" hreflang="es" href="https://letsmeetverse.com/download/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://letsmeetverse.com/download/?lang=ja">
+<link rel="alternate" hreflang="ko" href="https://letsmeetverse.com/download/?lang=ko">
+<link rel="alternate" hreflang="ru" href="https://letsmeetverse.com/download/?lang=ru">
+<link rel="alternate" hreflang="fr" href="https://letsmeetverse.com/download/?lang=fr">
+<link rel="alternate" hreflang="x-default" href="https://letsmeetverse.com/download/">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/download/extra.css">
-<link rel="stylesheet" href="/download/playtest.css">
+<link rel="stylesheet" href="/night.css">
+<link rel="stylesheet" href="/download/playtest.css?v=20261225">
 <script type="module" src="/download/app.js"></script>
 <script defer src="/hit.js"></script>
 </head>
 <body data-page="download">
-<header>
-<a class="brand" id="home" href="/"><img src="/assets/pier/heart.svg" alt="" width="38" height="33"><b>LetsMeet<span>Verse</span></b></a>
+<div class="flurry" aria-hidden="true"></div>
+<header class="masthead"><div class="wrap bar">
+<a class="brand" id="home" href="/">LetsMeetVerse</a>
 <div class="locale"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M2.6 12h18.8"/></svg><select id="locale" aria-label="Language"><option>English</option></select><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></div>
-</header>
-<main>
+</div></header>
+<main id="main">
 <section id="welcome">
  <div class="intro">
  <div class="eyebrow"><i></i><span data-t="test">Playtest 1</span><b>·</b><span data-t="single">Single player</span></div>
@@ -36,7 +50,10 @@
  <p class="later" data-t="webLater">Web version coming after the playtest.</p>
  </div>
  <figure>
- <img id="scene" src="/assets/pier/dusk.webp" width="1280" height="720" alt="Carousel hall at dusk">
+ <!-- The legacy light switch updates the fallback URL. The current Unreal still
+      remains the selected source. CSS grades it for each light setting. -->
+ <picture aria-hidden="true"><source srcset="/assets/home/places/santa-monica.webp">
+ <img id="scene" src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
  <div class="lights"><button data-light="day" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span data-t="day">Day</span></button><button data-light="dusk" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 15A9.2 9.2 0 0 1 9 3.5 9.2 9.2 0 1 0 20.5 15Z"/></svg><span data-t="dusk">Dusk</span></button></div>
  <figcaption><small><span data-t="preview">In development</span></small><strong><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Seabreeze Pier</strong></figcaption>
  </figure>

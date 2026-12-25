@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Дневник разработки · LetsMeetVerse</title>
 <meta name="description" content="Заметки и короткие видео о местах, которые мы создаём.">
-<meta name="theme-color" content="#100f22">
+<meta name="theme-color" content="#121026">
 
 <link rel="canonical" href="https://letsmeetverse.com/ru/diary/">
 <link rel="alternate" hreflang="en" href="https://letsmeetverse.com/diary/">
@@ -23,76 +23,95 @@
 <meta property="og:url" content="https://letsmeetverse.com/ru/diary/">
 <meta property="og:title" content="Дневник разработки · LetsMeetVerse">
 <meta property="og:description" content="Заметки и короткие видео о местах, которые мы создаём.">
-<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta property="og:image:alt" content="Свет в арочных окнах павильона карусели в сумерках">
+<meta property="og:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta property="og:image:alt" content="Санта-Моника">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Дневник разработки · LetsMeetVerse">
 <meta name="twitter:description" content="Заметки и короткие видео о местах, которые мы создаём.">
-<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta name="twitter:image:alt" content="Свет в арочных окнах павильона карусели в сумерках">
-<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="Санта-Моника">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="/assets/pier/coast.css?v=1217">
-
+<link rel="stylesheet" href="/night.css">
 <script type="application/json" id="words">{"lang":"ru"}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/diary/diary.js"></script>
 <script defer src="/hit.js"></script>
 </head>
-<body class="inside">
+<body class="inside" data-page="diary">
+<div class="flurry" aria-hidden="true"></div>
 <a class="skip" href="#main">К содержанию</a>
-<header><div class="wrap bar"><a class="brand" href="/ru/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="Меню"><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a></nav>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="/ru/">LetsMeetVerse</a><nav aria-label="Меню"><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a></nav>
 <div class="tools">
-<details id="language"><summary aria-label="Язык · Русский"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>Русский</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="options"><a data-lang="en" href="/diary/" hreflang="en">Английский</a>
-<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans">Китайский (упр.)</a>
-<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant">Китайский (трад.)</a>
-<a data-lang="es" href="/es/diary/" hreflang="es">Испанский</a>
-<a data-lang="ja" href="/ja/diary/" hreflang="ja">Японский</a>
-<a data-lang="ko" href="/ko/diary/" hreflang="ko">Корейский</a>
-<a data-lang="ru" href="/ru/diary/" hreflang="ru" aria-current="true">Русский<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
-<a data-lang="fr" href="/fr/diary/" hreflang="fr">Французский</a></div></details>
-<a class="login" href="/ru/login/">Войти</a><details id="menu"><summary aria-label="Меню"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a><a class="login" href="/ru/login/">Войти</a></div></details>
+<details id="language"><summary aria-label="Язык · Русский"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span class="full">Русский</span><span class="abbr">RU</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/diary/" hreflang="en" lang="en" title="Английский">English</a>
+<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans" lang="zh-Hans" title="Китайский (упр.)">简体中文</a>
+<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant" lang="zh-Hant" title="Китайский (трад.)">繁體中文</a>
+<a data-lang="es" href="/es/diary/" hreflang="es" lang="es" title="Испанский">Español</a>
+<a data-lang="ja" href="/ja/diary/" hreflang="ja" lang="ja" title="Японский">日本語</a>
+<a data-lang="ko" href="/ko/diary/" hreflang="ko" lang="ko" title="Корейский">한국어</a>
+<a data-lang="ru" href="/ru/diary/" hreflang="ru" lang="ru" title="Русский" aria-current="true">Русский<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="fr" href="/fr/diary/" hreflang="fr" lang="fr" title="Французский">Français</a></div></details>
+<a class="login" href="/ru/login/">Войти</a><details id="menu"><summary aria-label="Меню"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a><a href="/ru/login/">Войти</a></div></details>
 </div></div></header>
-<main id="main"><div class="prose diary"><h1>Дневник разработки</h1><p>Заметки и короткие видео о местах, которые мы создаём.</p>
-<section id="entries"><article class="portrait"><div><time datetime="2026-12-17">17 декабря 2026 г.</time><h2>К какому киоску заглянем сначала?</h2>
+<main id="main"><div class="diary">
+<div class="panorama folio"><figure class="scene" aria-hidden="true">
+<picture><source media="(max-width: 680px) and (orientation: portrait)" srcset="/assets/home/places/santa-monica-tall.webp">
+<img src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+</figure><div class="wrap"><h1>Дневник разработки</h1><p>Заметки и короткие видео о местах, которые мы создаём.</p></div></div>
+<div class="journal">
+<nav class="contents" aria-label="Дневник разработки"><a href="#entry-2026-12-17" aria-label="К какому киоску заглянем сначала?"><time datetime="2026-12-17">17 дек.</time><span>К какому киоску заглянем сначала?</span></a>
+<a href="#entry-2026-12-16" aria-label="После дождя"><time datetime="2026-12-16">16 дек.</time><span>После дождя</span></a>
+<a href="#entry-2026-12-15" aria-label="Вслед за огнями"><time datetime="2026-12-15">15 дек.</time><span>Вслед за огнями</span></a>
+<a href="#entry-2026-12-13" aria-label="У витрин на Третьей улице"><time datetime="2026-12-13">13 дек.</time><span>У витрин на Третьей улице</span></a>
+<a href="#entry-2026-12-12" aria-label="Часы у ворот Bellwater"><time datetime="2026-12-12">12 дек.</time><span>Часы у ворот Bellwater</span></a>
+<a href="#entry-2026-12-11" aria-label="Две карусели над волнами и под водой"><time datetime="2026-12-11">11 дек.</time><span>Две карусели над волнами и под водой</span></a>
+<a href="#entry-2026-12-03" aria-label="Столики на двоих в кафе"><time datetime="2026-12-03">3 дек.</time><span>Столики на двоих в кафе</span></a>
+<a href="#entry-2026-12-02" aria-label="Газон в Bluff Park"><time datetime="2026-12-02">2 дек.</time><span>Газон в Bluff Park</span></a>
+<a href="#entry-2026-12-01" aria-label="В клубе зажёгся свет"><time datetime="2026-12-01">1 дек.</time><span>В клубе зажёгся свет</span></a>
+<a href="#archive" class="arch-link">Архив за ноябрь<svg aria-hidden="true" class="i i-below" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></nav>
+<div class="prose">
+<section id="entries"><article id="entry-2026-12-17" class="portrait"><div><time datetime="2026-12-17">17 декабря 2026 г.</time><h2>К какому киоску заглянем сначала?</h2>
 <p>Лимонад с долькой лимона, кукуруза прямо с гриля или облачко розовой сахарной ваты? В сегодняшнем ролике заглянем в три киоска на пирсе Seabreeze Pier.</p>
 <p>Мы подвели камеру к самому прилавку. В Citrus Moon видны полосатые трубочки в стаканах, в Ember Kernel — ровные ряды золотистых зёрен на початках, а в Cloud Drift — розовые и белые завитки сахарной ваты.</p></div>
-<figure><video preload="none" playsinline controls poster="/assets/pier/which-stall-first.webp" src="/assets/pier/which-stall-first.mp4" aria-label="Кадры из разработки · К какому киоску заглянем сначала?"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-16">16 декабря 2026 г.</time><h2>После дождя</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica-tall.webp" src="/assets/pier/which-stall-first.mp4" aria-label="Кадры из разработки · К какому киоску заглянем сначала?"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-16"><time datetime="2026-12-16">16 декабря 2026 г.</time><h2>После дождя</h2>
 <p>В Гонконге прошёл дождь. В мастерской уже опустили жалюзи, а за лестницей всё ещё горит свет в книжном. Под зелёной вывеской выставили новинки.</p>
 <p>Мы заполнили полки четырёх магазинов на пирсе Seabreeze Pier. В Brine &amp; Bread появился попкорн, в Tidelark — стопки футболок, в Kite Arcade — воздушные змеи, а в Surf Club — полосатые пляжные полотенца. На четырёх прилавках мы расставили 21 ценник.</p>
 <p>Днём мы прошли мимо арочных окон на Оушен-авеню, а в сумерках вернулись. Мы немного приглушили тёплый свет в комнатах, и теперь с улицы видна даже мебель.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/after-rain.webp" src="/assets/pier/after-rain.mp4" aria-label="Кадры из разработки · После дождя"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-15">15 декабря 2026 г.</time><h2>Вслед за огнями</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/mong-kok.webp" src="/assets/pier/after-rain.mp4" aria-label="Кадры из разработки · После дождя"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-15"><time datetime="2026-12-15">15 декабря 2026 г.</time><h2>Вслед за огнями</h2>
 <p>По пути на первое свидание в Heron &amp; Ember каждый из них репетировал первую фразу. Когда они сели за столик, оказалось, что оба выбрали одни и те же слова.</p>
 <p>Для этого ролика о разработке мы сняли колесо обозрения днём и ночью. Посмотрите, как загораются спицы колеса, а затем проследите за вагончиками на первом подъёме американских горок.</p>
 <p>В Bellwater мы испытываем новый эффект для «Сердца океана». Светящиеся медузы кружат вокруг ныряльщицы, оставляя за собой розовые и голубые следы.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/follow-the-lights.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="Кадры из разработки · Вслед за огнями"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-13">13 декабря 2026 г.</time><h2>У витрин на Третьей улице</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="Кадры из разработки · Вслед за огнями"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-13"><time datetime="2026-12-13">13 декабря 2026 г.</time><h2>У витрин на Третьей улице</h2>
 <p>Днём в витринах Третьей улицы отражаются дома напротив. К вечеру в магазинах зажигают свет, и за стеклом становятся видны книги и растения.</p>
 <p>Мы снова прошлись по пирсу Seabreeze Pier. Посмотрите под ноги — некоторые доски выгорели на солнце.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/third.webp" src="/assets/pier/third.mp4" aria-label="Кадры из разработки · У витрин на Третьей улице"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-12">12 декабря 2026 г.</time><h2>Часы у ворот Bellwater</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/third.mp4" aria-label="Кадры из разработки · У витрин на Третьей улице"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-12"><time datetime="2026-12-12">12 декабря 2026 г.</time><h2>Часы у ворот Bellwater</h2>
 <p>В сумерках сквозь окна на пирсе Seabreeze Pier теперь видны лошадки карусели. Под водой часы у входа в Bellwater застыли на 11:21.</p>
 <p>Стекло кассы помутнело от соли, под краской видна медь. Присмотритесь к тёмному проёму ворот. Через несколько секунд его заполнит стая светящихся рыб.</p>
 <p>На Wonder Island камеру опустили к самой воде. Под сломанной веткой расходятся круги от дождя, затем взгляд скользит вверх по мокрой листве в туман.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/bellwater.webp" src="/assets/pier/bellwater.mp4" aria-label="Кадры из разработки · Часы у ворот Bellwater"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-11">11 декабря 2026 г.</time><h2>Две карусели над волнами и под водой</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/bellwater.mp4" aria-label="Кадры из разработки · Часы у ворот Bellwater"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-11"><time datetime="2026-12-11">11 декабря 2026 г.</time><h2>Две карусели над волнами и под водой</h2>
 <p>Мы дважды прошли по пирсу Seabreeze Pier. Днём сквозь арку видно океан, а вечером свет от карусели ложится на доски настила.</p>
 <p>В подводном парке Bellwater под сияющим навесом Pearl Carousel стоят морские коньки. Первый подъём Finwake планируется рядом с ними.</p>
 <p>Мы также сняли дождь на Wonder Island и одну из улиц Гонконга днём и ночью.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/pier.webp" src="/assets/pier/pier.mp4" aria-label="Кадры из разработки · Две карусели над волнами и под водой"></video><figcaption>Кадры из разработки</figcaption></figure></article>
-<article><time datetime="2026-12-03">3 декабря 2026 г.</time><h2>Столики на двоих в кафе</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/pier.mp4" aria-label="Кадры из разработки · Две карусели над волнами и под водой"></video><figcaption>Кадры из разработки</figcaption></figure></article>
+<article id="entry-2026-12-03"><time datetime="2026-12-03">3 декабря 2026 г.</time><h2>Столики на двоих в кафе</h2>
 <p>В кафе появились столики на двоих. Теперь там можно посидеть на свидании.</p>
 </article>
-<article><time datetime="2026-12-02">2 декабря 2026 г.</time><h2>Газон в Bluff Park</h2>
+<article id="entry-2026-12-02"><time datetime="2026-12-02">2 декабря 2026 г.</time><h2>Газон в Bluff Park</h2>
 <p>Вдоль дорожки над пляжем в Bluff Park теперь растёт трава.</p>
 </article>
-<article><time datetime="2026-12-01">1 декабря 2026 г.</time><h2>В клубе зажёгся свет</h2>
+<article id="entry-2026-12-01"><time datetime="2026-12-01">1 декабря 2026 г.</time><h2>В клубе зажёгся свет</h2>
 <p>На танцполе в Санта-Монике включили освещение.</p>
 </article></section>
 <details id="archive"><summary>Архив за ноябрь · 48 <svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -241,8 +260,9 @@
 </article>
 <article data-topics="interactions systems"><time datetime="2026-11-03">3 ноября 2026 г.</time><h2>Друзья, семья и знакомства</h2>
 <p>Дружба развивается по уровням. В семейное древо входят партнёры, супруги, братья, сёстры, родители и дети. Навещайте друзей, когда они дома, устраивайте вечеринки и участвуйте в ежедневных событиях. Приложение знакомств ищет людей с общими интересами. Романтические отношения доступны с 18 лет.</p>
-</article></div><p id="empty" hidden>По этой теме пока нет записей.</p></details></div></main>
-<footer class="wrap"><a class="brand" href="/ru/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a><a class="login" href="/ru/login/">Войти</a></div>
-<div><a href="/ru/privacy/">Политика конфиденциальности</a><a href="/ru/terms/">Условия использования</a><a href="/ru/delete-account/">Удалить аккаунт</a></div>
+</article></div><p id="empty" hidden>По этой теме пока нет записей.</p></details></div>
+</div></div></main>
+<footer class="wrap"><a class="brand" href="/ru/">LetsMeetVerse</a><div class="links"><a href="/ru/#places">Локации</a><a href="/ru/diary/" aria-current="page">Дневник разработки</a><a href="/ru/early-access/">Ранний доступ</a><a href="/ru/login/">Войти</a></div>
+<div class="links"><a href="/ru/privacy/">Политика конфиденциальности</a><a href="/ru/terms/">Условия использования</a><a href="/ru/delete-account/">Удалить аккаунт</a></div>
 <small>© 2026 LetsMeetVerse</small></footer>
 </body></html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>開発日誌 · LetsMeetVerse</title>
 <meta name="description" content="制作中のエリアを、日誌と短い映像でご紹介します。">
-<meta name="theme-color" content="#100f22">
+<meta name="theme-color" content="#121026">
 
 <link rel="canonical" href="https://letsmeetverse.com/ja/diary/">
 <link rel="alternate" hreflang="en" href="https://letsmeetverse.com/diary/">
@@ -23,76 +23,95 @@
 <meta property="og:url" content="https://letsmeetverse.com/ja/diary/">
 <meta property="og:title" content="開発日誌 · LetsMeetVerse">
 <meta property="og:description" content="制作中のエリアを、日誌と短い映像でご紹介します。">
-<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta property="og:image:alt" content="夕暮れの回転木馬のホール。アーチ窓からこぼれる明かり">
+<meta property="og:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta property="og:image:alt" content="サンタモニカ">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="開発日誌 · LetsMeetVerse">
 <meta name="twitter:description" content="制作中のエリアを、日誌と短い映像でご紹介します。">
-<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta name="twitter:image:alt" content="夕暮れの回転木馬のホール。アーチ窓からこぼれる明かり">
-<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="サンタモニカ">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="/assets/pier/coast.css?v=1217">
-
+<link rel="stylesheet" href="/night.css">
 <script type="application/json" id="words">{"lang":"ja"}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/diary/diary.js"></script>
 <script defer src="/hit.js"></script>
 </head>
-<body class="inside">
+<body class="inside" data-page="diary">
+<div class="flurry" aria-hidden="true"></div>
 <a class="skip" href="#main">本文へ移動</a>
-<header><div class="wrap bar"><a class="brand" href="/ja/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="メニュー"><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a></nav>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="/ja/">LetsMeetVerse</a><nav aria-label="メニュー"><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a></nav>
 <div class="tools">
-<details id="language"><summary aria-label="言語 · 日本語"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>日本語</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="options"><a data-lang="en" href="/diary/" hreflang="en">英語</a>
-<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans">中国語（簡体字）</a>
-<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant">中国語（繁体字）</a>
-<a data-lang="es" href="/es/diary/" hreflang="es">スペイン語</a>
-<a data-lang="ja" href="/ja/diary/" hreflang="ja" aria-current="true">日本語<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
-<a data-lang="ko" href="/ko/diary/" hreflang="ko">韓国語</a>
-<a data-lang="ru" href="/ru/diary/" hreflang="ru">ロシア語</a>
-<a data-lang="fr" href="/fr/diary/" hreflang="fr">フランス語</a></div></details>
-<a class="login" href="/ja/login/">ログイン</a><details id="menu"><summary aria-label="メニュー"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a><a class="login" href="/ja/login/">ログイン</a></div></details>
+<details id="language"><summary aria-label="言語 · 日本語"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span class="full">日本語</span><span class="abbr">JA</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/diary/" hreflang="en" lang="en" title="英語">English</a>
+<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans" lang="zh-Hans" title="中国語（簡体字）">简体中文</a>
+<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant" lang="zh-Hant" title="中国語（繁体字）">繁體中文</a>
+<a data-lang="es" href="/es/diary/" hreflang="es" lang="es" title="スペイン語">Español</a>
+<a data-lang="ja" href="/ja/diary/" hreflang="ja" lang="ja" title="日本語" aria-current="true">日本語<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="ko" href="/ko/diary/" hreflang="ko" lang="ko" title="韓国語">한국어</a>
+<a data-lang="ru" href="/ru/diary/" hreflang="ru" lang="ru" title="ロシア語">Русский</a>
+<a data-lang="fr" href="/fr/diary/" hreflang="fr" lang="fr" title="フランス語">Français</a></div></details>
+<a class="login" href="/ja/login/">ログイン</a><details id="menu"><summary aria-label="メニュー"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a><a href="/ja/login/">ログイン</a></div></details>
 </div></div></header>
-<main id="main"><div class="prose diary"><h1>開発日誌</h1><p>制作中のエリアを、日誌と短い映像でご紹介します。</p>
-<section id="entries"><article class="portrait"><div><time datetime="2026-12-17">2026年12月17日</time><h2>どの屋台から寄ってみる？</h2>
+<main id="main"><div class="diary">
+<div class="panorama folio"><figure class="scene" aria-hidden="true">
+<picture><source media="(max-width: 680px) and (orientation: portrait)" srcset="/assets/home/places/santa-monica-tall.webp">
+<img src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+</figure><div class="wrap"><h1>開発日誌</h1><p>制作中のエリアを、日誌と短い映像でご紹介します。</p></div></div>
+<div class="journal">
+<nav class="contents" aria-label="開発日誌"><a href="#entry-2026-12-17" aria-label="どの屋台から寄ってみる？"><time datetime="2026-12-17">12月17日</time><span>どの屋台から寄ってみる？</span></a>
+<a href="#entry-2026-12-16" aria-label="雨上がり"><time datetime="2026-12-16">12月16日</time><span>雨上がり</span></a>
+<a href="#entry-2026-12-15" aria-label="明かりをたどって"><time datetime="2026-12-15">12月15日</time><span>明かりをたどって</span></a>
+<a href="#entry-2026-12-13" aria-label="サードストリートでウィンドウショッピング"><time datetime="2026-12-13">12月13日</time><span>サードストリートでウィンドウショッピング</span></a>
+<a href="#entry-2026-12-12" aria-label="Bellwater の門の時計"><time datetime="2026-12-12">12月12日</time><span>Bellwater の門の時計</span></a>
+<a href="#entry-2026-12-11" aria-label="海の上と下、二つのメリーゴーラウンド"><time datetime="2026-12-11">12月11日</time><span>海の上と下、二つのメリーゴーラウンド</span></a>
+<a href="#entry-2026-12-03" aria-label="カフェに二人席が登場"><time datetime="2026-12-03">12月3日</time><span>カフェに二人席が登場</span></a>
+<a href="#entry-2026-12-02" aria-label="Bluff Park に芝生を追加"><time datetime="2026-12-02">12月2日</time><span>Bluff Park に芝生を追加</span></a>
+<a href="#entry-2026-12-01" aria-label="クラブに明かりがともる"><time datetime="2026-12-01">12月1日</time><span>クラブに明かりがともる</span></a>
+<a href="#archive" class="arch-link">11月のアーカイブ<svg aria-hidden="true" class="i i-below" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></nav>
+<div class="prose">
+<section id="entries"><article id="entry-2026-12-17" class="portrait"><div><time datetime="2026-12-17">2026年12月17日</time><h2>どの屋台から寄ってみる？</h2>
 <p>レモンをひと切れ添えたレモネード、焼きたてのとうもろこし、それともふわふわのピンクのわたあめ？ 今日の映像では、Seabreeze Pier に並ぶ3つの屋台を巡ります。</p>
 <p>今回はカメラをカウンターのすぐそばまで寄せました。Citrus Moon のしま模様のストロー、Ember Kernel の焼きとうもろこしに並ぶ黄金色の粒、Cloud Drift に並ぶピンクと白のわたあめにも注目してみてください。</p></div>
-<figure><video preload="none" playsinline controls poster="/assets/pier/which-stall-first.webp" src="/assets/pier/which-stall-first.mp4" aria-label="開発中の映像 · どの屋台から寄ってみる？"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-16">2026年12月16日</time><h2>雨上がり</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica-tall.webp" src="/assets/pier/which-stall-first.mp4" aria-label="開発中の映像 · どの屋台から寄ってみる？"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-16"><time datetime="2026-12-16">2026年12月16日</time><h2>雨上がり</h2>
 <p>雨上がりの香港。電器修理店のシャッターは下りていますが、階段を過ぎると、まだ明かりのともる書店が見えてきます。緑の看板の下には新刊がずらり。</p>
 <p>Seabreeze Pier にある4軒の店に商品を並べました。Brine &amp; Bread にはポップコーン、Tidelark には畳んだシャツの山、Kite Arcade には凧、Surf Club にはしま模様のビーチタオル。4つの売り場に合わせて21枚の値札を付けました。</p>
 <p>昼間にオーシャンアベニューのアーチ窓の前を歩き、夕暮れにもう一度訪れました。室内の照明を少し落とすと、暖かな光の中に家具の形まで見えるようになりました。</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/after-rain.webp" src="/assets/pier/after-rain.mp4" aria-label="開発中の映像 · 雨上がり"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-15">2026年12月15日</time><h2>明かりをたどって</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/mong-kok.webp" src="/assets/pier/after-rain.mp4" aria-label="開発中の映像 · 雨上がり"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-15"><time datetime="2026-12-15">2026年12月15日</time><h2>明かりをたどって</h2>
 <p>初デートの待ち合わせは Heron &amp; Ember。店に向かう途中、二人はそれぞれ最初のひと言を練習していました。席に着いてみると、考えていたのはまったく同じひと言でした。</p>
 <p>今回の開発中の映像では、昼と夜の観覧車を撮り比べました。スポークに沿って光が広がったら、次はジェットコースターの最初の上り坂です。</p>
 <p>Bellwater では「海の心」の新しいエフェクトをテスト中です。光るクラゲがダイバーの周りをぐるりと泳ぎ、ピンクと青の光の尾を引きます。</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/follow-the-lights.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="開発中の映像 · 明かりをたどって"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-13">2026年12月13日</time><h2>サードストリートでウィンドウショッピング</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="開発中の映像 · 明かりをたどって"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-13"><time datetime="2026-12-13">2026年12月13日</time><h2>サードストリートでウィンドウショッピング</h2>
 <p>昼間のショーウィンドウには、通りの向かいの建物が映ります。夕方になって店内に明かりがともると、本や鉢植えがくっきりと見えてきます。</p>
 <p>Seabreeze Pier も歩き直しました。足元の板には、日差しで色が抜けたところがあります。</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/third.webp" src="/assets/pier/third.mp4" aria-label="開発中の映像 · サードストリートでウィンドウショッピング"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-12">2026年12月12日</time><h2>Bellwater の門の時計</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/third.mp4" aria-label="開発中の映像 · サードストリートでウィンドウショッピング"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-12"><time datetime="2026-12-12">2026年12月12日</time><h2>Bellwater の門の時計</h2>
 <p>夕暮れの Seabreeze Pier では、ガラス越しに回転木馬が見えるようになりました。海の中、Bellwater の入口の時計は11時21分で止まっています。</p>
 <p>切符売り場のガラスは塩で曇り、剥がれた塗装の下から銅がのぞきます。暗い門の奥に注目してください。数秒後、光る魚の群れが入口いっぱいに広がります。</p>
 <p>Wonder Island では水面すれすれにカメラを下げました。折れた枝の下に波紋が広がり、視線は濡れた葉を越えて霧の中へと上がります。</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/bellwater.webp" src="/assets/pier/bellwater.mp4" aria-label="開発中の映像 · Bellwater の門の時計"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-11">2026年12月11日</time><h2>海の上と下、二つのメリーゴーラウンド</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/bellwater.mp4" aria-label="開発中の映像 · Bellwater の門の時計"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-11"><time datetime="2026-12-11">2026年12月11日</time><h2>海の上と下、二つのメリーゴーラウンド</h2>
 <p>Seabreeze Pier を二度歩きました。昼はアーチ越しに海が見え、夕方には回転木馬のホールから板張りの道に明かりがこぼれます。</p>
 <p>海中の Bellwater では、Pearl Carousel の輝く屋根の下にタツノオトシゴが並びます。Finwake の最初の上り坂はその隣に設ける予定です。</p>
 <p>Wonder Island の雨と、香港の同じ通りの昼と夜も撮影しました。</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/pier.webp" src="/assets/pier/pier.mp4" aria-label="開発中の映像 · 海の上と下、二つのメリーゴーラウンド"></video><figcaption>開発中の映像</figcaption></figure></article>
-<article><time datetime="2026-12-03">2026年12月3日</time><h2>カフェに二人席が登場</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/pier.mp4" aria-label="開発中の映像 · 海の上と下、二つのメリーゴーラウンド"></video><figcaption>開発中の映像</figcaption></figure></article>
+<article id="entry-2026-12-03"><time datetime="2026-12-03">2026年12月3日</time><h2>カフェに二人席が登場</h2>
 <p>デートで向かい合って座れるテーブルをカフェに置きました。</p>
 </article>
-<article><time datetime="2026-12-02">2026年12月2日</time><h2>Bluff Park に芝生を追加</h2>
+<article id="entry-2026-12-02"><time datetime="2026-12-02">2026年12月2日</time><h2>Bluff Park に芝生を追加</h2>
 <p>ビーチを見下ろす Bluff Park の遊歩道に芝生を敷きました。</p>
 </article>
-<article><time datetime="2026-12-01">2026年12月1日</time><h2>クラブに明かりがともる</h2>
+<article id="entry-2026-12-01"><time datetime="2026-12-01">2026年12月1日</time><h2>クラブに明かりがともる</h2>
 <p>サンタモニカのダンスフロアに照明がつきました。</p>
 </article></section>
 <details id="archive"><summary>11月のアーカイブ · 48 <svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -241,8 +260,9 @@
 </article>
 <article data-topics="interactions systems"><time datetime="2026-11-03">2026年11月3日</time><h2>友達、家族、出会い</h2>
 <p>親しさには段階があり、恋人、配偶者、きょうだい、親子で家系図を作れます。在宅の友達を訪ね、パーティーや日替わり行事に参加し、出会いのアプリで趣味の合う人を探せます。恋愛機能は18歳以上限定です。</p>
-</article></div><p id="empty" hidden>このテーマの日誌はまだありません。</p></details></div></main>
-<footer class="wrap"><a class="brand" href="/ja/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a><a class="login" href="/ja/login/">ログイン</a></div>
-<div><a href="/ja/privacy/">プライバシーポリシー</a><a href="/ja/terms/">利用規約</a><a href="/ja/delete-account/">アカウント削除</a></div>
+</article></div><p id="empty" hidden>このテーマの日誌はまだありません。</p></details></div>
+</div></div></main>
+<footer class="wrap"><a class="brand" href="/ja/">LetsMeetVerse</a><div class="links"><a href="/ja/#places">エリア</a><a href="/ja/diary/" aria-current="page">開発日誌</a><a href="/ja/early-access/">早期アクセス</a><a href="/ja/login/">ログイン</a></div>
+<div class="links"><a href="/ja/privacy/">プライバシーポリシー</a><a href="/ja/terms/">利用規約</a><a href="/ja/delete-account/">アカウント削除</a></div>
 <small>© 2026 LetsMeetVerse</small></footer>
 </body></html>

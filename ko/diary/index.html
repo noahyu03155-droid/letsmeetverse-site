@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>개발 일지 · LetsMeetVerse</title>
 <meta name="description" content="만들고 있는 장소들의 이야기를 글과 짧은 영상으로 전해요.">
-<meta name="theme-color" content="#100f22">
+<meta name="theme-color" content="#121026">
 
 <link rel="canonical" href="https://letsmeetverse.com/ko/diary/">
 <link rel="alternate" hreflang="en" href="https://letsmeetverse.com/diary/">
@@ -23,76 +23,95 @@
 <meta property="og:url" content="https://letsmeetverse.com/ko/diary/">
 <meta property="og:title" content="개발 일지 · LetsMeetVerse">
 <meta property="og:description" content="만들고 있는 장소들의 이야기를 글과 짧은 영상으로 전해요.">
-<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta property="og:image:alt" content="해 질 무렵 회전목마 건물의 아치형 창문에서 새어 나오는 빛">
+<meta property="og:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta property="og:image:alt" content="산타모니카">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="개발 일지 · LetsMeetVerse">
 <meta name="twitter:description" content="만들고 있는 장소들의 이야기를 글과 짧은 영상으로 전해요.">
-<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta name="twitter:image:alt" content="해 질 무렵 회전목마 건물의 아치형 창문에서 새어 나오는 빛">
-<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="산타모니카">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="/assets/pier/coast.css?v=1217">
-
+<link rel="stylesheet" href="/night.css">
 <script type="application/json" id="words">{"lang":"ko"}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/diary/diary.js"></script>
 <script defer src="/hit.js"></script>
 </head>
-<body class="inside">
+<body class="inside" data-page="diary">
+<div class="flurry" aria-hidden="true"></div>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header><div class="wrap bar"><a class="brand" href="/ko/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="메뉴"><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a></nav>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="/ko/">LetsMeetVerse</a><nav aria-label="메뉴"><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a></nav>
 <div class="tools">
-<details id="language"><summary aria-label="언어 · 한국어"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>한국어</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="options"><a data-lang="en" href="/diary/" hreflang="en">영어</a>
-<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans">중국어 간체</a>
-<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant">중국어 번체</a>
-<a data-lang="es" href="/es/diary/" hreflang="es">스페인어</a>
-<a data-lang="ja" href="/ja/diary/" hreflang="ja">일본어</a>
-<a data-lang="ko" href="/ko/diary/" hreflang="ko" aria-current="true">한국어<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
-<a data-lang="ru" href="/ru/diary/" hreflang="ru">러시아어</a>
-<a data-lang="fr" href="/fr/diary/" hreflang="fr">프랑스어</a></div></details>
-<a class="login" href="/ko/login/">로그인</a><details id="menu"><summary aria-label="메뉴"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a><a class="login" href="/ko/login/">로그인</a></div></details>
+<details id="language"><summary aria-label="언어 · 한국어"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span class="full">한국어</span><span class="abbr">KO</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/diary/" hreflang="en" lang="en" title="영어">English</a>
+<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans" lang="zh-Hans" title="중국어 간체">简体中文</a>
+<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant" lang="zh-Hant" title="중국어 번체">繁體中文</a>
+<a data-lang="es" href="/es/diary/" hreflang="es" lang="es" title="스페인어">Español</a>
+<a data-lang="ja" href="/ja/diary/" hreflang="ja" lang="ja" title="일본어">日本語</a>
+<a data-lang="ko" href="/ko/diary/" hreflang="ko" lang="ko" title="한국어" aria-current="true">한국어<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="ru" href="/ru/diary/" hreflang="ru" lang="ru" title="러시아어">Русский</a>
+<a data-lang="fr" href="/fr/diary/" hreflang="fr" lang="fr" title="프랑스어">Français</a></div></details>
+<a class="login" href="/ko/login/">로그인</a><details id="menu"><summary aria-label="메뉴"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a><a href="/ko/login/">로그인</a></div></details>
 </div></div></header>
-<main id="main"><div class="prose diary"><h1>개발 일지</h1><p>만들고 있는 장소들의 이야기를 글과 짧은 영상으로 전해요.</p>
-<section id="entries"><article class="portrait"><div><time datetime="2026-12-17">2026년 12월 17일</time><h2>어느 가판대부터 들러 볼까요?</h2>
+<main id="main"><div class="diary">
+<div class="panorama folio"><figure class="scene" aria-hidden="true">
+<picture><source media="(max-width: 680px) and (orientation: portrait)" srcset="/assets/home/places/santa-monica-tall.webp">
+<img src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+</figure><div class="wrap"><h1>개발 일지</h1><p>만들고 있는 장소들의 이야기를 글과 짧은 영상으로 전해요.</p></div></div>
+<div class="journal">
+<nav class="contents" aria-label="개발 일지"><a href="#entry-2026-12-17" aria-label="어느 가판대부터 들러 볼까요?"><time datetime="2026-12-17">12월 17일</time><span>어느 가판대부터 들러 볼까요?</span></a>
+<a href="#entry-2026-12-16" aria-label="비가 그친 뒤"><time datetime="2026-12-16">12월 16일</time><span>비가 그친 뒤</span></a>
+<a href="#entry-2026-12-15" aria-label="불빛을 따라"><time datetime="2026-12-15">12월 15일</time><span>불빛을 따라</span></a>
+<a href="#entry-2026-12-13" aria-label="서드 스트리트의 쇼윈도"><time datetime="2026-12-13">12월 13일</time><span>서드 스트리트의 쇼윈도</span></a>
+<a href="#entry-2026-12-12" aria-label="Bellwater 입구의 시계"><time datetime="2026-12-12">12월 12일</time><span>Bellwater 입구의 시계</span></a>
+<a href="#entry-2026-12-11" aria-label="바다 위와 아래, 두 회전목마"><time datetime="2026-12-11">12월 11일</time><span>바다 위와 아래, 두 회전목마</span></a>
+<a href="#entry-2026-12-03" aria-label="카페에 생긴 두 사람의 자리"><time datetime="2026-12-03">12월 3일</time><span>카페에 생긴 두 사람의 자리</span></a>
+<a href="#entry-2026-12-02" aria-label="Bluff Park에 자란 잔디"><time datetime="2026-12-02">12월 2일</time><span>Bluff Park에 자란 잔디</span></a>
+<a href="#entry-2026-12-01" aria-label="클럽에 켜진 조명"><time datetime="2026-12-01">12월 1일</time><span>클럽에 켜진 조명</span></a>
+<a href="#archive" class="arch-link">11월 기록<svg aria-hidden="true" class="i i-below" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></nav>
+<div class="prose">
+<section id="entries"><article id="entry-2026-12-17" class="portrait"><div><time datetime="2026-12-17">2026년 12월 17일</time><h2>어느 가판대부터 들러 볼까요?</h2>
 <p>레몬 한 조각을 곁들인 레모네이드, 갓 구운 옥수수, 아니면 구름처럼 폭신한 분홍색 솜사탕? 오늘 영상에서는 Seabreeze Pier의 가판대 세 곳을 둘러봐요.</p>
 <p>이번에는 카메라를 매대 바로 앞까지 가져갔어요. Citrus Moon의 줄무늬 빨대와 Ember Kernel의 가지런히 줄지은 노란 옥수수알, Cloud Drift에 나란히 놓인 분홍색과 흰색 솜사탕을 눈여겨보세요.</p></div>
-<figure><video preload="none" playsinline controls poster="/assets/pier/which-stall-first.webp" src="/assets/pier/which-stall-first.mp4" aria-label="개발 중인 영상 · 어느 가판대부터 들러 볼까요?"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-16">2026년 12월 16일</time><h2>비가 그친 뒤</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica-tall.webp" src="/assets/pier/which-stall-first.mp4" aria-label="개발 중인 영상 · 어느 가판대부터 들러 볼까요?"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-16"><time datetime="2026-12-16">2026년 12월 16일</time><h2>비가 그친 뒤</h2>
 <p>홍콩에 내리던 비가 그쳤어요. 전파사는 셔터를 내렸지만 계단 입구를 지나면 아직 불이 켜진 서점이 보여요. 초록색 간판 아래에 새로 나온 책들이 줄지어 있어요.</p>
 <p>Seabreeze Pier 부두의 가게 네 곳에 상품을 채웠어요. Brine &amp; Bread에는 팝콘, Tidelark에는 차곡차곡 갠 셔츠, Kite Arcade에는 연, Surf Club에는 줄무늬 비치 타월을 놓았죠. 네 매장에 가격표도 총 21개 달았어요.</p>
 <p>낮에 오션 애비뉴의 아치형 창문을 따라 걷고 해 질 무렵에 다시 찾았어요. 실내 조명을 살짝 낮췄더니 따스한 불빛 너머로 가구까지 또렷하게 보여요.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/after-rain.webp" src="/assets/pier/after-rain.mp4" aria-label="개발 중인 영상 · 비가 그친 뒤"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-15">2026년 12월 15일</time><h2>불빛을 따라</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/mong-kok.webp" src="/assets/pier/after-rain.mp4" aria-label="개발 중인 영상 · 비가 그친 뒤"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-15"><time datetime="2026-12-15">2026년 12월 15일</time><h2>불빛을 따라</h2>
 <p>첫 데이트 장소인 Heron &amp; Ember로 향하며 두 사람은 저마다 첫마디를 연습했어요. 막상 마주 앉고 보니 둘이 준비한 말이 똑같았죠.</p>
 <p>이번 개발 영상에는 대관람차의 낮과 밤을 담았어요. 바퀴살을 따라 불이 켜지는 모습을 보고 나면 첫 오르막을 오르는 롤러코스터를 따라가 보세요.</p>
 <p>Bellwater에서는 ‘바다의 심장’에 쓸 새 효과를 시험하고 있어요. 빛나는 해파리들이 잠수부 주위를 빙글빙글 돌며 분홍빛과 푸른빛의 잔상을 남겨요.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/follow-the-lights.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="개발 중인 영상 · 불빛을 따라"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-13">2026년 12월 13일</time><h2>서드 스트리트의 쇼윈도</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="개발 중인 영상 · 불빛을 따라"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-13"><time datetime="2026-12-13">2026년 12월 13일</time><h2>서드 스트리트의 쇼윈도</h2>
 <p>낮에는 서드 스트리트 쇼윈도에 맞은편 건물이 비쳐요. 저녁이 되어 매장에 불이 들어오면 안에 있는 책과 화분이 또렷하게 보여요.</p>
 <p>Seabreeze Pier도 다시 걸었어요. 발밑을 보면 햇볕에 하얗게 바랜 나무판자가 눈에 띄어요.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/third.webp" src="/assets/pier/third.mp4" aria-label="개발 중인 영상 · 서드 스트리트의 쇼윈도"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-12">2026년 12월 12일</time><h2>Bellwater 입구의 시계</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/third.mp4" aria-label="개발 중인 영상 · 서드 스트리트의 쇼윈도"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-12"><time datetime="2026-12-12">2026년 12월 12일</time><h2>Bellwater 입구의 시계</h2>
 <p>해 질 무렵 Seabreeze Pier의 유리창 너머로 회전목마가 보여요. 물속 Bellwater 입구의 시계는 11시 21분에 멈췄어요.</p>
 <p>매표소 유리에는 소금기가 끼고 벗겨진 페인트 사이로 구릿빛이 드러나요. 어두운 입구를 지켜보세요. 잠시 뒤 빛나는 물고기 떼가 가득 채워요.</p>
 <p>Wonder Island에서는 카메라를 수면 가까이 내렸어요. 부러진 가지 아래 빗방울이 동그란 물결을 만들고, 시선은 젖은 잎 너머 안갯속으로 올라가요.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/bellwater.webp" src="/assets/pier/bellwater.mp4" aria-label="개발 중인 영상 · Bellwater 입구의 시계"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-11">2026년 12월 11일</time><h2>바다 위와 아래, 두 회전목마</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/bellwater.mp4" aria-label="개발 중인 영상 · Bellwater 입구의 시계"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-11"><time datetime="2026-12-11">2026년 12월 11일</time><h2>바다 위와 아래, 두 회전목마</h2>
 <p>Seabreeze Pier를 두 번 걸었어요. 낮에는 아치 너머로 바다가 보이고 저녁에는 회전목마 건물에서 빛이 새어 나와 나무 바닥을 비춰요.</p>
 <p>물속 Bellwater의 Pearl Carousel에는 빛나는 지붕 아래 해마들이 있어요. Finwake의 첫 오르막은 바로 옆에 들어설 예정이에요.</p>
 <p>Wonder Island에 내리는 비와 홍콩의 같은 거리를 낮과 밤에 촬영했어요.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/pier.webp" src="/assets/pier/pier.mp4" aria-label="개발 중인 영상 · 바다 위와 아래, 두 회전목마"></video><figcaption>개발 중인 영상</figcaption></figure></article>
-<article><time datetime="2026-12-03">2026년 12월 3일</time><h2>카페에 생긴 두 사람의 자리</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/pier.mp4" aria-label="개발 중인 영상 · 바다 위와 아래, 두 회전목마"></video><figcaption>개발 중인 영상</figcaption></figure></article>
+<article id="entry-2026-12-03"><time datetime="2026-12-03">2026년 12월 3일</time><h2>카페에 생긴 두 사람의 자리</h2>
 <p>카페에 둘이 앉아 데이트를 즐길 수 있는 테이블을 놓았어요.</p>
 </article>
-<article><time datetime="2026-12-02">2026년 12월 2일</time><h2>Bluff Park에 자란 잔디</h2>
+<article id="entry-2026-12-02"><time datetime="2026-12-02">2026년 12월 2일</time><h2>Bluff Park에 자란 잔디</h2>
 <p>해변이 내려다보이는 Bluff Park 산책로 옆에 잔디를 심었어요.</p>
 </article>
-<article><time datetime="2026-12-01">2026년 12월 1일</time><h2>클럽에 켜진 조명</h2>
+<article id="entry-2026-12-01"><time datetime="2026-12-01">2026년 12월 1일</time><h2>클럽에 켜진 조명</h2>
 <p>산타모니카 댄스 플로어 위로 조명이 켜졌어요.</p>
 </article></section>
 <details id="archive"><summary>11월 기록 · 48 <svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -241,8 +260,9 @@
 </article>
 <article data-topics="interactions systems"><time datetime="2026-11-03">2026년 11월 3일</time><h2>친구, 가족과 만남</h2>
 <p>우정이 단계별로 깊어지고 연인, 배우자, 형제자매, 부모와 자녀로 가계도를 만들 수 있어요. 친구가 집에 있으면 놀러 가고 파티와 매일 열리는 도시 행사에도 참여해요. 관심사가 맞는 사람을 만나는 앱의 연애 기능은 만 18세 이상만 쓸 수 있어요.</p>
-</article></div><p id="empty" hidden>이 주제의 글이 아직 없어요.</p></details></div></main>
-<footer class="wrap"><a class="brand" href="/ko/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a><a class="login" href="/ko/login/">로그인</a></div>
-<div><a href="/ko/privacy/">개인정보 처리방침</a><a href="/ko/terms/">이용약관</a><a href="/ko/delete-account/">계정 삭제</a></div>
+</article></div><p id="empty" hidden>이 주제의 글이 아직 없어요.</p></details></div>
+</div></div></main>
+<footer class="wrap"><a class="brand" href="/ko/">LetsMeetVerse</a><div class="links"><a href="/ko/#places">장소</a><a href="/ko/diary/" aria-current="page">개발 일지</a><a href="/ko/early-access/">얼리 액세스</a><a href="/ko/login/">로그인</a></div>
+<div class="links"><a href="/ko/privacy/">개인정보 처리방침</a><a href="/ko/terms/">이용약관</a><a href="/ko/delete-account/">계정 삭제</a></div>
 <small>© 2026 LetsMeetVerse</small></footer>
 </body></html>

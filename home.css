@@ -196,3 +196,78 @@ html:not(.js) .hero .who,.flat .hero .who,html:not(.js) .pin,.flat .pin{display:
 html:not(.js) .bar{position:absolute}
 html:not(.js) .what .sr,.flat .what .sr{position:static;width:auto;height:auto;clip-path:none;margin-bottom:.12em;font:italic 800 clamp(62px,11vw,170px)/.9 var(--voice);letter-spacing:-.018em}
 html:not(.js) .world .back,.flat .world .back{background:radial-gradient(120vw 90vh at 50% 142%,#0d0b1c 0 60%,#3a2a4e 60.4%,#1c1736 68%,transparent 84%)}
+
+/* New locales. The place names live inside cropped, image-sized layers.
+   Keep their measure relative to the viewport, even when a word contains NBSP. */
+@font-face{font-family:"LMV JP";src:url(fonts/jp.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"LMV KR";src:url(fonts/kr.woff2) format("woff2");font-weight:100 900;font-display:swap}
+html[lang=ja]{--local:"LMV JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-break:strict}
+html[lang=ko]{--local:"LMV KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+html:is([lang=ja],[lang=ko]){--voice:"Barlow Condensed",var(--local);--read:"Barlow",var(--local)}
+html[lang=ru]{--voice:"Barlow Condensed","Arial Narrow","Roboto Condensed",Arial,sans-serif}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .name{word-spacing:normal;white-space:nowrap;line-height:1}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .bar .go{white-space:nowrap}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .join{grid-template-columns:minmax(0,1fr)}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .in{min-width:0}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) :is(.in h2,.rise){text-wrap:balance}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .in h2{margin-inline:max(-17vw,calc(50% - 46vw))}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .note a{white-space:normal}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .news input{flex:none}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .langs{max-height:calc(100svh - 82px - var(--top));overflow-y:auto}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .sm .name{text-shadow:0 .015em .16em #25144350}
+html[lang=ja] .name{font-size:min(14.4vw,calc(var(--w)*.137))}
+html[lang=ja] .mk .name{font-size:min(17.3vw,calc(var(--w)*.162))}
+html[lang=ko] .name{font-size:min(17.8vw,calc(var(--w)*.17))}
+html[lang=ko] .mk .name{font-size:min(33vw,calc(var(--w)*.236));top:11%}
+html[lang=ru] .name{font-size:min(12.4vw,calc(var(--w)*.12))}
+html[lang=ru] .mk .name{font-size:min(20vw,calc(var(--w)*.18))}
+html:is([lang=ja],[lang=ko],[lang=ru]) .say h1{font-size:clamp(34px,min(5vw,8.5vh),90px);line-height:1.1}
+html:is([lang=ja],[lang=ko],[lang=ru]) .rise{font-size:min(8.5vw,20vh);line-height:1.1}
+html:is([lang=ja],[lang=ko],[lang=ru]) .in h2{font-size:clamp(42px,min(7.5vw,14vh),124px);line-height:1.1}
+html:is([lang=ja],[lang=ko],[lang=ru]) .last{font-size:clamp(25px,3.4vw,56px);line-height:1.25}
+html:is([lang=ja],[lang=ko],[lang=ru]) :is(.line,.first,.under,.new){font-size:clamp(19px,2vw,34px);line-height:1.32}
+html:is([lang=ja],[lang=ko]) :is(.line,.first,.under,.new){font-family:var(--read)}
+html[lang=ru] .in h2{font-size:clamp(32px,min(6.7vw,13vh),104px)}
+@media (max-aspect-ratio:85/100){
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .line{max-width:18em;right:var(--side)}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .first{bottom:calc(clamp(28px,5vh,56px) + 4.15em)}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .rise{font-size:min(15vw,10vh)}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .in h2{margin-inline:max(-10vw,calc(50% - 46vw));font-size:min(16vw,10vh)}
+  html:is([lang=es],[lang=fr]) .name{font-size:min(20vw,13vh)}
+  /* Frame the title between the signs in the portrait foreground. */
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .mk .name{top:7.5%;font-size:min(18vw,9.4vh)}
+  html[lang=ja] .mk .name{font-size:min(12.2vw,6.2vh)}
+  html:is([lang=ja],[lang=ko]) .say h1{font-size:min(13vw,7.4vh)}
+  html:is([lang=ja],[lang=ko]) .in h2{font-size:min(13vw,9vh)}
+  html[lang=ja] .rise{font-size:min(13vw,9vh)}
+  html[lang=ko] .mk .name{font-size:min(30vw,16vh)}
+  html[lang=ru] .say h1{font-size:min(9.3vw,6.2vh)}
+  html[lang=ru] .sm .name{left:50%;right:auto;width:90vw;transform:translateX(-50%);font-size:min(20vw,12vh);white-space:normal;line-height:.98}
+  html[lang=ru] .rise{font-size:min(12.4vw,8.2vh)}
+  html[lang=ru] .in h2{font-size:min(10.8vw,7.2vh)}
+}
+@media (max-width:540px){
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) :is(.bar .in-bar,.lang .long){display:none}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .lang .short{display:inline}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) :is(.bar,.bar nav){gap:12px}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .bar .go{padding-inline:12px;font-size:18px}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .row button{font-size:20px;padding-inline:15px}
+  html[lang=ru] .bar .go{font-size:16px}
+  html[lang=ru] .row{display:grid;grid-template-columns:minmax(0,1fr)}
+  html[lang=ru] .row button{padding-block:15px}
+}
+@media (max-width:360px){
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .mark{font-size:22px}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .bar .go{padding-inline:9px}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .lang .langs{right:auto;left:50%;transform:translateX(-50%)}
+}
+@media (min-aspect-ratio:85/100) and (max-width:660px){
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .line{max-width:52vw;font-size:18px}
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .first{max-width:30vw;font-size:18px}
+}
+/* The no-WebGL fallback stacks both city panels. Keep the label on the first. */
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .hero{grid-template-columns:minmax(0,1fr)}
+html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .what .sr{font-size:min(11vw,116px);line-height:1.12;text-wrap:balance}
+@media (max-aspect-ratio:85/100){
+  html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .first{top:auto;bottom:calc(100vh + clamp(28px,5vh,56px) + 4.15em)}
+}

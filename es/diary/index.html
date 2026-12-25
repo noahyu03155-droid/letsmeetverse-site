@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Diario de desarrollo · LetsMeetVerse</title>
 <meta name="description" content="Notas y vídeos breves sobre los lugares que estamos creando.">
-<meta name="theme-color" content="#100f22">
+<meta name="theme-color" content="#121026">
 
 <link rel="canonical" href="https://letsmeetverse.com/es/diary/">
 <link rel="alternate" hreflang="en" href="https://letsmeetverse.com/diary/">
@@ -23,76 +23,95 @@
 <meta property="og:url" content="https://letsmeetverse.com/es/diary/">
 <meta property="og:title" content="Diario de desarrollo · LetsMeetVerse">
 <meta property="og:description" content="Notas y vídeos breves sobre los lugares que estamos creando.">
-<meta property="og:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta property="og:image:alt" content="La luz atraviesa los ventanales del carrusel al anochecer">
+<meta property="og:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta property="og:image:alt" content="Santa Mónica">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Diario de desarrollo · LetsMeetVerse">
 <meta name="twitter:description" content="Notas y vídeos breves sobre los lugares que estamos creando.">
-<meta name="twitter:image" content="https://letsmeetverse.com/assets/pier/share.jpg">
-<meta name="twitter:image:alt" content="La luz atraviesa los ventanales del carrusel al anochecer">
-<link rel="icon" href="/assets/pier/heart.svg" type="image/svg+xml">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="Santa Mónica">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="/assets/pier/coast.css?v=1217">
-
+<link rel="stylesheet" href="/night.css">
 <script type="application/json" id="words">{"lang":"es"}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/diary/diary.js"></script>
 <script defer src="/hit.js"></script>
 </head>
-<body class="inside">
+<body class="inside" data-page="diary">
+<div class="flurry" aria-hidden="true"></div>
 <a class="skip" href="#main">Ir al contenido</a>
-<header><div class="wrap bar"><a class="brand" href="/es/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><nav aria-label="Menú"><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a></nav>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="/es/">LetsMeetVerse</a><nav aria-label="Menú"><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a></nav>
 <div class="tools">
-<details id="language"><summary aria-label="Idioma · Español"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span>Español</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
-<div class="options"><a data-lang="en" href="/diary/" hreflang="en">Inglés</a>
-<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans">Chino simplificado</a>
-<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant">Chino tradicional</a>
-<a data-lang="es" href="/es/diary/" hreflang="es" aria-current="true">Español<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
-<a data-lang="ja" href="/ja/diary/" hreflang="ja">Japonés</a>
-<a data-lang="ko" href="/ko/diary/" hreflang="ko">Coreano</a>
-<a data-lang="ru" href="/ru/diary/" hreflang="ru">Ruso</a>
-<a data-lang="fr" href="/fr/diary/" hreflang="fr">Francés</a></div></details>
-<a class="login" href="/es/login/">Iniciar sesión</a><details id="menu"><summary aria-label="Menú"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a><a class="login" href="/es/login/">Iniciar sesión</a></div></details>
+<details id="language"><summary aria-label="Idioma · Español"><svg aria-hidden="true" class="i i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span class="full">Español</span><span class="abbr">ES</span><svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+<div class="options"><a data-lang="en" href="/diary/" hreflang="en" lang="en" title="Inglés">English</a>
+<a data-lang="zh-Hans" href="/zh-Hans/diary/" hreflang="zh-Hans" lang="zh-Hans" title="Chino simplificado">简体中文</a>
+<a data-lang="zh-Hant" href="/zh-Hant/diary/" hreflang="zh-Hant" lang="zh-Hant" title="Chino tradicional">繁體中文</a>
+<a data-lang="es" href="/es/diary/" hreflang="es" lang="es" title="Español" aria-current="true">Español<svg aria-hidden="true" class="i i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a>
+<a data-lang="ja" href="/ja/diary/" hreflang="ja" lang="ja" title="Japonés">日本語</a>
+<a data-lang="ko" href="/ko/diary/" hreflang="ko" lang="ko" title="Coreano">한국어</a>
+<a data-lang="ru" href="/ru/diary/" hreflang="ru" lang="ru" title="Ruso">Русский</a>
+<a data-lang="fr" href="/fr/diary/" hreflang="fr" lang="fr" title="Francés">Français</a></div></details>
+<a class="login" href="/es/login/">Iniciar sesión</a><details id="menu"><summary aria-label="Menú"><svg aria-hidden="true" class="i i-hamburger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></summary><div class="options"><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a><a href="/es/login/">Iniciar sesión</a></div></details>
 </div></div></header>
-<main id="main"><div class="prose diary"><h1>Diario de desarrollo</h1><p>Notas y vídeos breves sobre los lugares que estamos creando.</p>
-<section id="entries"><article class="portrait"><div><time datetime="2026-12-17">17 de diciembre de 2026</time><h2>¿Qué puesto visitas primero?</h2>
+<main id="main"><div class="diary">
+<div class="panorama folio"><figure class="scene" aria-hidden="true">
+<picture><source media="(max-width: 680px) and (orientation: portrait)" srcset="/assets/home/places/santa-monica-tall.webp">
+<img src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+</figure><div class="wrap"><h1>Diario de desarrollo</h1><p>Notas y vídeos breves sobre los lugares que estamos creando.</p></div></div>
+<div class="journal">
+<nav class="contents" aria-label="Diario de desarrollo"><a href="#entry-2026-12-17" aria-label="¿Qué puesto visitas primero?"><time datetime="2026-12-17">17 dic</time><span>¿Qué puesto visitas primero?</span></a>
+<a href="#entry-2026-12-16" aria-label="Después de la lluvia"><time datetime="2026-12-16">16 dic</time><span>Después de la lluvia</span></a>
+<a href="#entry-2026-12-15" aria-label="Sigue las luces"><time datetime="2026-12-15">15 dic</time><span>Sigue las luces</span></a>
+<a href="#entry-2026-12-13" aria-label="De escaparates por Third Street"><time datetime="2026-12-13">13 dic</time><span>De escaparates por Third Street</span></a>
+<a href="#entry-2026-12-12" aria-label="El reloj de la entrada de Bellwater"><time datetime="2026-12-12">12 dic</time><span>El reloj de la entrada de Bellwater</span></a>
+<a href="#entry-2026-12-11" aria-label="Dos carruseles a ambos lados del mar"><time datetime="2026-12-11">11 dic</time><span>Dos carruseles a ambos lados del mar</span></a>
+<a href="#entry-2026-12-03" aria-label="Mesas para dos en el café"><time datetime="2026-12-03">3 dic</time><span>Mesas para dos en el café</span></a>
+<a href="#entry-2026-12-02" aria-label="Césped en Bluff Park"><time datetime="2026-12-02">2 dic</time><span>Césped en Bluff Park</span></a>
+<a href="#entry-2026-12-01" aria-label="Se encienden las luces del club"><time datetime="2026-12-01">1 dic</time><span>Se encienden las luces del club</span></a>
+<a href="#archive" class="arch-link">Archivo de noviembre<svg aria-hidden="true" class="i i-below" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></nav>
+<div class="prose">
+<section id="entries"><article id="entry-2026-12-17" class="portrait"><div><time datetime="2026-12-17">17 de diciembre de 2026</time><h2>¿Qué puesto visitas primero?</h2>
 <p>¿Limonada con una rodaja de limón, una mazorca recién asada o una nube de algodón de azúcar rosa? En el corto de hoy recorremos tres puestos de Seabreeze Pier.</p>
 <p>Acercamos la cámara a los mostradores. Fíjate en las pajitas de rayas de Citrus Moon, las hileras de granos dorados en las mazorcas de Ember Kernel y los copos de azúcar rosas y blancos de Cloud Drift.</p></div>
-<figure><video preload="none" playsinline controls poster="/assets/pier/which-stall-first.webp" src="/assets/pier/which-stall-first.mp4" aria-label="Avance en desarrollo · ¿Qué puesto visitas primero?"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-16">16 de diciembre de 2026</time><h2>Después de la lluvia</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica-tall.webp" src="/assets/pier/which-stall-first.mp4" aria-label="Avance en desarrollo · ¿Qué puesto visitas primero?"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-16"><time datetime="2026-12-16">16 de diciembre de 2026</time><h2>Después de la lluvia</h2>
 <p>Ha dejado de llover en Hong Kong. El taller de reparaciones ya ha bajado la persiana, pero al otro lado de la escalera la librería sigue iluminada. Busca las novedades bajo el letrero verde.</p>
 <p>Ya hemos llenado las estanterías de cuatro tiendas de Seabreeze Pier. Hay palomitas en Brine &amp; Bread, camisetas dobladas en Tidelark, cometas en Kite Arcade y toallas de rayas en Surf Club. Colocamos 21 etiquetas de precio entre los cuatro mostradores.</p>
 <p>Paseamos de día junto a los ventanales en arco de Ocean Avenue y volvimos al anochecer. Bajamos un poco la intensidad de las luces para que se distingan los muebles tras el cristal sin perder la calidez.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/after-rain.webp" src="/assets/pier/after-rain.mp4" aria-label="Avance en desarrollo · Después de la lluvia"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-15">15 de diciembre de 2026</time><h2>Sigue las luces</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/mong-kok.webp" src="/assets/pier/after-rain.mp4" aria-label="Avance en desarrollo · Después de la lluvia"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-15"><time datetime="2026-12-15">15 de diciembre de 2026</time><h2>Sigue las luces</h2>
 <p>De camino a su primera cita en Heron &amp; Ember, cada uno ensayó cómo romper el hielo. Al sentarse a la mesa, descubrieron que habían elegido la misma frase.</p>
 <p>Para este avance del juego en desarrollo, filmamos la noria de día y de noche. Fíjate en cómo se iluminan los radios y sigue al tren de la montaña rusa en la primera subida.</p>
 <p>En Bellwater estamos probando un nuevo efecto para el Corazón del Océano. Un grupo de medusas luminosas gira alrededor de la buceadora y deja estelas rosas y azules.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/follow-the-lights.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="Avance en desarrollo · Sigue las luces"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-13">13 de diciembre de 2026</time><h2>De escaparates por Third Street</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/follow-the-lights.mp4" aria-label="Avance en desarrollo · Sigue las luces"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-13"><time datetime="2026-12-13">13 de diciembre de 2026</time><h2>De escaparates por Third Street</h2>
 <p>Por la tarde, los escaparates de Third Street reflejan las fachadas de enfrente. Al anochecer se encienden las lámparas y se distinguen los libros y las plantas del interior.</p>
 <p>También volvimos a recorrer Seabreeze Pier. Fíjate en las tablas que el sol ha ido aclarando.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/third.webp" src="/assets/pier/third.mp4" aria-label="Avance en desarrollo · De escaparates por Third Street"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-12">12 de diciembre de 2026</time><h2>El reloj de la entrada de Bellwater</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/third.mp4" aria-label="Avance en desarrollo · De escaparates por Third Street"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-12"><time datetime="2026-12-12">12 de diciembre de 2026</time><h2>El reloj de la entrada de Bellwater</h2>
 <p>Al anochecer ya se ven los caballos del carrusel tras las ventanas de Seabreeze Pier. Bajo el mar, el reloj de la entrada de Bellwater se ha parado a las 11:21.</p>
 <p>La sal empaña los cristales de la taquilla y el cobre asoma bajo la pintura. Mira el hueco oscuro de la entrada. En unos segundos se llena de peces luminosos.</p>
 <p>En Wonder Island bajamos la cámara a ras del agua. La lluvia dibuja círculos bajo una rama rota antes de que la vista se eleve entre las hojas mojadas y la niebla.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/bellwater.webp" src="/assets/pier/bellwater.mp4" aria-label="Avance en desarrollo · El reloj de la entrada de Bellwater"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-11">11 de diciembre de 2026</time><h2>Dos carruseles a ambos lados del mar</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/bellwater.mp4" aria-label="Avance en desarrollo · El reloj de la entrada de Bellwater"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-11"><time datetime="2026-12-11">11 de diciembre de 2026</time><h2>Dos carruseles a ambos lados del mar</h2>
 <p>Recorrimos Seabreeze Pier dos veces. De día se ve el mar bajo el arco. Al atardecer, el carrusel ilumina las tablas del muelle.</p>
 <p>Bajo el agua, los caballitos de mar de Pearl Carousel en Bellwater giran bajo una cubierta luminosa. El primer ascenso de Finwake está previsto justo al lado.</p>
 <p>También grabamos la lluvia en Wonder Island y una calle de Hong Kong de día y de noche.</p>
-<figure><video preload="none" playsinline controls poster="/assets/pier/pier.webp" src="/assets/pier/pier.mp4" aria-label="Avance en desarrollo · Dos carruseles a ambos lados del mar"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
-<article><time datetime="2026-12-03">3 de diciembre de 2026</time><h2>Mesas para dos en el café</h2>
+<figure><video preload="none" playsinline controls poster="/assets/home/places/santa-monica.webp" src="/assets/pier/pier.mp4" aria-label="Avance en desarrollo · Dos carruseles a ambos lados del mar"></video><figcaption>Avance en desarrollo</figcaption></figure></article>
+<article id="entry-2026-12-03"><time datetime="2026-12-03">3 de diciembre de 2026</time><h2>Mesas para dos en el café</h2>
 <p>Ya hay mesas para dos donde sentarse a charlar durante una cita.</p>
 </article>
-<article><time datetime="2026-12-02">2 de diciembre de 2026</time><h2>Césped en Bluff Park</h2>
+<article id="entry-2026-12-02"><time datetime="2026-12-02">2 de diciembre de 2026</time><h2>Césped en Bluff Park</h2>
 <p>Hemos añadido césped al paseo de Bluff Park que domina la playa.</p>
 </article>
-<article><time datetime="2026-12-01">1 de diciembre de 2026</time><h2>Se encienden las luces del club</h2>
+<article id="entry-2026-12-01"><time datetime="2026-12-01">1 de diciembre de 2026</time><h2>Se encienden las luces del club</h2>
 <p>La pista de baile de Santa Mónica ya está iluminada.</p>
 </article></section>
 <details id="archive"><summary>Archivo de noviembre · 48 <svg aria-hidden="true" class="i i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -241,8 +260,9 @@
 </article>
 <article data-topics="interactions systems"><time datetime="2026-11-03">3 de noviembre de 2026</time><h2>Amistad, familia y citas</h2>
 <p>Las amistades avanzan por niveles. Tu árbol familiar admite parejas, cónyuges, hermanos, padres e hijos. Puedes visitar a tus amigos si están en casa, organizar fiestas, sumarte a eventos diarios y buscar afinidades en la aplicación de citas. El romance es para mayores de edad a partir de los 18 años.</p>
-</article></div><p id="empty" hidden>Aún no hay entradas de este tema.</p></details></div></main>
-<footer class="wrap"><a class="brand" href="/es/"><img width="38" height="33" src="/assets/pier/heart.svg" alt=""><b>LetsMeet<span>Verse</span></b></a><div><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a><a class="login" href="/es/login/">Iniciar sesión</a></div>
-<div><a href="/es/privacy/">Política de privacidad</a><a href="/es/terms/">Condiciones de uso</a><a href="/es/delete-account/">Eliminar la cuenta</a></div>
+</article></div><p id="empty" hidden>Aún no hay entradas de este tema.</p></details></div>
+</div></div></main>
+<footer class="wrap"><a class="brand" href="/es/">LetsMeetVerse</a><div class="links"><a href="/es/#places">Lugares</a><a href="/es/diary/" aria-current="page">Diario de desarrollo</a><a href="/es/early-access/">Acceso anticipado</a><a href="/es/login/">Iniciar sesión</a></div>
+<div class="links"><a href="/es/privacy/">Política de privacidad</a><a href="/es/terms/">Condiciones de uso</a><a href="/es/delete-account/">Eliminar la cuenta</a></div>
 <small>© 2026 LetsMeetVerse</small></footer>
 </body></html>

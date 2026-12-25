@@ -1,4 +1,4 @@
-/* LetsMeetVerse, front page (/, /zh-Hans/, /zh-Hant/). No library: plain WebGL2 and one file of dots (/assets/home/dots.bin). */
+/* LetsMeetVerse, front page. No library: plain WebGL2 and one file of dots (/assets/home/dots.bin). */
 (() => {
 'use strict';
 
@@ -40,6 +40,96 @@ const WORDS = {
     smAlt: '日落时的圣莫尼卡码头，从积雪的沙滩看过去，有摩天轮、过山车和一间蓝色的救生员小屋。', mkAlt: '下雪的傍晚，旺角西洋菜南街，路上有小巴和红色出租车，两旁都是店铺招牌。', world: '更多城市，陆续登场', worldLine: '圣莫尼卡和旺角，是最先亮起的两盏灯。', join: '12/31 见', joinLine: '跟我们一起跨年。', mail: '你的邮箱', news: '开发日志也发给我',
     note: '我们会先邀请一小批人进来。邀请会通过邮件分批发出，所以你的有可能在跨年之后才到。', privacyMore: '我们怎样使用你的邮箱', invite: '使用邀请码', sending: '正在预约', done: '预约好了。邀请准备好，我们就写信给你。', already: '你之前已经预约过了。邀请准备好，我们就写信给你。', bad: '这个邮箱好像不对，检查一下再试一次。', wait: '试太多次了，过几分钟再试。',
     net: '连不上服务器，检查一下网络再试一次。', preview: '这是预览，没有发出任何资料。在正式的页面上，你现在就预约好了。', last: '把世界拉近一点，做出全世界最大的社交游戏', diary: '开发日志', early: '抢先体验', privacy: '隐私政策', terms: '服务条款', remove: '删除账号'
+  },
+  es: {
+    title: 'LetsMeetVerse · El mundo, más cerca', about: 'Un simulador de vida social para PC. Conoce a gente de verdad en lugares reales. Empezamos en Santa Monica y Mong Kok el 31 de diciembre de 2026.', noscript: 'Para apuntarte, activa JavaScript y vuelve a cargar la página.',
+    skip: 'Saltar al contenido', login: 'Entrar', signup: 'Apuntarme', navLabel: 'Cuenta', footLabel: 'Más información', loading: 'Cargando', language: 'Idioma',
+    cityA: 'Mong\u00a0Kok', cityB: 'Santa\u00a0Monica', km: 'km', m: 'm',
+    h1: 'El mundo, más cerca.', lead: 'Un simulador de vida social para PC.', opens: 'Abrimos el 31\u00a0de\u00a0diciembre de 2026.', pull: 'Desplázate para acercarlos',
+    meetA: '¿Nos', meetB: 'vemos?', meetFull: '¿Nos vemos?', what: 'Conoce a gente de verdad en lugares reales. Cuando empieza a nevar, todos vemos caer los primeros copos a la vez.',
+    farAlt: 'Dos siluetas de luz, una en Mong Kok y otra en Santa Monica. Entre ellas, el planeta Tierra y 11.654 kilómetros de distancia.',
+    places: 'Empezamos en dos lugares.', smLine: 'Atardece en el muelle. Gira la noria y la nieve cubre la playa.', mkLine: 'La calle Sai Yeung Choi South de noche, con la misma anchura que en la realidad.',
+    smAlt: 'El muelle de Santa Monica al atardecer, visto desde la playa nevada. Se ven la noria, la montaña rusa y una caseta azul de socorristas.',
+    mkAlt: 'Noche de nieve en la calle Sai Yeung Choi South, en Mong Kok. Pasan minibuses y un taxi rojo entre los letreros de las tiendas.',
+    world: 'Y pronto, más ciudades.', worldLine: 'Las primeras luces se encienden en Santa\u00a0Monica y Mong\u00a0Kok.',
+    join: 'Nos vemos el 31/12.', joinLine: 'Celebra la Nochevieja con nosotros.', mail: 'Tu correo electrónico', news: 'Quiero recibir también el diario de desarrollo',
+    note: 'Al principio solo podrá entrar un grupo reducido, por invitación. Las enviaremos por correo electrónico en varias tandas, así que la tuya podría llegar unos días después de Nochevieja.', privacyMore: 'Cómo usamos tu correo', invite: 'Usar un código de invitación',
+    sending: 'Guardando tu plaza…', done: '¡Ya estás en la lista! Te escribiremos en cuanto tengamos tu invitación.', already: 'Ya estabas en la lista. Te escribiremos en cuanto tengamos tu invitación.',
+    bad: 'Esa dirección de correo no parece válida. Revísala e inténtalo de nuevo.', wait: 'Demasiados intentos. Espera unos minutos y vuelve a intentarlo.', net: 'No hemos podido conectar con el servidor. Comprueba tu conexión y vuelve a intentarlo.',
+    preview: 'Estás en una vista previa. No se ha enviado nada. En la página oficial ya estarías en la lista.',
+    last: 'Acerquemos el mundo. Creemos el mayor juego social del planeta.', diary: 'Diario de desarrollo', early: 'Acceso anticipado', privacy: 'Privacidad', terms: 'Condiciones de uso', remove: 'Eliminar cuenta'
+  },
+  ja: {
+    title: 'LetsMeetVerse｜世界を、もっと近くに。', about: '実在する街で、世界の誰かと出会えるPC向けソーシャルライフシミュレーション。2026年12月31日、サンタモニカと香港の旺角（モンコック）から始まります。', noscript: '事前登録にはJavaScriptが必要です。有効にしてからページを再読み込みしてください。',
+    skip: '本文へ移動', login: 'ログイン', signup: '事前登録', navLabel: 'アカウント', footLabel: '関連リンク', loading: '読み込み中', language: '言語',
+    cityA: 'モンコック', cityB: 'サンタモニカ', km: 'km', m: 'm',
+    h1: '世界を、もっと近くに。', lead: 'PC向けソーシャルライフシミュレーション。', opens: '2026年12月31日オープン。', pull: 'スクロールで、ふたりの距離が縮まる',
+    meetA: 'ここで', meetB: '会おう。', meetFull: 'ここで会おう。', what: '実在する街で、世界の誰かと出会う。雪が降り始める瞬間も、みんなで一緒に。',
+    farAlt: '光の粒で描かれたふたり。ひとりは香港の旺角、もうひとりはサンタモニカにいて、地球を挟んで11,654キロ離れている。',
+    places: '最初の舞台は、この2か所。', smLine: '夕暮れの桟橋。観覧車が回り、砂浜には雪が積もる。', mkLine: '夜の西洋菜南街。道幅まで現地と同じ。',
+    smAlt: '雪の積もった砂浜から見た夕暮れのサンタモニカ・ピア。観覧車とジェットコースター、青いライフガードの監視小屋が見える。',
+    mkAlt: '雪が降る夕方の旺角・西洋菜南街。両側に店の看板が並び、ミニバスと赤いタクシーが走っている。',
+    world: '出会える街は、まだまだ増える。', worldLine: '最初に明かりがともるのは、サンタモニカとモンコック。',
+    join: '12月31日に会おう。', joinLine: '一緒に新年を迎えませんか。', mail: 'メールアドレス', news: '開発日誌もメールで受け取る',
+    note: 'はじめは少人数の招待制です。招待メールは何回かに分けてお送りします。お届けが年明けになることもあります。', privacyMore: 'メールアドレスの利用目的', invite: '招待コードを使う',
+    sending: '事前登録中…', done: '事前登録が完了しました。招待の準備ができたらメールでお知らせします。', already: 'このメールアドレスは登録済みです。招待の準備ができたらメールでお知らせします。',
+    bad: 'メールアドレスを確認して、もう一度入力してください。', wait: '試行回数が上限に達しました。数分待ってからもう一度お試しください。', net: 'サーバーに接続できませんでした。通信環境を確認して、もう一度お試しください。',
+    preview: 'プレビューのため、情報は送信されていません。公開ページではこれで事前登録が完了します。',
+    last: '世界を、もっと近くに。世界最大のソーシャルゲームを作ろう。', diary: '開発日誌', early: '早期アクセス', privacy: 'プライバシーポリシー', terms: '利用規約', remove: 'アカウント削除'
+  },
+  ko: {
+    title: 'LetsMeetVerse · 세상을 더 가까이', about: '실제로 있는 도시에서 전 세계 사람들을 만나는 PC용 소셜 라이프 시뮬레이션 게임. 2026년 12월 31일, 산타모니카와 홍콩 몽콕에서 시작합니다.', noscript: '사전 등록을 하려면 자바스크립트를 켜고 페이지를 새로고침해 주세요.',
+    skip: '본문으로 바로 가기', login: '로그인', signup: '사전 등록', navLabel: '계정', footLabel: '더 보기', loading: '불러오는 중', language: '언어',
+    cityA: '몽콕', cityB: '산타모니카', km: 'km', m: 'm',
+    h1: '세상을 더 가까이.', lead: 'PC용 소셜 라이프 시뮬레이션 게임.', opens: '2026년 12월 31일에 문을 열어요.', pull: '아래로 스크롤하면 두 사람이 가까워져요',
+    meetA: '우리', meetB: '만나요.', meetFull: '우리 만나요.', what: '실제로 있는 거리에서 세계 곳곳의 사람들을 만나요. 눈이 내리기 시작하는 그 순간도 다 함께 볼 수 있어요.',
+    farAlt: '빛의 점으로 그린 두 사람. 한 사람은 홍콩 몽콕에, 다른 한 사람은 산타모니카에 있어요. 지구를 사이에 둔 두 사람의 거리는 11,654km예요.',
+    places: '시작은 이 두 곳이에요.', smLine: '노을 지는 부두에 대관람차가 돌고, 모래사장엔 눈이 쌓여요.', mkLine: '밤이 내린 사이영초이 스트리트 사우스. 길 너비까지 실제와 같아요.',
+    smAlt: '눈 덮인 모래사장에서 바라본 해 질 무렵의 산타모니카 부두. 대관람차와 롤러코스터, 파란색 인명 구조대 초소가 보여요.',
+    mkAlt: '눈 내리는 저녁, 몽콕의 사이영초이 스트리트 사우스. 양쪽에 상점 간판이 늘어선 거리를 미니버스와 빨간 택시가 지나가요.',
+    world: '더 많은 도시가 열려요.', worldLine: '산타모니카와 몽콕에 가장 먼저 불이 켜져요.',
+    join: '12월 31일에 만나요.', joinLine: '우리 함께 새해를 맞이해요.', mail: '이메일 주소', news: '개발 일지도 이메일로 받기',
+    note: '처음에는 소수의 인원만 초대해요. 초대장은 이메일로 여러 차례에 나눠 보내 드려요. 새해가 밝은 뒤에 도착할 수도 있어요.', privacyMore: '이메일 주소 이용 안내', invite: '초대 코드 사용하기',
+    sending: '사전 등록 중…', done: '사전 등록이 완료됐어요. 초대장이 준비되면 이메일로 알려 드릴게요.', already: '이미 사전 등록을 마치셨어요. 초대장이 준비되면 이메일로 알려 드릴게요.',
+    bad: '이메일 주소가 올바르지 않아요. 확인 후 다시 입력해 주세요.', wait: '시도 횟수가 너무 많아요. 몇 분 뒤에 다시 시도해 주세요.', net: '서버에 연결할 수 없어요. 인터넷 연결을 확인하고 다시 시도해 주세요.',
+    preview: '미리 보기라서 입력한 정보는 전송되지 않았어요. 실제 페이지에서는 여기까지 하면 사전 등록이 완료돼요.',
+    last: '세상을 더 가까이. 세계에서 가장 큰 소셜 게임을 함께 만들어요.', diary: '개발 일지', early: '얼리 액세스', privacy: '개인정보 처리방침', terms: '이용약관', remove: '계정 삭제'
+  },
+  ru: {
+    title: 'LetsMeetVerse — мир становится ближе', about: 'Симулятор жизни на ПК, где можно знакомиться с людьми со всего мира на улицах реальных городов. Первыми 31 декабря 2026 года откроются Санта-Моника и Монгкок.', noscript: 'Чтобы записаться, включите JavaScript и обновите страницу.',
+    skip: 'К содержимому', login: 'Войти', signup: 'Записаться', navLabel: 'Аккаунт', footLabel: 'Подробнее', loading: 'Загрузка', language: 'Язык',
+    cityA: 'Монгкок', cityB: 'Санта-Моника', km: 'км', m: 'м',
+    h1: 'Мир становится ближе.', lead: 'Симулятор жизни и общения на ПК.', opens: 'Открытие 31\u00a0декабря 2026\u00a0года.', pull: 'Листайте вниз, чтобы они стали ближе',
+    meetA: 'Давайте', meetB: 'встретимся!', meetFull: 'Давайте встретимся!', what: 'Знакомьтесь с людьми со всего мира на улицах реальных городов. А когда пойдёт снег, все увидят первые снежинки одновременно.',
+    farAlt: 'Две фигуры из светящихся точек. Одна в Монгкоке, другая в Санта-Монике. Между ними земной шар и 11\u00a0654 километра.',
+    places: 'Начнём с двух мест.', smLine: 'Закат над пирсом. Вращается колесо обозрения, на пляже лежит снег.', mkLine: 'Вечер на улице Сай-Юнг-Чой-Саут. Даже ширина улицы такая же, как в жизни.',
+    smAlt: 'Вид с заснеженного пляжа на пирс Санта-Моники на закате. Видны колесо обозрения, американские горки и синяя спасательная вышка.',
+    mkAlt: 'Снежный вечер в Монгкоке. По улице Сай-Юнг-Чой-Саут едут микроавтобусы и красное такси. По обеим сторонам светятся вывески магазинов.',
+    world: 'Скоро и другие города.', worldLine: 'Первые огни зажигаются в Санта-Монике и Монгкоке.',
+    join: 'До встречи 31\u00a0декабря!', joinLine: 'Встречайте Новый год вместе с нами.', mail: 'Ваша электронная почта', news: 'Хочу также получать дневник разработчиков',
+    note: 'Сначала мы пригласим небольшую группу игроков. Приглашения разошлём по электронной почте в несколько этапов. Ваше письмо может прийти уже после Нового года.', privacyMore: 'Как мы используем адрес вашей почты', invite: 'Ввести код приглашения',
+    sending: 'Добавляем вас в список…', done: 'Вы в списке! Напишем вам, как только будет готово приглашение.', already: 'Вы уже в списке. Напишем вам, как только будет готово приглашение.',
+    bad: 'Похоже, в адресе почты ошибка. Проверьте его и попробуйте ещё раз.', wait: 'Слишком много попыток. Попробуйте ещё раз через несколько минут.', net: 'Не удалось связаться с сервером. Проверьте подключение к интернету и попробуйте ещё раз.',
+    preview: 'Это предварительный просмотр. Данные не отправлены. На сайте вы бы уже попали в список.',
+    last: 'Сделаем мир ближе. Создадим самую большую в мире игру для общения.', diary: 'Дневник разработчиков', early: 'Ранний доступ', privacy: 'Конфиденциальность', terms: 'Условия использования', remove: 'Удалить аккаунт'
+  },
+  fr: {
+    title: 'LetsMeetVerse · Le monde se rapproche', about: 'Un jeu de simulation de vie sociale sur PC. Faites de vraies rencontres dans des lieux qui existent. Rendez-vous à Santa Monica et à Mong Kok le 31 décembre 2026.', noscript: 'Pour vous inscrire, activez JavaScript puis rechargez la page.',
+    skip: 'Aller au contenu', login: 'Connexion', signup: 'S’inscrire', navLabel: 'Compte', footLabel: 'En savoir plus', loading: 'Chargement', language: 'Langue',
+    cityA: 'Mong\u00a0Kok', cityB: 'Santa\u00a0Monica', km: 'km', m: 'm',
+    h1: 'Le monde se rapproche.', lead: 'Un jeu de simulation de vie sociale sur PC.', opens: 'Ouverture le 31\u00a0décembre 2026.', pull: 'Faites défiler pour les rapprocher',
+    meetA: 'On se', meetB: 'retrouve\u202f?', meetFull: 'On se retrouve\u202f?', what: 'Faites de vraies rencontres dans des lieux qui existent. Quand la neige se met à tomber, tout le monde voit les premiers flocons au même instant.',
+    farAlt: 'Deux silhouettes dessinées en points de lumière, l’une à Mong Kok, l’autre à Santa Monica. Entre elles, le globe terrestre et 11\u202f654 kilomètres.',
+    places: 'Deux lieux pour commencer.', smLine: 'Sur la jetée, la grande roue tourne au soleil couchant. La neige recouvre la plage.', mkLine: 'Sai Yeung Choi Street South à la nuit tombée, reproduite à sa largeur réelle.',
+    smAlt: 'La jetée de Santa Monica au coucher du soleil, vue de la plage enneigée. On distingue la grande roue, les montagnes russes et un poste de secours bleu.',
+    mkAlt: 'Un soir de neige à Mong Kok. Des minibus et un taxi rouge passent entre les enseignes des boutiques de Sai Yeung Choi Street South.',
+    world: 'Bientôt, d’autres villes.', worldLine: 'Les premières lumières s’allument à Santa\u00a0Monica et à Mong\u00a0Kok.',
+    join: 'On se voit le 31\u00a0décembre\u202f!', joinLine: 'Passons ensemble le cap de la nouvelle année.', mail: 'Votre adresse e-mail', news: 'Je souhaite aussi recevoir le journal de développement',
+    note: 'Pour commencer, seul un petit groupe pourra entrer, sur invitation. Nous enverrons les invitations par e-mail en plusieurs fois. La vôtre arrivera peut-être juste après le réveillon du Nouvel An.', privacyMore: 'Comment nous utilisons votre adresse e-mail', invite: 'Utiliser un code d’invitation',
+    sending: 'Inscription en cours…', done: 'Vous êtes sur la liste\u202f! Nous vous écrirons dès que votre invitation sera prête.', already: 'Vous êtes déjà sur la liste. Nous vous écrirons dès que votre invitation sera prête.',
+    bad: 'Cette adresse e-mail semble incorrecte. Vérifiez-la et réessayez.', wait: 'Trop de tentatives. Patientez quelques minutes avant de réessayer.', net: 'Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.',
+    preview: 'Ceci est un aperçu. Aucune donnée n’a été envoyée. Sur le site en ligne, vous seriez déjà sur la liste.',
+    last: 'Rapprochons le monde. Créons le plus grand jeu social au monde.', diary: 'Journal de développement', early: 'Accès anticipé', privacy: 'Confidentialité', terms: 'Conditions d’utilisation', remove: 'Supprimer mon compte'
   }
 };
 const LANG = WORDS[document.documentElement.lang] ? document.documentElement.lang : 'en', T = WORDS[LANG];

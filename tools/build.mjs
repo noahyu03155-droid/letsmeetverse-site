@@ -27,90 +27,40 @@ const icons={
 };
 const svg=k=>`<svg aria-hidden="true" class="i i-${k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${icons[k]}</svg>`;
 const assets='/assets/pier/';
-const logo='LetsMeet<span>Verse</span>';
+const scene = (place, caption='')=>`<figure class="scene" aria-hidden="true">
+<picture><source media="(max-width: 680px) and (orientation: portrait)" srcset="/assets/home/places/${place}-tall.webp">
+<img src="/assets/home/places/${place}.webp" width="1920" height="1080" fetchpriority="high" alt=""></picture>
+${caption?`<figcaption>${svg('pin')}${esc(caption)}</figcaption>`:''}</figure>`;
 const topics=['all','buildings','interactions','characters','audio','ui','world','systems'];
 const urls=[];
 for (const [i,l] of locales.entries()) {
  const t={...ui[l],...forms[l],...extras[l],base:route(l)};
  const root=route(l);
  const date=iso=>`<time datetime="${iso}">${new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(iso+'T12:00Z'))}</time>`;
- const places=[
-   [t.sm,[
-     ['pier-walk',t.pier,t.shopsText,t.wheelAlt,24],
-     ['ocean-avenue',t.ocean,t.oceanText,t.oceanAlt,18],
-     ['third',t.street,t.smText,t.thirdAlt,10]
-   ]],
-   [t.hk,[
-     ['rain-walk',t.rain,t.rainText,t.rainAlt,14],
-     ['hong-kong',t.mk,t.hkText,t.hkAlt,11]
-   ]],
-   ['Bellwater',[['bellwater','',t.waterText,t.waterAlt,29]]],
-   ['Wonder Island',[['island',t.egg,t.isleText,t.isleAlt,12]]]
- ];
- const slides=[['dusk',t.pier,t.duskAlt],['ocean-avenue',t.ocean,t.oceanAlt],['rain-walk',t.hk,t.rainAlt],['third',t.street,t.thirdAlt],['hong-kong',t.mk,t.hkAlt],['bellwater','Bellwater',t.waterAlt],['island','Wonder Island',t.isleAlt],['day',t.pier,t.smAlt]];
  const account=Object.fromEntries(['busy','signed','created','bad','eacode','eawait','taken','emailtaken','nametaken','username','name','failed'].map(k=>[k,t[k]]));
  account.password=t.pwLength;
- const signup={sending:t.sending,done:t.done,already:t.already,bad:t.invalid,wait:t.eawait,net:t.failed,google:t.provider,n:t.total};
  const validity={missing:t.missing,email:t.invalid,username:t.username,name:t.name,password:t.pwLength,checkbox:t.check};
- const brand=`<a class="brand" href="${root}"><img width="38" height="33" src="${assets}heart.svg" alt=""><b>${logo}</b></a>`;
+ const brand=`<a class="brand" href="${root}">LetsMeetVerse</a>`;
  const login=`<a class="login" href="${root}login/">${t.login}</a>`;
  const enter=`<a class="button" href="${root}#preregister">${t.join}${svg('arrow')}</a>`;
  const code=`<a class="invite" href="${root}login/#invite">${t.invite}${svg('next')}</a>`;
- const news=entries[0];
- const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:''}${item.portrait?' class="portrait"':''}>${item.portrait?'<div>':''}${date(item.date)}<h2>${esc(item.title[l])}</h2>
+ const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:` id="entry-${item.date}"`}${item.portrait?' class="portrait"':''}>${item.portrait?'<div>':''}${date(item.date)}<h2>${esc(item.title[l])}</h2>
 ${item.body[l].map(p=>`<p>${esc(p)}</p>`).join('\n')}${item.portrait?'</div>':''}
-${item.film?`<figure><video preload="none" playsinline controls poster="${assets}${item.film}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
- const card=([name,films])=>{
-   const [key,label,body,alt,duration]=films[0];
-   const watch=title=>esc([t.play,name,title].filter(Boolean).join(' · '));
-   const more=films.slice(1,2).map(([k,title,,description,seconds])=>`<a class="more-film" href="${assets}${k}.mp4" data-more="${k}" aria-label="${watch(title)}">
-<img loading="lazy" width="112" height="63" src="${assets}${k}.webp" alt="${esc(description)}">
-<strong>${esc(title)}</strong><span>${svg('play')}0:${seconds}</span></a>`).join('');
-   return `<article class="card">
-<a class="poster" href="${assets}${key}.mp4" data-film="${key}" aria-label="${watch(label)}">
-<img src="${assets}${key}.webp" alt="${esc(alt)}" width="800" height="450" loading="lazy">
-<span class="timer">${svg('play')}0:${duration}</span>
-<h3>${esc(name)}</h3>${label?`<span class="location">${esc(label)}</span>`:''}</a>
-<p>${esc(body)}</p>${more}</article>`;
- };
- const home=`<section id="home" class="hero">
-<div class="scene"><img id="view" src="${assets}dusk.webp" alt="${t.duskAlt}" width="1280" height="720" fetchpriority="high"></div>
-<div class="wrap cover">
- <div class="pitch">
-  <div class="kicker"><b></b>${t.genre} <i></i> ${t.dev}</div>
-  <h1 dir="ltr">${logo}<span aria-hidden="true" class="stars">${svg('sparkle')}${svg('sparkle')}${svg('sparkle')}</span></h1>
-  <p>${t.tag}</p>
-  <div class="actions">${enter}<a class="secondary" href="#places">${t.browse}${svg('below')}</a></div>
- </div>
- <div class="controls"><span class="where">${svg('pin')}<span aria-live="polite">${t.pier}</span></span><button data-step="-1" aria-label="${t.prev}">${svg('prev')}</button><button data-step="1" aria-label="${t.next}">${svg('next')}</button></div>
-</div></section>
-<section class="wrap" id="places"><div class="heading"><h2>${t.section}</h2><span>${svg('sparkle')}${svg('sparkle')}</span><small>${t.preview}</small></div>
-<div class="films">${places.map(card).join('\n')}</div></section>
-<section class="wrap" id="diary">
-<div class="post"><a href="${root}diary/" tabindex="-1" aria-hidden="true"><img loading="lazy" alt="" width="1000" height="562" src="${assets}${news.film||'third'}${news.portrait?'-cover':''}.webp"></a>
-<div id="news"><div class="kicker">${t.diary} <i></i> ${date(news.date)}</div><h2>${esc(news.title[l])}</h2><p>${esc(news.body[l][0])}</p><a class="text-link" href="${root}diary/">${t.read}${svg('arrow')}</a></div></div></section>
-<section id="preregister" class="prereg"><span id="signup"></span>
-<div class="kicker">${svg('sparkle')} ${t.early} ${svg('sparkle')}</div>
-<h2>${t.cta}</h2><p>${t.intro}</p>
-<form data-prereg method="post" novalidate>
-<label class="sr" for="reg-email">${t.email}</label>
-<input id="reg-email" type="email" required name="email" placeholder="${t.email}" autocomplete="email" aria-describedby="reg-result">
-<button class="button" type="submit">${t.join}${svg('arrow')}</button></form>
-<label class="news-opt"><input type="checkbox" data-pr-news> ${t.opt}</label>
-<p data-pr-msg id="reg-result" role="status"></p><small data-pr-count hidden></small>${code}</section>
-<dialog aria-labelledby="film-title">
-<div class="player-head"><div><h2 id="film-title"></h2><span>${t.preview}</span></div><button type="button" autofocus aria-label="${t.close}">${svg('close')}</button></div>
-<video playsinline controls preload="none" aria-describedby="film-caption"></video>
-<p id="film-caption"></p>
-<div id="cuts">${places.map(([name,films])=>films.map(([key,label,description])=>`<button data-cut="${key}" data-place="${esc(name)}" data-description="${esc(description)}" hidden>${esc(label||name)}</button>`).join('')).join('')}</div>
-<p id="plan" hidden>${t.coaster}</p>
-</dialog>`;
- const diary=`<div class="prose diary"><h1>${t.diary}</h1><p>${t.introDiary}</p>
+${item.film?`<figure><video preload="none" playsinline controls poster="/assets/home/places/${item.film==='after-rain'?'mong-kok':'santa-monica'}${item.portrait?'-tall':''}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
+ const issueDate=new Intl.DateTimeFormat(l,{month:'short',day:'numeric',timeZone:'UTC'});
+ const contents=entries.map(item=>`<a href="#entry-${item.date}" aria-label="${esc(item.title[l])}"><time datetime="${item.date}">${issueDate.format(new Date(item.date+'T12:00Z'))}</time><span>${esc(item.title[l])}</span></a>`).join('\n');
+ const diary=`<div class="diary">
+<div class="panorama folio">${scene('santa-monica')}<div class="wrap"><h1>${t.diary}</h1><p>${t.introDiary}</p></div></div>
+<div class="journal">
+<nav class="contents" aria-label="${t.diary}">${contents}
+<a href="#archive" class="arch-link">${t.archive}${svg('below')}</a></nav>
+<div class="prose">
 <section id="entries">${entries.map(item=>entry(item)).join('\n')}</section>
 <details id="archive"><summary>${t.archive} · ${archive.length} ${svg('down')}</summary>
 <p>${t.history}</p>
 <label for="topic">${t.pick}</label> <select id="topic">${t.topics.split(',').map((x,j)=>`<option value="${topics[j]}">${x}</option>`).join('')}</select>
-<div id="older">${archive.map(item=>entry(item,true)).join('\n')}</div><p id="empty" hidden>${t.empty}</p></details></div>`;
+<div id="older">${archive.map(item=>entry(item,true)).join('\n')}</div><p id="empty" hidden>${t.empty}</p></details></div>
+</div></div>`;
  const structure=['places','diary','login','early','privacy','terms','delete','lost'];
  for (const [n,path] of routes.entries()) {
    const canonical=origin+root+path;
@@ -121,22 +71,30 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${assets
    const name=t[structure[n]];
    const nav=`<a href="${root}#places"${!n?' aria-current="page"':''}>${t.places}</a><a href="${root}diary/"${n===1?' aria-current="page"':''}>${t.diary}</a><a href="${root}early-access/"${n===3?' aria-current="page"':''}>${t.early}</a>`;
    const hrefs=locales.map((v,j)=>`<link rel="alternate" hreflang="${v}" href="${origin}${route(v)}${path}">`).join('\n');
-   const languages=locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}${path}" hreflang="${v}"${l===v?' aria-current="true"':''}>${t.langNames.split(',')[j]}${l===v?svg('check'):''}</a>`).join('\n');
+   const languages=locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}${path}" hreflang="${v}" lang="${v}" title="${esc(t.langNames.split(',')[j])}"${l===v?' aria-current="true"':''}>${labels[j]}${l===v?svg('check'):''}</a>`).join('\n');
    let body;
-   if (!n) body=home;
+
    if (n===1) body=diary;
-   if (n===2) body=`<div class="account"><div class="wrap">${read('tools/account.html.inc').replace(/\{\{(\w+)\}\}/g,(_,k)=>esc(t[k]))}</div></div>`;
-   if (isLegal) body=`<article class="prose legal">${policy}</article>`;
-   if (n===3 || n===7) body=`<section class="standalone"><div class="wrap"><div class="kicker">${n===7?'404':t.dev}</div><h1>${name}</h1><p>${n===7?t.lostBody:t.intro+' '+t.instructions}</p><div class="actions">${n===7?`<a class="button" href="${root}">${t.home}</a>`:enter+code}</div></div></section>`;
+   if (n===2) body=`<div class="account panorama">${scene('mong-kok',t.mk)}<div class="wrap">${read('tools/account.html.inc').replace(/\{\{(\w+)\}\}/g,(_,k)=>esc(t[k]))}</div></div>`;
+   if (isLegal) body=`<div class="paper">
+<article class="prose legal">${policy}</article>
+<aside class="editions">
+${scene(n===5?'mong-kok':'santa-monica')}
+<nav aria-label="${t.nav}">${[4,5,6].map(k=>`<a href="${root}${routes[k]}"${n===k?' aria-current="page"':''}>${t[structure[k]]}${svg(n===k?'sparkle':'next')}</a>`).join('\n')}</nav>
+</aside>
+</div>`;
+   if (n===3 || n===7) body=`<section class="standalone panorama">
+${n===7?scene('mong-kok',t.mk):scene('santa-monica',t.sm)}
+<div class="wrap"><div class="kicker">${n===7?'404':`<i></i>${t.dev}`}</div><h1>${name}</h1><p>${n===7?t.lostBody:t.intro+' '+t.instructions}</p><div class="actions">${n===7?`<a class="button" href="${root}">${t.home}${svg('arrow')}</a>`:enter+code}</div></div></section>`;
    if(n!==7)urls.push(canonical);
-   const html=!n&&homes[l]?newHome(l,{root,canonical,hreflang:hrefs+`\n<link rel="alternate" hreflang="x-default" href="${origin}/">`,languages:locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}" hreflang="${v}" lang="${v}"${l===v?' aria-current="true"':''}>${labels[j]}</a>`).join('')}):`<!doctype html>
+   const html=!n?newHome(l,{root,canonical,hreflang:hrefs+`\n<link rel="alternate" hreflang="x-default" href="${origin}/">`,languages:locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}" hreflang="${v}" lang="${v}"${l===v?' aria-current="true"':''}>${labels[j]}</a>`).join('')}):`<!doctype html>
 <html lang="${l}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#100f22">
+<meta name="theme-color" content="#121026">
 ${n===7?'<meta name="robots" content="noindex">':''}
 <link rel="canonical" href="${canonical}">
 ${hrefs}
@@ -147,36 +105,39 @@ ${hrefs}
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${origin}${assets}share.jpg">
-<meta property="og:image:alt" content="${t.duskAlt}">
+<meta property="og:image" content="${origin}/assets/home/og.jpg">
+<meta property="og:image:alt" content="${t.sm}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${origin}${assets}share.jpg">
-<meta name="twitter:image:alt" content="${t.duskAlt}">
-<link rel="icon" href="${assets}heart.svg" type="image/svg+xml">
+<meta name="twitter:image" content="${origin}/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="${t.sm}">
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
-<link rel="stylesheet" href="${assets}coast.css${n<2?'?v=1217':''}">
-${n===2?'<link rel="stylesheet" href="/login/account.css">':''}
-<script type="application/json" id="words">${JSON.stringify(!n?{lang:l,signup,slides}:n===2?{lang:l,account,validity}:{lang:l}).replaceAll('<','\\u003c')}</script>
-<script defer src="${assets}coast.js${!n?'?v=1216':''}"></script>
-${!n?'<script defer src="/assets/pier/prereg.js"></script>':n===2?'<script defer src="/assets/pier/account.js"></script>':n===1?'<script defer src="/diary/diary.js"></script>':''}
+<link rel="stylesheet" href="/night.css">
+<script type="application/json" id="words">${JSON.stringify(n===2?{lang:l,account,validity}:{lang:l}).replaceAll('<','\\u003c')}</script>
+<script defer src="${assets}coast.js"></script>
+${n===2?'<script defer src="/assets/pier/account.js"></script>':n===1?'<script defer src="/diary/diary.js"></script>':''}
 <script defer src="/hit.js"></script>
 </head>
-<body class="${!n?'landing':'inside'}">
+<body class="inside" data-page="${structure[n]}">
+<div class="flurry" aria-hidden="true"></div>
 <a class="skip" href="#main">${t.main}</a>
-<header><div class="wrap bar">${brand}<nav aria-label="${t.nav}">${nav}</nav>
+<header class="masthead"><div class="wrap bar">${brand}<nav aria-label="${t.nav}">${nav}</nav>
 <div class="tools">
-<details id="language"><summary aria-label="${t.language} · ${labels[i]}">${svg('globe')}<span>${labels[i]}</span>${svg('down')}</summary>
+<details id="language"><summary aria-label="${t.language} · ${labels[i]}">${svg('globe')}<span class="full">${labels[i]}</span><span class="abbr">${homes[l][1]}</span>${svg('down')}</summary>
 <div class="options">${languages}</div></details>
-${login}<details id="menu"><summary aria-label="${t.nav}">${svg('hamburger')}</summary><div class="options">${nav}${login}</div></details>
+${n===2?`<a class="login" href="${root}#preregister">${t.join}</a>`:login}<details id="menu"><summary aria-label="${t.nav}">${svg('hamburger')}</summary><div class="options">${nav}<a href="${root}login/">${t.login}</a></div></details>
 </div></div></header>
 <main id="main">${body}</main>
-<footer class="wrap">${brand}<div>${nav}${login}</div>
-<div><a href="${root}privacy/">${t.privacy}</a><a href="${root}terms/">${t.terms}</a><a href="${root}delete-account/">${t.delete}</a></div>
+<footer class="wrap">${brand}<div class="links">${nav}<a href="${root}login/">${t.login}</a></div>
+<div class="links"><a href="${root}privacy/">${t.privacy}</a><a href="${root}terms/">${t.terms}</a><a href="${root}delete-account/">${t.delete}</a></div>
 <small>© 2026 LetsMeetVerse</small></footer>
 </body></html>`;
    if (/undefined|\{\{/.test(html)) throw Error(canonical);

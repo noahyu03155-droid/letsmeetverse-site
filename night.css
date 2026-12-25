@@ -311,3 +311,23 @@ body:has(.paper){background:radial-gradient(ellipse 84% 670px at 85% 0,#352753,t
  .contents{grid-template-columns:repeat(3,minmax(0,1fr))}
  .contents a:has(+.arch-link){grid-column:auto}
 }
+
+/* Pacific lockup. Keep the original localized link name available to assistive technology. */
+@media screen and (forced-colors: none) {
+  a.brand {
+    display: inline-block;
+    flex: 0 1 auto;
+    width: 206px;
+    max-width: 48vw;
+    min-width: 90px;
+    height: 44px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-indent: -9999px;
+    background: url("/assets/home/pacific.svg") left center / contain no-repeat;
+    filter: drop-shadow(0 1px 3px rgba(8,14,35,.35));
+  }
+  @media (max-width: 640px) {
+    a.brand { width: min(163px, 43vw); height: 38px }
+  }
+}

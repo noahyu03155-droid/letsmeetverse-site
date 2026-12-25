@@ -67,7 +67,7 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="/assets/
    const title=n===0?`LetsMeetVerse · ${t.genre}`:`${t[structure[n]]} · LetsMeetVerse`;
    const isLegal=n>=4&&n<=6;
    const policy=isLegal?read(`tools/${path.slice(0,-1)}.${l}.html.inc`):'';
-   const desc=[t.tag,t.introDiary,t.instructions,t.intro][n] || (isLegal?policy.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g,''):t.lostBody);
+   const desc=[t.tag,t.introDiary,t.instructions,t.opening+' '+t.intro][n] || (isLegal?policy.match(/<p>(.*?)<\/p>/)[1].replace(/<[^>]+>/g,''):t.lostBody);
    const name=t[structure[n]];
    const nav=`<a href="${root}#places"${!n?' aria-current="page"':''}>${t.places}</a><a href="${root}diary/"${n===1?' aria-current="page"':''}>${t.diary}</a><a href="${root}early-access/"${n===3?' aria-current="page"':''}>${t.early}</a>`;
    const hrefs=locales.map((v,j)=>`<link rel="alternate" hreflang="${v}" href="${origin}${route(v)}${path}">`).join('\n');
@@ -85,7 +85,7 @@ ${scene(n===5?'mong-kok':'santa-monica')}
 </div>`;
    if (n===3 || n===7) body=`<section class="standalone panorama">
 ${n===7?scene('mong-kok',t.mk):scene('santa-monica',t.sm)}
-<div class="wrap"><div class="kicker">${n===7?'404':`<i></i>${t.dev}`}</div><h1>${name}</h1><p>${n===7?t.lostBody:t.intro+' '+t.instructions}</p><div class="actions">${n===7?`<a class="button" href="${root}">${t.home}${svg('arrow')}</a>`:enter+code}</div></div></section>`;
+<div class="wrap"><div class="kicker">${n===7?'404':`<i></i>${t.dev}`}</div><h1>${name}</h1><p>${n===7?t.lostBody:t.opening+' '+t.intro+' '+t.instructions}</p><div class="actions">${n===7?`<a class="button" href="${root}">${t.home}${svg('arrow')}</a>`:enter+code}</div></div></section>`;
    if(n!==7)urls.push(canonical);
    const html=!n?newHome(l,{root,canonical,hreflang:hrefs+`\n<link rel="alternate" hreflang="x-default" href="${origin}/">`,languages:locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}" hreflang="${v}" lang="${v}"${l===v?' aria-current="true"':''}>${labels[j]}</a>`).join('')}):`<!doctype html>
 <html lang="${l}">

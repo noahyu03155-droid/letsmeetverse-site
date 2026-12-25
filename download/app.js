@@ -1,4 +1,4 @@
-import {languages,native,words} from './words.js';
+import {languages,native,words} from './words.js?v=20261225b';
 
 function match(value){
   const v=value?.toLowerCase();
@@ -19,8 +19,6 @@ let light='dusk';
 function lightMode(value){
   light=value;
   photo.alt=words[lang][light+'Alt'];
-  const src='/assets/pier/'+light+'.webp';
-  if(photo.getAttribute('src')!==src)photo.src=src;
   for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.light===value));
 }
 
@@ -32,8 +30,7 @@ function translate(){
   picker.setAttribute('aria-label',copy.language);
   document.querySelector('#home').href=lang==='en'?'/':'/'+lang+'/';
   for(const item of document.querySelectorAll('[data-t]'))item.textContent=copy[item.dataset.t];
-  const size=new Intl.NumberFormat(lang,{style:'unit',unit:'megabyte',maximumFractionDigits:1});
-  for(const item of document.querySelectorAll('[data-bytes]'))item.textContent=size.format(Number(item.dataset.bytes)/1000000);
+  document.querySelector('#signup').href=document.querySelector('#home').getAttribute('href')+'#preregister';
   lightMode(light);
 }
 

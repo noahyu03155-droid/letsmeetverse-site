@@ -1,0 +1,198 @@
+/* LetsMeetVerse, front page. Voice of the posters: Barlow Condensed, heavy and slanted, white; Barlow for reading. */
+@font-face{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/barlow-condensed-latin-800-italic.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url(assets/home/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(assets/home/fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(assets/home/fonts/barlow-latin-600-normal.woff2) format("woff2")}
+/* Chinese: the same heavy slanted voice, only the signs that are used (made from Noto Sans CJK Black) */
+@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2) format("woff2")}
+@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2) format("woff2")}
+:root{--night:#121026;--snow:#fff;--dusk:#ffa370;--neon:#99b0ff;--soft:#c3bde0;--side:max(clamp(20px,4vw,64px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--top:env(safe-area-inset-top,0px);--voice:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--read:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+:lang(zh-Hant){--voice:"Barlow Condensed","LMV Voice TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--read:"Barlow","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:lang(zh-Hans){--voice:"Barlow Condensed","LMV Voice SC","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;--read:"Barlow","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+html{background:var(--night);color:var(--snow);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font:400 17px/1.5 var(--read);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;overflow-x:clip}
+h1,h2,h3,p{margin:0;font-weight:inherit}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--snow);outline-offset:4px;border-radius:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:var(--side);top:-80px;z-index:20;background:var(--snow);color:var(--night);padding:10px 16px;border-radius:4px}
+.skip:focus{top:14px}
+
+/* one layer of light over everything: words that stand behind the people are below it, words to read are above it */
+#dots{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:2;pointer-events:none;display:block}
+body::after{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;opacity:.055;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.7 0 0 0 -.6'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23g)'/%3E%3C/svg%3E")}
+
+.bar{position:fixed;z-index:6;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:calc(20px + var(--top)) var(--side) 20px}
+.mark{font:italic 800 28px/1 var(--voice);text-decoration:none;letter-spacing:-.005em}
+.bar nav{display:flex;gap:clamp(16px,2vw,28px);align-items:center;font-weight:600;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover:not(.go){text-decoration:underline}
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary::after{content:"";width:6px;height:6px;border:solid;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.lang[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.lang .short{display:none}
+.langs{position:absolute;right:0;top:calc(100% + 14px);display:grid;min-width:168px;padding:8px;background:#1c1939;border-radius:6px;box-shadow:0 12px 40px #0008}
+.langs a{padding:8px 12px;border-radius:4px}
+.bar .langs a:hover{background:#322d5c;text-decoration:none}
+.langs [aria-current]{color:var(--dusk)}
+.go,button{font:italic 800 21px/1 var(--voice);background:var(--snow);color:var(--night);border:0;border-radius:5px;padding:10px 20px 11px;cursor:pointer;text-decoration:none}
+.go:hover,button:hover{background:#e2e0ff}
+
+/* sticky stages */
+.hero,.places,.world{position:relative;display:grid}
+.hero{height:500vh}.places{height:340vh}.world{height:240vh}
+.stage{grid-area:1/1;align-self:start;position:sticky;top:0;width:100%;height:100vh;height:100svh;overflow:hidden;z-index:1}
+.stage.front{z-index:3;pointer-events:none}
+.flat-pic{display:none}
+
+/* the number, and what it turns into */
+.km{position:absolute;left:0;top:0;white-space:nowrap;transform-origin:0 0;will-change:transform}
+.km b,.meet b{display:block;font:italic 800 200px/1 var(--voice);letter-spacing:-.018em}
+.meet b{position:absolute;left:0;top:0;white-space:nowrap;transform-origin:0 0;opacity:0;will-change:transform}
+.say,.what,.pull{position:absolute;left:0;right:0;padding:0 var(--side);text-align:center}
+.say{bottom:clamp(64px,10.5vh,112px)}
+.say h1{font:italic 800 clamp(46px,min(5.6vw,10vh),104px)/.96 var(--voice);letter-spacing:-.014em;text-wrap:balance}
+.say p{margin-top:.75em;font-size:clamp(16px,1.25vw,20px);text-wrap:balance}
+.pull{bottom:clamp(22px,4vh,40px);font-size:15px;color:var(--soft)}
+.who{position:absolute;left:0;bottom:clamp(22px,4vh,40px);font-weight:600;font-size:16px;line-height:1.35;white-space:nowrap;text-align:center}
+.who time{display:block;font-weight:400;color:var(--soft)}
+.what{bottom:clamp(30px,6.5vh,72px)}
+.what p{max-width:31em;margin:0 auto;font-size:clamp(18px,1.45vw,23px);line-height:1.45;text-wrap:balance}
+.say,.what,.pull,.who{transition:opacity .5s}
+.loading .say,.loading .what,.loading .pull,.loading .who,.loading .bar{opacity:0}
+.bar{transition:opacity .6s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.bar.away:not(:focus-within){transform:translateY(-110%)}
+.js .what{opacity:0}
+
+/* the loader: a ring of lights, the number in it is the distance on its way up */
+.ring{position:fixed;inset:0;height:100vh;height:100svh;z-index:3;pointer-events:none;opacity:0;transition:opacity .5s .1s}
+.loading .ring{opacity:1}
+.ring svg{position:absolute;left:50%;top:50%;width:220px;height:220px;transform:translate(-50%,-50%);overflow:visible}
+.ring circle{fill:var(--snow);opacity:.18;transition:opacity .25s}
+.ring .on{opacity:1}
+
+/* two places, built like our posters: picture, name, and the near things of the picture again in front of the name */
+.place{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:var(--night)}
+.place.mk{visibility:hidden}
+/* the scene keeps the shape of the picture and covers the screen, so the name always stands behind the same things */
+.scene{--w:max(100vw,177.78vh);--h:max(100vh,56.25vw);position:absolute;width:var(--w);height:var(--h);left:calc((100vw - var(--w))/2);top:calc((100vh - var(--h))*.35)}
+.scene picture{position:absolute;inset:0;overflow:hidden}
+.place img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:translateX(calc(var(--slide,0%) + var(--x,0%))) scale(1.09)}
+.sm{--x:-3.6%}
+.back::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(transparent,#0c0a1c48 55%,#0c0a1c94)}
+.name{position:absolute;left:0;right:0;top:16%;text-align:center;font:italic 800 min(21vw,calc(var(--w)*.189))/.9 var(--voice);letter-spacing:-.018em;white-space:nowrap}
+.mk .name{font-size:min(23vw,calc(var(--w)*.207));top:15%}
+.line,.first{position:absolute;z-index:2;font:700 clamp(23px,2.5vw,42px)/1.12 var(--voice);text-wrap:balance}
+.line{right:var(--side);bottom:clamp(30px,6vh,64px);max-width:15em;text-align:right}
+.first{left:var(--side);bottom:clamp(30px,6vh,64px);max-width:9em}
+
+/* the world */
+.rise{position:absolute;left:0;right:0;bottom:50.5%;padding:0 var(--side);text-align:center;font:italic 800 min(11vw,28vh)/.92 var(--voice);letter-spacing:-.016em;will-change:transform}
+.under{position:absolute;left:0;right:0;bottom:clamp(40px,11vh,120px);padding:0 var(--side);text-align:center;font:700 clamp(23px,2.5vw,42px)/1.15 var(--voice);text-wrap:balance;text-shadow:0 0 6px var(--night),0 0 22px var(--night)}
+
+.pin{position:absolute;left:0;top:0;opacity:0;font-weight:600;font-size:16px;line-height:1;white-space:nowrap;padding:14px 0 0 14px;will-change:transform;text-shadow:0 0 5px var(--night),0 0 14px var(--night)}
+
+/* sign up */
+.join{position:relative;z-index:3;display:grid;place-items:center;min-height:118vh;padding:12vh var(--side) 14vh;outline:0;overflow:hidden;overflow:clip}
+#preregister{position:absolute;top:0}
+.in{width:min(560px,100%);text-align:center}
+.in h2{font:italic 800 clamp(62px,min(9vw,17vh),150px)/.9 var(--voice);letter-spacing:-.018em;margin:0 -24vw}
+.new{margin-top:.5em;font:700 clamp(23px,2.3vw,36px)/1.15 var(--voice)}
+form{margin-top:clamp(28px,4.4vh,44px);text-align:left}
+form>label:first-child{display:block;font-weight:600;margin-bottom:8px}
+.row{display:flex;gap:10px}
+input[type=email]{flex:1;min-width:0;font:400 18px/1.2 var(--read);color:var(--night);background:var(--snow);border:0;border-radius:5px;padding:15px 16px}
+input[aria-invalid=true]{box-shadow:0 0 0 3px var(--dusk)}
+.row button{background:var(--dusk);font-size:25px;padding:0 26px 2px}
+.row button:hover{background:#ffb88f}
+.row button:disabled{opacity:.6;cursor:default}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.news{display:inline-flex;gap:10px;align-items:center;margin-top:14px;padding:4px 0;cursor:pointer}
+.news input{width:20px;height:20px;margin:0;accent-color:var(--dusk)}
+.msg{min-height:1.5em;margin-top:10px;font-weight:600}
+.msg.bad{color:#ffc3a3}
+form.ok .row,form.ok .news,form.ok>label{display:none}
+form.ok{text-align:center}
+form.ok .msg{font:700 clamp(23px,2.3vw,34px)/1.2 var(--voice);text-wrap:balance}
+form.ok+.note{text-align:center;text-wrap:balance}
+.note{margin-top:22px;color:var(--soft);font-size:16px;text-align:left;text-wrap:pretty}
+.note a{white-space:nowrap}
+.code{margin-top:14px;font-size:16px;font-weight:600}
+form.ok~.code{text-align:center}
+
+.foot{position:relative;z-index:3;padding:clamp(40px,8vh,90px) var(--side) 34px;display:grid;gap:26px;text-align:center}
+.last{font:italic 800 clamp(34px,4.3vw,70px)/1 var(--voice);letter-spacing:-.012em;text-wrap:balance}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px}
+.foot nav a{padding:6px 0;text-decoration:none}
+.foot nav a:hover{text-decoration:underline}
+.c{color:var(--soft);font-size:15px}
+
+/* upright screens */
+@media (max-aspect-ratio:85/100){
+  .mark{font-size:25px}.go{font-size:19px;padding:9px 15px 10px}.bar{padding:calc(16px + var(--top)) var(--side) 16px}
+  .hero{height:440vh}
+  .say h1{font-size:min(14.4vw,8.2vh)}
+  .say{bottom:clamp(62px,9.5vh,90px)}
+  .say p span{display:block}
+  .who{bottom:auto;top:27.4%;font-size:15px}
+  .who.a{left:var(--side);text-align:left}.who.b{left:auto;right:var(--side);text-align:right}
+  .scene{--w:max(100vw,56.25vh);--h:max(100vh,177.78vw)}
+  .name,.mk .name{top:6%;font-size:min(28vw,17vh);line-height:.82;white-space:normal;word-spacing:100vw}
+  .sm .name{top:19.5%}
+  .mk .name{top:9.5%;font-size:min(33vw,20vh)}
+  .line{left:var(--side);right:auto;text-align:left;max-width:12.5em;bottom:clamp(28px,5vh,56px)}
+  .first{bottom:calc(clamp(28px,5vh,56px) + 2.75em);max-width:none}
+  .rise{font-size:min(20.5vw,14vh);bottom:51.5%}
+  .in h2{margin:0 -10vw;font-size:min(19vw,12vh)}
+  .join{min-height:100vh;padding:13vh var(--side) 15vh}
+  .foot{padding-top:5vh}
+  .row button{padding:0 20px 2px;font-size:23px}
+}
+@media (max-width:360px){.row{flex-wrap:wrap}.row button{width:100%;padding:13px}}
+
+/* small phones: the language stays in the bar, logging in moves down to the form and the last lines */
+@media (max-width:430px){.bar .in-bar{display:none}.lang .long{display:none}.lang .short{display:inline}}
+
+/* Chinese: full-width signs need other sizes and no hunting for spaces */
+:lang(zh) .say h1,:lang(zh) .in h2,:lang(zh) .last,:lang(zh) .rise,:lang(zh) .name,:lang(zh) .meet b{letter-spacing:0;word-break:keep-all}
+:lang(zh) .say h1{font-size:clamp(40px,min(5vw,9vh),92px);line-height:1.08}
+:lang(zh) .name{font-size:min(17vw,calc(var(--w)*.153));line-height:1.05;top:15%}
+:lang(zh) .mk .name{font-size:min(27vw,calc(var(--w)*.236));letter-spacing:.02em;top:11%}
+:lang(zh) .rise{font-size:min(9.4vw,25vh);line-height:1.08}
+:lang(zh) .last{font-size:clamp(26px,3.3vw,54px);line-height:1.25;overflow-wrap:anywhere}
+:lang(zh) .line,:lang(zh) .first,:lang(zh) .under,:lang(zh) .new{font-family:var(--read);font-weight:700;font-size:clamp(20px,2vw,34px);line-height:1.35}
+:lang(zh) .mk .line{max-width:none}
+:lang(zh) .go,:lang(zh) button{font-size:19px}
+:lang(zh) form.ok .msg{font-family:var(--read);font-size:clamp(20px,1.9vw,28px);line-height:1.45}
+@media (max-aspect-ratio:85/100){
+  :lang(zh) .say h1{font-size:min(12.4vw,7.4vh)}
+  :lang(zh) .name{font-size:min(18.4vw,11vh);top:22%;word-spacing:0}
+  :lang(zh) .mk .name{font-size:min(43vw,24vh);top:8%}
+  :lang(zh) .rise{font-size:min(17.5vw,11vh);bottom:52%}
+  :lang(zh) .first{bottom:calc(clamp(28px,5vh,56px) + 3.1em)}
+  :lang(zh) .line,:lang(zh) .mk .line{max-width:15em}
+}
+
+/* no motion wanted: two still moments instead of a long approach */
+@media (prefers-reduced-motion:reduce){.hero{height:230vh}.places{height:220vh}.world{height:100vh}.say,.what,.pull,.who,.bar,.ring{transition:none}}
+
+/* no script, or no WebGL: the same words, still pictures */
+html:not(.js) #dots,.flat #dots,html:not(.js) .ring,.flat .ring,html:not(.js) .pull,.flat .pull{display:none}
+html:not(.js) .hero,.flat .hero,html:not(.js) .world,.flat .world{height:auto}
+html:not(.js) .places,.flat .places{height:auto;display:block}
+html:not(.js) .places .stage,.flat .places .stage{position:relative;height:auto}
+html:not(.js) .place,.flat .place{position:relative;height:100vh;visibility:visible!important;clip-path:none!important}
+html:not(.js) .rise,.flat .rise{transform:none!important}html:not(.js) .under,.flat .under{opacity:1!important}
+html:not(.js) .first,.flat .first{bottom:auto;top:calc(100vh - 7.5rem)}
+html:not(.js) .flat-pic,.flat .flat-pic{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html:not(.js) .km,.flat .km,html:not(.js) .meet,.flat .meet{display:none}
+html:not(.js) .what,.flat .what{position:static;opacity:1!important;padding:9vh var(--side)}
+html:not(.js) .hero .front,.flat .hero .front{overflow:visible;height:auto}
+html:not(.js) .hero .say,.flat .hero .say{position:static;padding-top:72vh;opacity:1!important}
+html:not(.js) .hero .who,.flat .hero .who,html:not(.js) .pin,.flat .pin{display:none}
+html:not(.js) .bar{position:absolute}
+html:not(.js) .what .sr,.flat .what .sr{position:static;width:auto;height:auto;clip-path:none;margin-bottom:.12em;font:italic 800 clamp(62px,11vw,170px)/.9 var(--voice);letter-spacing:-.018em}
+html:not(.js) .world .back,.flat .world .back{background:radial-gradient(120vw 90vh at 50% 142%,#0d0b1c 0 60%,#3a2a4e 60.4%,#1c1736 68%,transparent 84%)}

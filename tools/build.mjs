@@ -5,6 +5,7 @@ import {locales,route,labels,ui} from './copy.mjs';
 import {forms} from './forms.mjs';
 import {extras} from './extras.mjs';
 import {validate} from './coverage.mjs';
+import {homes,home as newHome} from './home.mjs';   // the front page of 31 December 2026, in the languages it speaks
 const read = path => readFileSync(path,'utf8').trim();
 const save = (p,value) => {mkdirSync(dirname(p),{recursive:true});writeFileSync(p,value.trim()+'\n')};
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -128,7 +129,7 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${assets
    if (isLegal) body=`<article class="prose legal">${policy}</article>`;
    if (n===3 || n===7) body=`<section class="standalone"><div class="wrap"><div class="kicker">${n===7?'404':t.dev}</div><h1>${name}</h1><p>${n===7?t.lostBody:t.intro+' '+t.instructions}</p><div class="actions">${n===7?`<a class="button" href="${root}">${t.home}</a>`:enter+code}</div></div></section>`;
    if(n!==7)urls.push(canonical);
-   const html=`<!doctype html>
+   const html=!n&&homes[l]?newHome(l,{root,canonical,hreflang:hrefs+`\n<link rel="alternate" hreflang="x-default" href="${origin}/">`,languages:locales.map((v,j)=>`<a data-lang="${v}" href="${route(v)}" hreflang="${v}" lang="${v}"${l===v?' aria-current="true"':''}>${labels[j]}</a>`).join('')}):`<!doctype html>
 <html lang="${l}">
 <head>
 <meta charset="utf-8">

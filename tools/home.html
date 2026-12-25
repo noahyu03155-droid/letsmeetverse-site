@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- front page; made by tools/build.mjs from tools/home.html and the words in home.js -->
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{about}}">
+<link rel="canonical" href="{{canonical}}">
+{{hreflang}}
+<link rel="icon" href="/assets/home/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/home/icon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/home/icon-180.png">
+<meta name="theme-color" content="#121026">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LetsMeetVerse">
+<meta property="og:locale" content="{{oglocale}}">
+<meta property="og:title" content="{{h1}}">
+<meta property="og:description" content="{{about}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{smAlt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{h1}}">
+<meta name="twitter:description" content="{{about}}">
+<meta name="twitter:image" content="https://letsmeetverse.com/assets/home/og.jpg">
+<meta name="twitter:image:alt" content="{{smAlt}}">
+<link rel="preload" href="/assets/home/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/home/dots.bin" as="fetch" crossorigin>
+<link rel="stylesheet" href="/home.css">
+<script>document.documentElement.className='js loading'</script>
+<script src="/assets/pier/site.js"></script>
+<script defer src="/home.js"></script>
+<script defer src="/hit.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-w="skip"></a>
+
+<header class="bar">
+  <a class="mark" href="#main">LetsMeetVerse</a>
+  <nav data-label="navLabel" aria-label="">
+    <details class="lang"><summary data-label="language" aria-label=""><span class="long">{{own}}</span><span class="short">{{short}}</span></summary><div class="langs">{{languages}}</div></details>
+    <a class="in-bar" href="{{root}}login/" data-w="login"></a><a class="go" href="#signup" data-w="signup"></a>
+  </nav>
+</header>
+
+<canvas id="dots" aria-hidden="true"></canvas>
+<div class="ring" role="progressbar" data-label="loading" aria-label="" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><svg viewBox="-110 -110 220 220" aria-hidden="true"></svg></div>
+
+<main id="main">
+
+  <!-- two people, one distance -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="stage back">
+      <img class="flat-pic" src="/assets/home/far.webp" width="1600" height="1000" alt="" data-alt="farAlt" loading="lazy">
+      <p class="km" aria-hidden="true"><b>11,654 km</b></p>
+      <p class="meet" aria-hidden="true"><b data-w="meetA"></b><b data-w="meetB"></b></p>
+    </div>
+    <div class="stage front">
+      <p class="who a"><span data-w="cityA"></span><time></time></p>
+      <p class="who b"><span data-w="cityB"></span><time></time></p>
+      <div class="say">
+        <h1 id="h1" data-w="h1"></h1>
+        <p><span data-w="lead"></span>{{gap}}<span data-w="opens"></span></p>
+      </div>
+      <p class="pull" data-w="pull" aria-hidden="true"></p>
+      <div class="what">
+        <h2 class="sr" data-w="meetFull"></h2>
+        <p data-w="what"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- two places, real pictures. To swap one: replace the files in assets/places/ (see README.txt there) -->
+  <section class="places" id="places" aria-labelledby="h-places">
+    <div class="stage">
+      <h2 class="first" id="h-places" data-w="places"></h2>
+      <article class="place sm">
+        <div class="scene">
+          <picture class="back"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/places/santa-monica-tall.webp" width="1080" height="1920"><img src="/assets/home/places/santa-monica.webp" width="1920" height="1080" fetchpriority="low" decoding="async" alt="" data-alt="smAlt"></picture>
+          <h3 class="name" data-w="cityB"></h3>
+          <picture class="front" aria-hidden="true"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/places/santa-monica-tall-front.webp" width="1080" height="1920"><img src="/assets/home/places/santa-monica-front.webp" width="1920" height="1080" fetchpriority="low" decoding="async" alt=""></picture>
+        </div>
+        <p class="line" data-w="smLine"></p>
+      </article>
+      <article class="place mk">
+        <div class="scene">
+          <picture class="back"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/places/mong-kok-tall.webp" width="1080" height="1920"><img src="/assets/home/places/mong-kok.webp" width="1920" height="1080" fetchpriority="low" decoding="async" alt="" data-alt="mkAlt"></picture>
+          <h3 class="name" data-w="cityA"></h3>
+          <picture class="front" aria-hidden="true"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/places/mong-kok-tall-front.webp" width="1080" height="1920"><img src="/assets/home/places/mong-kok-front.webp" width="1920" height="1080" fetchpriority="low" decoding="async" alt=""></picture>
+        </div>
+        <p class="line" data-w="mkLine"></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- the world, lights going on -->
+  <section class="world" aria-labelledby="h-world">
+    <div class="stage back"><h2 class="rise" id="h-world" data-w="world"></h2></div>
+    <div class="stage front"><p class="pin" data-w="cityA" aria-hidden="true"></p><p class="pin" data-w="cityB" aria-hidden="true"></p><p class="under" data-w="worldLine"></p></div>
+  </section>
+
+  <!-- sign up -->
+  <section class="join" id="signup" aria-labelledby="h-join" tabindex="-1">
+    <span id="preregister"></span>
+    <div class="in">
+      <h2 id="h-join" data-w="join"></h2>
+      <p class="new" data-w="joinLine"></p>
+      <form novalidate>
+        <label for="mail" data-w="mail"></label>
+        <div class="row">
+          <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="note">
+          <button type="submit" data-w="signup"></button>
+        </div>
+        <p class="hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+        <label class="news"><input name="news" type="checkbox"><span data-w="news"></span></label>
+        <p class="msg" role="status" aria-live="polite"></p>
+        <noscript><p class="msg bad" data-w="noscript"></p></noscript>
+      </form>
+      <p class="note" id="note"><span data-w="note"></span> <a href="{{root}}privacy/" data-w="privacyMore"></a></p>
+      <p class="code"><a href="{{root}}login/#invite" data-w="invite"></a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="last" data-w="last"></p>
+  <nav data-label="footLabel" aria-label="">
+    <a href="{{root}}diary/" data-w="diary"></a>
+    <a href="{{root}}early-access/" data-w="early"></a>
+    <a href="{{root}}privacy/" data-w="privacy"></a>
+    <a href="{{root}}terms/" data-w="terms"></a>
+    <a href="{{root}}login/" data-w="login"></a>
+    <a href="{{root}}delete-account/" data-w="remove"></a>
+  </nav>
+  <p class="c">© 2026 LetsMeetVerse</p>
+</footer>
+
+</body>
+</html>

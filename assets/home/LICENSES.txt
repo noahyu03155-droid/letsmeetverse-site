@@ -1,0 +1,5 @@
+Fonts: Barlow and Barlow Condensed, Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow), SIL Open Font License 1.1 (https://openfontlicense.org).
+Land outlines on the globe: Natural Earth (public domain), taken from the npm package world-atlas.
+Everything else (the two people, their hair and scarves, the coats, all pictures) is our own work from LetsMeetVerse.
+
+Chinese headline signs (voice-tc, voice-sc): made from Noto Sans CJK Black, Copyright 2014-2021 Adobe, SIL Open Font License 1.1, renamed and slanted.

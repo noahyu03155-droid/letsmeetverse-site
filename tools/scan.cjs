@@ -59,6 +59,7 @@ async function inspectFonts(cdp,selector){
 lab(async(make,base,browser)=>{
  const {validate,dictionary,names,disclosures}=await import('./coverage.mjs');
  const {locales,route}=await import('./copy.mjs');
+ const {homes}=await import('./home.mjs');
  const expectedArchive=JSON.parse(fs.readFileSync(path.join(root,'diary/archive.json'))).length;
  fs.mkdirSync(out);
  write('coverage.json',validate());
@@ -73,6 +74,7 @@ lab(async(make,base,browser)=>{
   page.on('request',req=>{if(req.url().includes('.mp4'))videos++});
   for(const lang of locales){
    for(const routeName of routes){
+    if(!routeName&&homes[lang])continue;   // the new front page has its own test, tools/home-check.cjs
     const url=route(lang)+routeName;
     const start=flags.length;
     const flag=reason=>flags.push({surface,url,reason});

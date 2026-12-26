@@ -146,6 +146,15 @@ if (menu) { addEventListener('click', e => { const a = e.target.closest && e.tar
 const PREVIEW = root.hasAttribute('data-preview');
 let API = 'https://play.letsmeetverse.com';
 if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { const a = new URLSearchParams(location.search).get('api'); if (a && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(a)) API = a; }
+// Only put a short campaign tag in the existing signup field. Never send the full query.
+const signupSource = () => {
+  const query = new URLSearchParams(location.search);
+  const tags = query.getAll(query.has('src') ? 'src' : 'utm_source');
+  if (tags.length !== 1) return 'site';
+  const tag = tags[0];
+  return /^[A-Za-z0-9][A-Za-z0-9_-]{0,23}$/.test(tag) && /[A-Za-z]/.test(tag) &&
+    !/(?:[0-9][_-]*){9}/.test(tag) ? tag : 'site';
+};
 const form = $('.join form'), mail = $('#mail'), msg = $('.join .msg'), send = $('.join button');
 const tell = (key, kind) => { msg.textContent = T[key]; msg.className = 'msg' + (kind ? ' ' + kind : ''); };
 let onJoin = () => {};
@@ -158,7 +167,7 @@ form.addEventListener('submit', async e => {
   send.disabled = true; tell('sending');
   let j = {};
   try {
-    const r = await fetch(API + '/api/prereg', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, lang: LANG === 'zh-Hans' ? 'zh' : LANG, news: form.elements.news.checked, website: form.elements.website.value, src: 'site' }) });
+    const r = await fetch(API + '/api/prereg', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, lang: LANG === 'zh-Hans' ? 'zh' : LANG, news: form.elements.news.checked, website: form.elements.website.value, src: signupSource() }) });
     j = await r.json().catch(() => ({}));
   } catch (_) { j = {}; }
   if (j.ok) { form.classList.add('ok'); tell(j.already ? 'already' : 'done', 'ok'); try { localStorage.setItem('lmv_prereg', '1'); } catch (_) {} onJoin(); }

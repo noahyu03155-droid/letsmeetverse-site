@@ -5,7 +5,7 @@
     <p>LetsMeetVerse is an independent online life-sim game, currently in Early Access. This page says what information the game and this website keep about you, why, and how to have it removed.</p>
     <h2>What we keep</h2>
     <ul>
-      <li><strong>Pre-registration.</strong> Your email address, the language you were reading in, whether you asked for news, and the date. If you pre-register with Google, we also keep your Google account ID and the fact that Google has verified the address.</li>
+      <li><strong>Pre-registration.</strong> Your email address, the language you were reading in, whether you asked for news, and the date. If you pre-register with Google, we also keep your Google account ID and the fact that Google has verified the address. If you pre-register by email through a link in one of our posts or ads, we save the link’s short tag (such as ig-story) with your registration to see which post or ad led to your registration and don’t use it for any other tracking.</li>
       <li><strong>Game account.</strong> Your username and character name; your password, stored only as a salted hash that we cannot read back; and your email address if you add one.</li>
       <li><strong>Google sign-in.</strong> If you sign in with Google, Google tells us your Google account ID, your email address and your first name. We never see your Google password, and we ask for no other Google data (no contacts, no files, no calendar).</li>
       <li><strong>What you do in the game.</strong> Your character, progress, belongings and in-game money; in-game photos and pictures you upload (for example to a billboard); and the chat and direct messages you send, which are stored so they can be delivered and so abuse can be dealt with.</li>

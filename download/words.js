@@ -3,9 +3,9 @@ export const native = ['English','简体中文','繁體中文','Español','日�
 export const words = Object.fromEntries(languages.map(l=>[l,{}]));
 for (const row of `
 language|Language|语言|語言|Idioma|言語|언어|Язык|Langue
-download|PC launch on December 31|电脑版 12 月 31 日开放|電腦版 12 月 31 日開放|Estreno en PC el 31 de diciembre|PC版は12月31日オープン|PC 버전 12월 31일 오픈|Версия для ПК выйдет 31 декабря|Sortie sur PC le 31 décembre
+download|PC launch on January 15|电脑版 1 月 15 日开放|電腦版 1 月 15 日開放|Estreno en PC el 15 de enero|PC版は1月15日オープン|PC 버전 1월 15일 오픈|Версия для ПК выйдет 15 января|Sortie sur PC le 15 janvier
 pcTitle|PC launch|电脑版|電腦版|Estreno en PC|PC版|PC 버전|Старт на ПК|Sortie sur PC
-date|December 31|12 月 31 日开放|12 月 31 日開放|31 de diciembre|12月31日オープン|12월 31일 오픈|31 декабря|31 décembre
+date|January 15|1 月 15 日开放|1 月 15 日開放|15 de enero|1月15日オープン|1월 15일 오픈|15 января|15 janvier
 pcText|Pre-register with your email. We’ll send invitations in batches.|用邮箱预约，我们会分批发送邀请邮件。|用電子信箱預約，我們會分批寄出邀請信。|Regístrate con tu correo. Enviaremos las invitaciones por tandas.|メールアドレスで事前登録すると、順次招待メールが届きます。|이메일로 사전 등록해 주세요. 초대장을 순차적으로 보내 드려요.|Запишитесь, указав электронную почту. Мы разошлём приглашения в несколько этапов.|Préinscrivez-vous avec votre adresse e-mail. Les invitations seront envoyées par vagues.
 join|Pre-register free|免费预约|免費預約|Prerregistro gratis|無料で事前登録|무료 사전 등록|Записаться бесплатно|Se préinscrire gratuitement
 day|Day|白天|白天|Día|昼|낮|День|Jour

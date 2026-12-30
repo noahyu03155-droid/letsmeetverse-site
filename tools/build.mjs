@@ -5,7 +5,7 @@ import {locales,route,labels,ui} from './copy.mjs';
 import {forms} from './forms.mjs';
 import {extras} from './extras.mjs';
 import {validate} from './coverage.mjs';
-import {homes,home as newHome} from './home.mjs';   // the front page of 31 December 2026, in the languages it speaks
+import {homes,home as newHome} from './home.mjs';   // the front page of 15 January 2027, in the languages it speaks
 const read = path => readFileSync(path,'utf8').trim();
 const save = (p,value) => {mkdirSync(dirname(p),{recursive:true});writeFileSync(p,value.trim()+'\n')};
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');

@@ -1,4 +1,4 @@
-// Front pages for 31 December 2026. Each locale has a complete WORDS entry in home.js.
+// Front pages for 15 January 2027. Each locale has a complete WORDS entry in home.js.
 import {readFileSync} from 'node:fs';
 const read = path => readFileSync(new URL('../'+path,import.meta.url),'utf8');
 export const homes = {

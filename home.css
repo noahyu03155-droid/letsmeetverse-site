@@ -4,8 +4,8 @@
 @font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(assets/home/fonts/barlow-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(assets/home/fonts/barlow-latin-600-normal.woff2) format("woff2")}
 /* Chinese: the same heavy slanted voice, only the signs that are used (made from Noto Sans CJK Black) */
-@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2) format("woff2")}
-@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2) format("woff2")}
+@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2?v=soon193) format("woff2")}
+@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2?v=soon193) format("woff2")}
 :root{--night:#121026;--snow:#fff;--dusk:#ffa370;--neon:#99b0ff;--soft:#c3bde0;--side:max(clamp(20px,4vw,64px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--top:env(safe-area-inset-top,0px);--voice:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--read:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 :lang(zh-Hant){--voice:"Barlow Condensed","LMV Voice TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--read:"Barlow","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}

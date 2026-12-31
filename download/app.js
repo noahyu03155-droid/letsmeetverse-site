@@ -1,4 +1,4 @@
-import {languages,native,words} from './words.js?v=20261225b';
+import {languages,native,words} from './words.js?v=soon193';
 
 function match(value){
   const v=value?.toLowerCase();

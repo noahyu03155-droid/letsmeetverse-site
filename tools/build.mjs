@@ -46,7 +46,7 @@ for (const [i,l] of locales.entries()) {
  const code=`<a class="invite" href="${root}login/#invite">${t.invite}${svg('next')}</a>`;
  const entry=(item,old=false)=>`<article${old?` data-topics="${item.tags.join(' ')}"`:` id="entry-${item.date}"`}${item.portrait?' class="portrait"':''}>${item.portrait?'<div>':''}${date(item.date)}<h2>${esc(item.title[l])}</h2>
 ${item.body[l].map(p=>`<p>${esc(p)}</p>`).join('\n')}${item.portrait?'</div>':''}
-${item.film?`<figure><video preload="none" playsinline controls poster="/assets/home/places/${item.film==='after-rain'?'mong-kok':'santa-monica'}${item.portrait?'-tall':''}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
+${item.film?`<figure><video preload="none" playsinline controls poster="${item.poster?assets+item.film:'/assets/home/places/'+(item.film==='after-rain'?'mong-kok':'santa-monica')+(item.portrait?'-tall':'')}.webp" src="${assets}${item.film}.mp4" aria-label="${esc(t.preview+' · '+item.title[l])}"></video><figcaption>${t.preview}</figcaption></figure>`:''}</article>`;
  const issueDate=new Intl.DateTimeFormat(l,{month:'short',day:'numeric',timeZone:'UTC'});
  const contents=entries.map(item=>`<a href="#entry-${item.date}" aria-label="${esc(item.title[l])}"><time datetime="${item.date}">${issueDate.format(new Date(item.date+'T12:00Z'))}</time><span>${esc(item.title[l])}</span></a>`).join('\n');
  const diary=`<div class="diary">

@@ -1,5 +1,220 @@
 [
   {
+    "date": "2026-12-31",
+    "title": {
+      "en": "Two cities, one snowfall",
+      "zh-Hans": "两座城市，同一场雪",
+      "zh-Hant": "兩個城市，同一場雪",
+      "es": "Dos ciudades, la misma nieve",
+      "ja": "ふたつの街に、同じ雪",
+      "ko": "두 도시에 내리는 같은 눈",
+      "ru": "Один снег на два города",
+      "fr": "Deux villes, la même neige"
+    },
+    "body": {
+      "en": [
+        "It’s the last night of the year, and it’s snowing in both places at once. In Mong Kok, the goldfish shops on Tung Choi Street are still open. A red taxi rolls past, and the light from the tanks shines on the wet road.",
+        "One street over, the market lane is finally as narrow as it should be. There are stalls on both sides, bamboo scaffolding overhead and a fish ball stand at the corner with its prices on a board.",
+        "In Santa Monica, there’s now an ice rink under the trees, right by the pier. And in our test build you can buy furniture for your apartment, put it wherever you like and have a friend over to sit on the sofa.",
+        "Happy New Year from both sides of the Pacific."
+      ],
+      "zh-Hans": [
+        "今年最后一个晚上，两边同时在下雪。旺角通菜街的金鱼店还没打烊，一辆红色出租车慢慢开过，鱼缸的光映在湿漉漉的路面上。",
+        "隔一条街的集市，终于和真的一样窄：两边都是摊位，头顶是竹棚，街角的鱼蛋档把价钱写在牌子上。",
+        "圣莫尼卡这边，码头旁的树下多了一个溜冰场。在测试版里，你也可以给公寓买家具了：想放哪里就放哪里，再叫朋友来沙发上坐坐。",
+        "太平洋两岸的朋友，新年快乐。"
+      ],
+      "zh-Hant": [
+        "今年最後一個晚上，兩邊同時在下雪。旺角通菜街的金魚店還沒打烊，一輛紅色的士慢慢開過，魚缸的光映在濕濕的路面上。",
+        "隔一條街的市集，終於和真的一樣窄：兩邊都是攤位，頭頂是竹棚，街角的魚蛋檔把價錢寫在牌子上。",
+        "聖塔莫尼卡這邊，碼頭旁的樹下多了一個溜冰場。在測試版裡，你也可以替公寓買家具了：想放哪裡就放哪裡，再找朋友來沙發上坐坐。",
+        "太平洋兩岸的朋友，新年快樂。"
+      ],
+      "es": [
+        "Es la última noche del año y nieva en los dos sitios a la vez. En Mong Kok, las tiendas de peces de colores de Tung Choi Street siguen abiertas. Pasa despacio un taxi rojo y la luz de los acuarios se refleja en el asfalto mojado.",
+        "Una calle más allá, el mercado por fin es tan estrecho como debe ser: puestos a ambos lados, andamios de bambú sobre la cabeza y, en la esquina, un puesto de bolitas de pescado con los precios en un cartel.",
+        "En Santa Monica hay ahora una pista de hielo bajo los árboles, junto al muelle. Y en nuestra versión de prueba ya puedes comprar muebles para tu apartamento, ponerlos donde quieras e invitar a alguien a sentarse en el sofá.",
+        "Feliz Año Nuevo desde las dos orillas del Pacífico."
+      ],
+      "ja": [
+        "今年最後の夜、ふたつの街に同時に雪が降っています。旺角の通菜街では、金魚屋さんがまだ営業中。赤いタクシーがゆっくり通り過ぎ、水槽の明かりがぬれた路面に映ります。",
+        "一本隣の市場通りは、ようやく本物と同じくらい狭くなりました。両側に屋台が並び、頭の上には竹の足場。角のフィッシュボールの屋台には、値段を書いた札が立っています。",
+        "サンタモニカでは、桟橋のそばの木の下にスケートリンクができました。テスト版では、アパートの家具も買えるようになりました。好きな場所に置いて、友だちを呼んで、ソファに座ってもらえます。",
+        "太平洋の両側から、よいお年を。"
+      ],
+      "ko": [
+        "올해의 마지막 밤, 두 도시에 동시에 눈이 내려요. 몽콕 퉁초이 거리의 금붕어 가게들은 아직 문을 열고 있어요. 빨간 택시가 천천히 지나가고, 수조 불빛이 젖은 길 위에 비쳐요.",
+        "한 블록 옆 시장 골목은 이제야 진짜처럼 좁아졌어요. 양쪽으로 노점이 늘어서 있고, 머리 위에는 대나무 비계가 있어요. 모퉁이 피시볼 가게에는 가격표도 서 있어요.",
+        "산타모니카에는 부두 옆 나무 아래에 아이스링크가 생겼어요. 테스트 버전에서는 아파트에 놓을 가구도 살 수 있어요. 마음에 드는 자리에 놓고, 친구를 불러 소파에 함께 앉아 보세요.",
+        "태평양 양쪽에서 새해 인사를 보내요. 새해 복 많이 받으세요."
+      ],
+      "ru": [
+        "Последний вечер года, и снег идёт сразу в двух городах. В Монгкоке на улице Тунчой ещё открыты лавки с золотыми рыбками. Мимо медленно проезжает красное такси, и свет аквариумов отражается в мокром асфальте.",
+        "На соседней улице рынок наконец стал таким же тесным, как в жизни: прилавки с обеих сторон, над головой бамбуковые леса, а на углу лавка с рыбными шариками и ценами на табличке.",
+        "В Санта-Монике под деревьями у самого пирса появился каток. А в тестовой версии уже можно купить мебель для квартиры, поставить её куда захочется и позвать друзей посидеть на диване.",
+        "С Новым годом с обоих берегов Тихого океана!"
+      ],
+      "fr": [
+        "C’est le dernier soir de l’année et il neige dans les deux villes à la fois. À Mong Kok, les boutiques de poissons rouges de Tung Choi Street sont encore ouvertes. Un taxi rouge passe au ralenti et la lumière des aquariums se reflète sur la chaussée mouillée.",
+        "Une rue plus loin, le marché est enfin aussi étroit qu’il devait l’être : des étals de chaque côté, des échafaudages en bambou au-dessus de la tête et, au coin, un stand de boulettes de poisson avec ses prix sur un panneau.",
+        "À Santa Monica, il y a maintenant une patinoire sous les arbres, tout près de la jetée. Et dans notre version de test, vous pouvez déjà acheter des meubles pour votre appartement, les placer où vous voulez et inviter quelqu’un à s’asseoir sur le canapé.",
+        "Bonne année, des deux rives du Pacifique."
+      ]
+    },
+    "film": "two-cities-one-snow",
+    "poster": true
+  },
+  {
+    "date": "2026-12-30",
+    "title": {
+      "en": "Front row",
+      "zh-Hans": "第一排",
+      "zh-Hant": "第一排",
+      "es": "Primera fila",
+      "ja": "最前列",
+      "ko": "맨 앞자리",
+      "ru": "Первый ряд",
+      "fr": "Au premier rang"
+    },
+    "body": {
+      "en": [
+        "We sat in the first car of the coaster and held on. You can see the whole pier from the top, with the wheel on one side and the ocean on the other. Then it drops.",
+        "If we end up on the same pier, save me a seat."
+      ],
+      "zh-Hans": [
+        "我们坐上过山车的第一节车厢。爬到最高点，整个码头都看得到，一边是摩天轮，一边是海。然后就往下冲了。",
+        "要是哪天在同一个码头遇见，帮我留个位子。"
+      ],
+      "zh-Hant": [
+        "我們坐上雲霄飛車的第一節車廂。爬到最高點，整個碼頭都看得到，一邊是摩天輪，一邊是海。然後就往下衝了。",
+        "如果哪天在同一個碼頭遇到，幫我留個位子。"
+      ],
+      "es": [
+        "Nos sentamos en el primer vagón de la montaña rusa y nos agarramos fuerte. Desde arriba se ve todo el muelle, con la noria a un lado y el océano al otro. Y entonces cae.",
+        "Si un día coincidimos en el mismo muelle, guárdame un sitio."
+      ],
+      "ja": [
+        "ジェットコースターの先頭車両に乗ってみました。いちばん高いところからは、桟橋がまるごと見渡せます。片側には観覧車、もう片側には海。そこから一気に下ります。",
+        "いつか同じ桟橋で会えたら、席を取っておいてください。"
+      ],
+      "ko": [
+        "롤러코스터 맨 앞 칸에 앉아 봤어요. 꼭대기에서는 부두가 한눈에 보여요. 한쪽에는 대관람차, 다른 한쪽에는 바다. 그리고 바로 떨어져요.",
+        "언젠가 같은 부두에서 만나면 제 자리도 맡아 주세요."
+      ],
+      "ru": [
+        "Мы сели в первый вагончик американских горок и покрепче взялись за поручень. Сверху виден весь пирс: с одной стороны колесо обозрения, с другой океан. А потом спуск.",
+        "Если окажемся на одном пирсе, займите мне место."
+      ],
+      "fr": [
+        "Nous nous sommes assis dans le premier wagon des montagnes russes et nous nous sommes bien accrochés. Du sommet, on voit toute la jetée, la grande roue d’un côté et l’océan de l’autre. Et puis ça descend.",
+        "Si on se retrouve un jour sur la même jetée, gardez-moi une place."
+      ]
+    },
+    "film": "front-row",
+    "portrait": true,
+    "poster": true
+  },
+  {
+    "date": "2026-12-29",
+    "title": {
+      "en": "A little after six",
+      "zh-Hans": "六点多",
+      "zh-Hant": "六點多",
+      "es": "Poco después de las seis",
+      "ja": "6時をまわったころ",
+      "ko": "여섯 시가 조금 넘은 시간",
+      "ru": "Чуть больше шести",
+      "fr": "Un peu après six heures"
+    },
+    "body": {
+      "en": [
+        "Mong Kok, a little after six. The sky is still blue and every sign is already on.",
+        "There’s snow on the crossing and on the roofs of the taxis. Look up and you’ll find a bookshop upstairs and a photo studio across the road."
+      ],
+      "zh-Hans": [
+        "旺角，傍晚六点多。天还是蓝的，招牌已经全亮了。",
+        "斑马线上有雪，出租车顶上也有雪。抬头看，楼上有书店，对面是照相馆。"
+      ],
+      "zh-Hant": [
+        "旺角，傍晚六點多。天還是藍的，招牌已經全亮了。",
+        "斑馬線上有雪，的士頂上也有雪。抬頭看，樓上有書店，對面是照相館。"
+      ],
+      "es": [
+        "Mong Kok, poco después de las seis. El cielo sigue azul y todos los letreros ya están encendidos.",
+        "Hay nieve en el paso de peatones y en el techo de los taxis. Si miras hacia arriba, verás una librería en el piso de arriba y, enfrente, un estudio de fotografía."
+      ],
+      "ja": [
+        "旺角、夕方6時をまわったころ。空はまだ青く、看板はもう全部ついています。",
+        "横断歩道にも、タクシーの屋根にも雪。見上げると、上の階に本屋さん、向かいには写真館があります。"
+      ],
+      "ko": [
+        "저녁 여섯 시가 조금 넘은 몽콕. 하늘은 아직 파랗고 간판은 벌써 다 켜졌어요.",
+        "횡단보도에도 택시 지붕에도 눈이 쌓였어요. 고개를 들면 위층에 서점이, 길 건너에는 사진관이 보여요."
+      ],
+      "ru": [
+        "Монгкок, начало седьмого вечера. Небо ещё синее, а все вывески уже горят.",
+        "Снег лежит на переходе и на крышах такси. Поднимите голову: на втором этаже книжный магазин, а напротив фотоателье."
+      ],
+      "fr": [
+        "Mong Kok, un peu après six heures du soir. Le ciel est encore bleu et toutes les enseignes sont déjà allumées.",
+        "Il y a de la neige sur le passage piéton et sur le toit des taxis. Levez les yeux : une librairie à l’étage et, en face, un studio photo."
+      ]
+    },
+    "film": "a-little-after-six",
+    "portrait": true,
+    "poster": true
+  },
+  {
+    "date": "2026-12-28",
+    "title": {
+      "en": "Snow on the pier",
+      "zh-Hans": "码头下雪了",
+      "zh-Hant": "碼頭下雪了",
+      "es": "Nieve en el muelle",
+      "ja": "桟橋に雪",
+      "ko": "부두에 내린 눈",
+      "ru": "Снег на пирсе",
+      "fr": "De la neige sur la jetée"
+    },
+    "body": {
+      "en": [
+        "It doesn’t snow in Santa Monica. We wanted to see it anyway.",
+        "So it settles on the boards, on the coaster track and on the roofs of the stands, and the wheel keeps turning."
+      ],
+      "zh-Hans": [
+        "圣莫尼卡是不下雪的，但我们就是想看看。",
+        "雪落在木板路上、过山车的轨道上、小摊的屋顶上，摩天轮还是照样转。"
+      ],
+      "zh-Hant": [
+        "聖塔莫尼卡是不下雪的，但我們就是想看看。",
+        "雪落在木板路上、雲霄飛車的軌道上、小攤的屋頂上，摩天輪還是照樣轉。"
+      ],
+      "es": [
+        "En Santa Monica no nieva. Aun así, queríamos verlo.",
+        "La nieve se posa en las tablas, en los raíles de la montaña rusa y en los tejados de los puestos, y la noria sigue girando."
+      ],
+      "ja": [
+        "サンタモニカに雪は降りません。それでも、見てみたかったのです。",
+        "雪は桟橋の板にも、コースターのレールにも、屋台の屋根にも積もり、観覧車はいつもどおり回っています。"
+      ],
+      "ko": [
+        "산타모니카에는 눈이 오지 않아요. 그래도 한번 보고 싶었어요.",
+        "눈은 나무 바닥에도, 롤러코스터 레일에도, 가판대 지붕에도 쌓이고, 대관람차는 여전히 돌아가요."
+      ],
+      "ru": [
+        "В Санта-Монике не бывает снега. А нам всё равно хотелось посмотреть.",
+        "Он ложится на доски, на рельсы горок и на крыши киосков, а колесо обозрения всё крутится."
+      ],
+      "fr": [
+        "Il ne neige jamais à Santa Monica. Nous avions quand même envie de voir ça.",
+        "La neige se pose sur les planches, sur les rails des montagnes russes et sur le toit des stands, et la grande roue continue de tourner."
+      ]
+    },
+    "film": "snow-on-the-pier",
+    "portrait": true,
+    "poster": true
+  },
+  {
     "date": "2026-12-17",
     "title": {
       "en": "Which stall first?",

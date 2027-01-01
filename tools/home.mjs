@@ -23,7 +23,7 @@ export function home(lang,{root,canonical,hreflang,languages}) {
  const [own,short,oglocale] = homes[lang], given = {lang,root,canonical,hreflang,languages,own,short,oglocale,gap:lang.startsWith('zh') || lang==='ja'?'':' '};
  return page
   .replace('<b>11,654 km</b>',()=>'<b>'+new Intl.NumberFormat(lang).format(11654)+' '+word('km')+'</b>')
-  .replace(/(<(\w+)[^>]*\sdata-w="(\w+)"[^>]*>)(<\/\2>)/g,(_,open,tag,key,close)=>open+word(key)+close)
+  .replace(/(<(\w+)[^>]*\sdata-w="(\w+)"[^>]*>)(<\/\2>)/g,(_,open,tag,key,close)=>open+(/class="name"/.test(open)?word(key).replace(/&nbsp;|\u00a0/g,' '):word(key))+close)   // phones put the two words of a big name on two lines
   .replace(/alt="" data-alt="(\w+)"/g,(_,key)=>`alt="${word(key)}" data-alt="${key}"`)
   .replace(/data-label="(\w+)" aria-label=""/g,(_,key)=>`data-label="${key}" aria-label="${word(key)}${key==='language'?' · '+own:''}"`)
   .replace(/\{\{(\w+)\}\}/g,(_,key)=>given[key]??word(key));

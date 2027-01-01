@@ -4,8 +4,8 @@
 @font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(assets/home/fonts/barlow-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(assets/home/fonts/barlow-latin-600-normal.woff2) format("woff2")}
 /* Chinese: the same heavy slanted voice, only the signs that are used (made from Noto Sans CJK Black) */
-@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2?v=soon193) format("woff2")}
-@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2?v=soon193) format("woff2")}
+@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2?v=gift0101) format("woff2")}
+@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2?v=gift0101) format("woff2")}
 :root{--night:#121026;--snow:#fff;--dusk:#ffa370;--neon:#99b0ff;--soft:#c3bde0;--side:max(clamp(20px,4vw,64px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--top:env(safe-area-inset-top,0px);--voice:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--read:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 :lang(zh-Hant){--voice:"Barlow Condensed","LMV Voice TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--read:"Barlow","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
@@ -100,7 +100,7 @@ body::after{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;opac
 #preregister{position:absolute;top:0}
 .in{width:min(560px,100%);text-align:center}
 .in h2{font:italic 800 clamp(62px,min(9vw,17vh),150px)/.9 var(--voice);letter-spacing:-.018em;margin:0 -24vw}
-.new{margin-top:.5em;font:700 clamp(23px,2.3vw,36px)/1.15 var(--voice)}
+.new{margin-top:.5em;font:700 clamp(23px,2.3vw,36px)/1.15 var(--voice);text-wrap:balance}
 form{margin-top:clamp(28px,4.4vh,44px);text-align:left}
 form>label:first-child{display:block;font-weight:600;margin-bottom:8px}
 .row{display:flex;gap:10px}
@@ -175,6 +175,58 @@ form.ok~.code{text-align:center}
   :lang(zh) .first{bottom:calc(clamp(28px,5vh,56px) + 3.1em)}
   :lang(zh) .line,:lang(zh) .mk .line{max-width:15em}
 }
+
+/* the gift: a free glass skateboard for signing up before 15 January 2027. html.gifting is set by home.js until that day */
+html:not(.gifting) .only-gift{display:none}
+.say .only-gift{margin-top:.5em;font-weight:600}
+.say .only-gift a{pointer-events:auto}
+.join .only-gift+.new{font:400 clamp(17px,1.3vw,20px)/1.5 var(--read)}
+html:has(.gift[open]){overflow:hidden;scrollbar-gutter:stable}
+.gift{--pad:clamp(28px,4vw,52px);width:min(1120px,100vw - 48px);height:min(630px,100vh - 48px);height:min(630px,100svh - 48px);max-width:none;max-height:none;padding:0;border:0;border-radius:10px;overflow:hidden;background:#030d1a;color:var(--snow);box-shadow:0 30px 120px #000a}
+.gift::backdrop{background:#0c0a1cb8;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+.look,.look img,.look video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.look video{opacity:0;transition:opacity .5s}      /* the first picture of the film is the still: nobody sees the change */
+.look .plays{opacity:1}
+.look{overflow:hidden;z-index:0}
+.look::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#030d1a 24%,#030d1ae0 40%,transparent 57%)}
+.give{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;width:min(54%,560px);height:100%;padding:var(--pad) 0 var(--pad) var(--pad)}
+.gift h2{font:italic 800 clamp(38px,min(4.9vw,9.4vh),68px)/.94 var(--voice);letter-spacing:-.014em;text-wrap:balance}
+.gift h2 span{display:block}
+.gift h2:focus{outline:0}
+.give>p:not(.note){margin-top:16px;font-size:18px;line-height:1.45;text-wrap:pretty}
+.gift form{margin-top:22px}
+.gift .note{margin-top:4px;font-size:14px;line-height:1.45}
+.gift .note span{display:block}
+.gift .note a{white-space:normal}
+.gift form.ok+.note{text-align:left}
+.gift form.ok{text-align:left}
+.gift .c{position:absolute;z-index:1;right:16px;bottom:12px;font-size:13px;color:#fffc;text-shadow:0 0 6px #000}
+.gift form[method]{position:absolute;z-index:2;right:12px;top:12px;margin:0}
+.shut{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;background:#0c0a1c73;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.shut:hover{background:#0c0a1cb3}
+.shut::before,.shut::after{content:"";grid-area:1/1;width:18px;height:2px;border-radius:1px;background:var(--snow);transform:rotate(45deg)}
+.shut::after{transform:rotate(-45deg)}
+@media (max-aspect-ratio:85/100){
+  .gift{--pad:20px;width:min(100vw - 24px,460px);height:fit-content;max-height:calc(100vh - 24px);max-height:calc(100svh - 24px);overflow-y:auto}
+  .look{inset:0 0 auto;height:auto;aspect-ratio:1080/1600}
+  .look::before{background:linear-gradient(transparent 40%,#030d1acc 56%,#030d1a 72%)}
+  .give{width:auto;height:auto;padding:min(77%,38vh) var(--pad) var(--pad)}
+  .gift h2{font-size:clamp(30px,min(11.6vw,6.2vh),54px)}
+  .give>p:not(.note){margin-top:10px;font-size:16px;line-height:1.4}
+  .gift form{margin-top:14px}
+  .gift .c{top:14px;right:auto;left:16px;bottom:auto}
+}
+/* one entrance: the window comes up, the picture settles, light runs once along the glass */
+@media (prefers-reduced-motion:no-preference){
+  .gift[open]{animation:gift-up .6s cubic-bezier(.2,.8,.2,1)}
+  .gift[open]::backdrop{animation:gift-dim .5s}
+  .gift[open] :is(.look img,.look video){animation:gift-near 1.8s cubic-bezier(.2,.8,.2,1)}
+  .gift[open] .look::after{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(112deg,transparent 44%,#fff5 49.5%,#fff8 50%,#fff3 51%,transparent 57%);mix-blend-mode:soft-light;transform:translateX(70%);animation:gift-light 1.5s .5s cubic-bezier(.4,0,.2,1)}
+}
+@keyframes gift-up{from{opacity:0;transform:translateY(34px)}}
+@keyframes gift-dim{from{opacity:0}}
+@keyframes gift-near{from{transform:scale(1.1)}}
+@keyframes gift-light{from{transform:translateX(-70%)}}
 
 /* no motion wanted: two still moments instead of a long approach */
 @media (prefers-reduced-motion:reduce){.hero{height:230vh}.places{height:220vh}.world{height:100vh}.say,.what,.pull,.who,.bar,.ring{transition:none}}
@@ -279,6 +331,34 @@ html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .
 html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .what .sr{font-size:min(11vw,116px);line-height:1.12;text-wrap:balance}
 @media (max-aspect-ratio:85/100){
   html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]):is(.flat,:not(.js)) .first{top:auto;bottom:calc(100vh + clamp(28px,5vh,56px) + 4.15em)}
+}
+
+/* the gift window in the other languages */
+:lang(zh) .gift h2{font-size:clamp(30px,min(3.9vw,7.6vh),54px);line-height:1.14}
+:lang(zh) .join .only-gift+.new{font-size:clamp(17px,1.3vw,20px);font-weight:400}
+html:is([lang=ja],[lang=ko]) .gift h2{font-size:clamp(24px,min(2.8vw,6.2vh),40px);line-height:1.2}
+html[lang=ja] .gift h2{text-wrap:wrap;word-break:auto-phrase}
+html[lang=ru] .gift h2{font-size:clamp(28px,min(3.5vw,7vh),48px);line-height:1.04}
+html:is([lang=es],[lang=fr]) .gift h2{font-size:clamp(34px,min(4.3vw,8.4vh),60px)}
+html:is([lang=ja],[lang=ko],[lang=ru]) .join .only-gift+.new{font-size:clamp(17px,1.3vw,20px);font-weight:400}
+@media (max-aspect-ratio:85/100){
+  :lang(zh) .gift h2{font-size:clamp(25px,min(8.6vw,5.2vh),44px)}
+  html:is([lang=ja],[lang=ko]) .gift h2{font-size:clamp(19px,min(6.5vw,3.9vh),33px)}
+  html[lang=ru] .gift h2{font-size:clamp(24px,min(7.6vw,4.2vh),38px)}
+  html:is([lang=es],[lang=fr]) .gift h2{font-size:clamp(27px,min(9.6vw,5.2vh),46px)}
+}
+
+/* a phone on its side */
+@media (min-aspect-ratio:85/100) and (max-height:500px){
+  .gift{--pad:22px;width:min(1120px,100vw - 24px);height:calc(100vh - 20px);height:calc(100svh - 20px)}
+  .give{overflow-y:auto;justify-content:safe center;padding-block:12px}
+  html[lang] .gift h2{font-size:clamp(20px,7.2vh,32px)}
+  .give>p:not(.note){margin-top:7px;font-size:15px;line-height:1.35}
+  .gift form{margin-top:9px}
+  .gift form>label:first-child{margin-bottom:4px;font-size:15px}
+  .gift input[type=email]{padding:11px 14px}
+  html[lang] .gift .row button{font-size:20px;padding-block:0 2px}
+  .gift .msg{min-height:0;margin-top:5px}
 }
 
 /* Pacific lockup. Keep the original localized link name available to assistive technology. */

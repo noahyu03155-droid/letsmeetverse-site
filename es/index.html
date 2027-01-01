@@ -72,6 +72,7 @@
       <div class="say">
         <h1 id="h1" data-w="h1">El mundo, más cerca.</h1>
         <p><span data-w="lead">Un simulador de vida social para PC.</span> <span data-w="opens">Muy pronto.</span></p>
+        <p class="only-gift"><a href="#signup" data-w="giftShort">Apúntate antes del 15 de enero y llévate gratis un skate de cristal.</a></p>
       </div>
       <p class="pull" data-w="pull" aria-hidden="true">Desplázate para acercarlos</p>
       <div class="what">
@@ -115,8 +116,9 @@
     <span id="preregister"></span>
     <div class="in">
       <h2 id="h-join" data-w="join">Muy pronto.</h2>
+      <p class="new only-gift" data-w="giftShort">Apúntate antes del 15 de enero y llévate gratis un skate de cristal.</p>
       <p class="new" data-w="joinLine">Recibe tu invitación por correo.</p>
-      <form novalidate>
+      <form class="sign" novalidate>
         <label for="mail" data-w="mail">Tu correo electrónico</label>
         <div class="row">
           <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="note">
@@ -145,6 +147,30 @@
   </nav>
   <p class="c">© 2026 LetsMeetVerse</p>
 </footer>
+
+<!-- the gift window: home.js opens it, and only before 15 January 2027 -->
+<dialog class="gift" aria-labelledby="h-gift">
+  <div class="look">
+    <picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/gift/glass-tall.webp" width="1080" height="1600"><img src="/assets/home/gift/glass.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Un skate de cristal transparente clavado en la nieve de noche, con las luces de neón brillando a través de él." data-alt="giftAlt"></picture>
+    <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+  </div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label="Cerrar"></button></form>
+  <div class="give">
+    <h2 id="h-gift" tabindex="-1" autofocus><span data-w="giftWhen">Apúntate antes del 15/1.</span> <span data-w="gift">Llévate gratis un skate de cristal.</span></h2>
+    <p data-w="giftLine">Edición limitada y numerada, solo para quien se apunte antes del 15 de enero. Entra a partir de ese día y el tuyo te estará esperando.</p>
+    <form class="sign" novalidate>
+      <label for="mail-gift" data-w="mail">Tu correo electrónico</label>
+      <div class="row">
+        <input id="mail-gift" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="ends">
+        <button type="submit" data-w="signup">Apuntarme</button>
+      </div>
+      <p class="hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="note"><span id="ends" data-w="giftEnds">Hasta el 14 de enero a las 23:59, hora de Los Ángeles.</span> <a href="/es/privacy/" data-w="privacyMore">Cómo usamos tu correo</a></p>
+  </div>
+  <p class="c" data-w="giftPic">Imagen de diseño</p>
+</dialog>
 
 </body>
 </html>

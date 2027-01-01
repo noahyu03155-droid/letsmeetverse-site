@@ -38,7 +38,7 @@ def collect(locale):
     paths=[d/'index.html',d/'404.html',*[d/p/'index.html' for p in ['diary','login','terms','privacy','delete-account','early-access']]]
     for p in paths:
         text=p.read_text(encoding='utf8')
-        if '/home.css' not in text:r.feed(text)   # the new front page brings its own fonts
+        if '/home.css' not in text or locale in ('ja','ko'):r.feed(text)   # the front page brings its own fonts, but shares these two
     return {ord(c) for c in r.text if not c.isspace() and c not in '\u200b\ufeff'}
 sets={l:collect(l) for l in ['en',*cjk,'es','fr','ru']}
 if args.sources:

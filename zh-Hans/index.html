@@ -72,6 +72,7 @@
       <div class="say">
         <h1 id="h1" data-w="h1">把世界拉近一点</h1>
         <p><span data-w="lead">PC 社交生活模拟游戏。</span><span data-w="opens">即将开幕。</span></p>
+        <p class="only-gift"><a href="#signup" data-w="giftShort">1/15 前预约，免费送你一块玻璃滑板。</a></p>
       </div>
       <p class="pull" data-w="pull" aria-hidden="true">往下滑，让他们靠近</p>
       <div class="what">
@@ -115,8 +116,9 @@
     <span id="preregister"></span>
     <div class="in">
       <h2 id="h-join" data-w="join">即将开幕。</h2>
+      <p class="new only-gift" data-w="giftShort">1/15 前预约，免费送你一块玻璃滑板。</p>
       <p class="new" data-w="joinLine">留下邮箱，我们会把邀请发给你。</p>
-      <form novalidate>
+      <form class="sign" novalidate>
         <label for="mail" data-w="mail">你的邮箱</label>
         <div class="row">
           <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="note">
@@ -145,6 +147,30 @@
   </nav>
   <p class="c">© 2026 LetsMeetVerse</p>
 </footer>
+
+<!-- the gift window: home.js opens it, and only before 15 January 2027 -->
+<dialog class="gift" aria-labelledby="h-gift">
+  <div class="look">
+    <picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/gift/glass-tall.webp" width="1080" height="1600"><img src="/assets/home/gift/glass.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="一块用透明玻璃做的滑板，夜里插在雪中，霓虹招牌的光从玻璃里透出来。" data-alt="giftAlt"></picture>
+    <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+  </div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label="关闭"></button></form>
+  <div class="give">
+    <h2 id="h-gift" tabindex="-1" autofocus><span data-w="giftWhen">1/15 前预约，</span><span data-w="gift">送你一块玻璃滑板。</span></h2>
+    <p data-w="giftLine">限量版，每块都有自己的编号，只给 1/15 前预约的人。1/15 起登录，你那块已经在等你。</p>
+    <form class="sign" novalidate>
+      <label for="mail-gift" data-w="mail">你的邮箱</label>
+      <div class="row">
+        <input id="mail-gift" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="ends">
+        <button type="submit" data-w="signup">预约</button>
+      </div>
+      <p class="hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="note"><span id="ends" data-w="giftEnds">截止：洛杉矶时间 1 月 14 日晚上 11:59。</span> <a href="/zh-Hans/privacy/" data-w="privacyMore">我们怎样使用你的邮箱</a></p>
+  </div>
+  <p class="c" data-w="giftPic">设计图</p>
+</dialog>
 
 </body>
 </html>

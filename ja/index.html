@@ -72,6 +72,7 @@
       <div class="say">
         <h1 id="h1" data-w="h1">世界を、もっと近くに。</h1>
         <p><span data-w="lead">PC向けソーシャルライフシミュレーション。</span><span data-w="opens">まもなくオープン。</span></p>
+        <p class="only-gift"><a href="#signup" data-w="giftShort">1/14までの事前登録で、ガラスのスケートボードを無料でプレゼント。</a></p>
       </div>
       <p class="pull" data-w="pull" aria-hidden="true">スクロールで、ふたりの距離が縮まる</p>
       <div class="what">
@@ -115,8 +116,9 @@
     <span id="preregister"></span>
     <div class="in">
       <h2 id="h-join" data-w="join">まもなくオープン。</h2>
+      <p class="new only-gift" data-w="giftShort">1/14までの事前登録で、ガラスのスケートボードを無料でプレゼント。</p>
       <p class="new" data-w="joinLine">メールで招待状をお届けします。</p>
-      <form novalidate>
+      <form class="sign" novalidate>
         <label for="mail" data-w="mail">メールアドレス</label>
         <div class="row">
           <input id="mail" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="note">
@@ -145,6 +147,30 @@
   </nav>
   <p class="c">© 2026 LetsMeetVerse</p>
 </footer>
+
+<!-- the gift window: home.js opens it, and only before 15 January 2027 -->
+<dialog class="gift" aria-labelledby="h-gift">
+  <div class="look">
+    <picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/gift/glass-tall.webp" width="1080" height="1600"><img src="/assets/home/gift/glass.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="夜の雪に立つ、透明なガラスのスケートボード。ネオンの光がガラスを通り抜けている。" data-alt="giftAlt"></picture>
+    <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+  </div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label="閉じる"></button></form>
+  <div class="give">
+    <h2 id="h-gift" tabindex="-1" autofocus><span data-w="giftWhen">1/14までの事前登録で、</span><span data-w="gift">ガラスのスケートボードをプレゼント。</span></h2>
+    <p data-w="giftLine">1枚ごとに番号が入った限定版。1/14までに登録した方だけのものです。1/15以降にログインすると受け取れます。</p>
+    <form class="sign" novalidate>
+      <label for="mail-gift" data-w="mail">メールアドレス</label>
+      <div class="row">
+        <input id="mail-gift" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="ends">
+        <button type="submit" data-w="signup">事前登録</button>
+      </div>
+      <p class="hp" aria-hidden="true"><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+      <p class="msg" role="status" aria-live="polite"></p>
+    </form>
+    <p class="note"><span id="ends" data-w="giftEnds">受付は1月14日23:59まで（ロサンゼルス時間）。</span> <a href="/ja/privacy/" data-w="privacyMore">メールアドレスの利用目的</a></p>
+  </div>
+  <p class="c" data-w="giftPic">デザイン画像</p>
+</dialog>
 
 </body>
 </html>

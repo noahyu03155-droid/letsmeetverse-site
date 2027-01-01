@@ -22,7 +22,8 @@ const WORDS = {
     sending: 'Saving your place', done: 'You’re on the list. We’ll write to you when your invitation is ready.', already: 'You’re already on the list. We’ll write to you when your invitation is ready.',
     bad: 'That e-mail doesn’t look right. Check it and try again.', wait: 'Too many tries from here. Wait a few minutes and try again.', net: 'We couldn’t reach the server. Check your connection and try again.',
     preview: 'This is a preview: nothing was sent. On the real page you would now be on the list.',
-    last: 'Bring the world closer. Build the world’s biggest social game.', diary: 'Dev Diary', early: 'Early Access', privacy: 'Privacy', terms: 'Terms', remove: 'Delete account'
+    last: 'Bring the world closer. Build the world’s biggest social game.', diary: 'Dev Diary', early: 'Early Access', privacy: 'Privacy', terms: 'Terms', remove: 'Delete account',
+    giftWhen: 'Sign up before 1/15.', gift: 'Get a free glass skateboard.', giftLine: 'A limited edition, each with its own number, only for people who sign up before 1/15. Log in from that day on and yours is waiting.', giftEnds: 'Open until January 14, 11:59 PM, Los Angeles time.', giftPic: 'Design picture', giftAlt: 'A skateboard made of clear glass, standing in the snow at night with neon signs glowing through it.', giftShort: 'Sign up before 1/15 and get a free glass skateboard.', giftDone: 'You’re in. Log in from 1/15 and your glass skateboard is waiting. Your invitation comes by e-mail.', giftAlready: 'You were already on the list, so a glass skateboard is yours too. Log in from 1/15 and it’s waiting.', close: 'Close'
   },
   'zh-Hant': {
     title: 'LetsMeetVerse：把世界拉近一點', about: 'PC 社交生活模擬遊戲。在真實的地方，認識真實的人。聖塔莫尼卡和旺角即將開幕。', noscript: '預約需要 JavaScript，請開啟後重新載入頁面。', skip: '跳至內容', login: '登入', signup: '預約', navLabel: '帳號', footLabel: '更多',
@@ -31,7 +32,8 @@ const WORDS = {
     smAlt: '日落時的聖塔莫尼卡碼頭，從積雪的沙灘看過去，有摩天輪、雲霄飛車和一間藍色的救生員小屋。', mkAlt: '下雪的夜晚，旺角一條窄窄的女人街，兩邊是藍白間條棚子，掛滿公仔和布袋，頭頂有霓虹招牌。', world: '更多城市，陸續登場', worldLine: '聖塔莫尼卡和旺角，是最先亮起的兩盞燈。', join: '即將開幕。', joinLine: '留下信箱，我們會寄邀請信給你。', mail: '你的 Email',
     news: '開發日誌也寄給我', note: '邀請信會分批寄出，你可能要等開門後幾天才會收到。', privacyMore: '我們怎樣使用你的 Email', invite: '使用邀請碼', sending: '正在預約', done: '預約好了。邀請準備好，我們就寫信給你。', already: '你之前已經預約過了。邀請準備好，我們就寫信給你。',
     bad: '這個 Email 好像不對，檢查一下再試一次。', wait: '試太多次了，過幾分鐘再試。', net: '連不上伺服器，檢查一下連線再試一次。', preview: '這是預覽，沒有送出任何資料。在正式的頁面上，你現在就預約好了。', last: '把世界拉近一點，做出全世界最大的社交遊戲', diary: '開發日誌', early: '搶先體驗', privacy: '隱私權政策', terms: '服務條款',
-    remove: '刪除帳號'
+    remove: '刪除帳號',
+    giftWhen: '1/15 前預約，', gift: '送你一塊玻璃滑板。', giftLine: '限量版，每塊都有自己的編號，只給 1/15 前預約的人。1/15 起登入，你那塊已經在等你。', giftEnds: '截止：洛杉磯時間 1 月 14 日晚上 11:59。', giftPic: '設計圖', giftAlt: '一塊用透明玻璃做的滑板，夜裡插在雪中，霓虹招牌的光從玻璃裡透出來。', giftShort: '1/15 前預約，免費送你一塊玻璃滑板。', giftDone: '預約好了。1/15 起登入，玻璃滑板就是你的。邀請信會寄到你的信箱。', giftAlready: '你之前已經預約過，玻璃滑板也有你的份。1/15 起登入就拿得到。', close: '關閉'
   },
   'zh-Hans': {
     title: 'LetsMeetVerse：把世界拉近一点', about: 'PC 社交生活模拟游戏。在真实的地方，认识真实的人。圣莫尼卡和旺角即将开幕。', noscript: '预约需要 JavaScript，请开启后重新加载页面。', skip: '跳到正文', login: '登录', signup: '预约', navLabel: '账号', footLabel: '更多',
@@ -39,7 +41,8 @@ const WORDS = {
     meetFull: '我们见面吧', what: '在真实的地方，认识真实的人。一下起雪来，所有人同一刻都看得到。', farAlt: '由光点画成的两个人，一个在旺角，一个在圣莫尼卡，中间隔着地球和 11,654 公里。', places: '先开放两个地方', smLine: '日落的码头，摩天轮在转，沙滩上有雪。', mkLine: '入夜的女人街，摊位之间都是雪。',
     smAlt: '日落时的圣莫尼卡码头，从积雪的沙滩看过去，有摩天轮、过山车和一间蓝色的救生员小屋。', mkAlt: '下雪的夜晚，旺角一条窄窄的女人街，两边是蓝白条纹的棚子，挂满玩偶和布袋，头顶有霓虹招牌。', world: '更多城市，陆续登场', worldLine: '圣莫尼卡和旺角，是最先亮起的两盏灯。', join: '即将开幕。', joinLine: '留下邮箱，我们会把邀请发给你。', mail: '你的邮箱', news: '开发日志也发给我',
     note: '邀请邮件会分批发出，你可能要等开门后几天才会收到。', privacyMore: '我们怎样使用你的邮箱', invite: '使用邀请码', sending: '正在预约', done: '预约好了。邀请准备好，我们就写信给你。', already: '你之前已经预约过了。邀请准备好，我们就写信给你。', bad: '这个邮箱好像不对，检查一下再试一次。', wait: '试太多次了，过几分钟再试。',
-    net: '连不上服务器，检查一下网络再试一次。', preview: '这是预览，没有发出任何资料。在正式的页面上，你现在就预约好了。', last: '把世界拉近一点，做出全世界最大的社交游戏', diary: '开发日志', early: '抢先体验', privacy: '隐私政策', terms: '服务条款', remove: '删除账号'
+    net: '连不上服务器，检查一下网络再试一次。', preview: '这是预览，没有发出任何资料。在正式的页面上，你现在就预约好了。', last: '把世界拉近一点，做出全世界最大的社交游戏', diary: '开发日志', early: '抢先体验', privacy: '隐私政策', terms: '服务条款', remove: '删除账号',
+    giftWhen: '1/15 前预约，', gift: '送你一块玻璃滑板。', giftLine: '限量版，每块都有自己的编号，只给 1/15 前预约的人。1/15 起登录，你那块已经在等你。', giftEnds: '截止：洛杉矶时间 1 月 14 日晚上 11:59。', giftPic: '设计图', giftAlt: '一块用透明玻璃做的滑板，夜里插在雪中，霓虹招牌的光从玻璃里透出来。', giftShort: '1/15 前预约，免费送你一块玻璃滑板。', giftDone: '预约好了。1/15 起登录，玻璃滑板就是你的。邀请信会发到你的邮箱。', giftAlready: '你之前已经预约过，玻璃滑板也有你的份。1/15 起登录就拿得到。', close: '关闭'
   },
   es: {
     title: 'LetsMeetVerse · El mundo, más cerca', about: 'Un simulador de vida social para PC. Conoce a gente de verdad en lugares reales. Muy pronto en Santa Monica y Mong Kok.', noscript: 'Para apuntarte, activa JavaScript y vuelve a cargar la página.',
@@ -57,7 +60,8 @@ const WORDS = {
     sending: 'Guardando tu plaza…', done: '¡Ya estás en la lista! Te escribiremos en cuanto tengamos tu invitación.', already: 'Ya estabas en la lista. Te escribiremos en cuanto tengamos tu invitación.',
     bad: 'Esa dirección de correo no parece válida. Revísala e inténtalo de nuevo.', wait: 'Demasiados intentos. Espera unos minutos y vuelve a intentarlo.', net: 'No hemos podido conectar con el servidor. Comprueba tu conexión y vuelve a intentarlo.',
     preview: 'Estás en una vista previa. No se ha enviado nada. En la página oficial ya estarías en la lista.',
-    last: 'Acerquemos el mundo. Creemos el mayor juego social del planeta.', diary: 'Diario de desarrollo', early: 'Acceso anticipado', privacy: 'Privacidad', terms: 'Condiciones de uso', remove: 'Eliminar cuenta'
+    last: 'Acerquemos el mundo. Creemos el mayor juego social del planeta.', diary: 'Diario de desarrollo', early: 'Acceso anticipado', privacy: 'Privacidad', terms: 'Condiciones de uso', remove: 'Eliminar cuenta',
+    giftWhen: 'Apúntate antes del 15/1.', gift: 'Llévate gratis un skate de cristal.', giftLine: 'Edición limitada y numerada, solo para quien se apunte antes del 15 de enero. Entra a partir de ese día y el tuyo te estará esperando.', giftEnds: 'Hasta el 14 de enero a las 23:59, hora de Los Ángeles.', giftPic: 'Imagen de diseño', giftAlt: 'Un skate de cristal transparente clavado en la nieve de noche, con las luces de neón brillando a través de él.', giftShort: 'Apúntate antes del 15 de enero y llévate gratis un skate de cristal.', giftDone: '¡Ya está! Entra a partir del 15 de enero y tu skate de cristal te estará esperando. La invitación te llegará por correo.', giftAlready: 'Ya estabas en la lista, así que también hay un skate de cristal para ti. Entra a partir del 15 de enero y es tuyo.', close: 'Cerrar'
   },
   ja: {
     title: 'LetsMeetVerse｜世界を、もっと近くに。', about: '実在する街で、世界の誰かと出会えるPC向けソーシャルライフシミュレーション。サンタモニカと香港の旺角（モンコック）でまもなくオープン。', noscript: '事前登録にはJavaScriptが必要です。有効にしてからページを再読み込みしてください。',
@@ -75,7 +79,8 @@ const WORDS = {
     sending: '事前登録中…', done: '事前登録が完了しました。招待の準備ができたらメールでお知らせします。', already: 'このメールアドレスは登録済みです。招待の準備ができたらメールでお知らせします。',
     bad: 'メールアドレスを確認して、もう一度入力してください。', wait: '試行回数が上限に達しました。数分待ってからもう一度お試しください。', net: 'サーバーに接続できませんでした。通信環境を確認して、もう一度お試しください。',
     preview: 'プレビューのため、情報は送信されていません。公開ページではこれで事前登録が完了します。',
-    last: '世界を、もっと近くに。世界最大のソーシャルゲームを作ろう。', diary: '開発日誌', early: '早期アクセス', privacy: 'プライバシーポリシー', terms: '利用規約', remove: 'アカウント削除'
+    last: '世界を、もっと近くに。世界最大のソーシャルゲームを作ろう。', diary: '開発日誌', early: '早期アクセス', privacy: 'プライバシーポリシー', terms: '利用規約', remove: 'アカウント削除',
+    giftWhen: '1/14までの事前登録で、', gift: 'ガラスのスケートボードをプレゼント。', giftLine: '1枚ごとに番号が入った限定版。1/14までに登録した方だけのものです。1/15以降にログインすると受け取れます。', giftEnds: '受付は1月14日23:59まで（ロサンゼルス時間）。', giftPic: 'デザイン画像', giftAlt: '夜の雪に立つ、透明なガラスのスケートボード。ネオンの光がガラスを通り抜けている。', giftShort: '1/14までの事前登録で、ガラスのスケートボードを無料でプレゼント。', giftDone: '事前登録が完了しました。1/15以降にログインすると、ガラスのスケートボードを受け取れます。招待状はメールでお届けします。', giftAlready: 'このメールアドレスは登録済みです。ガラスのスケートボードも、1/15以降のログインで受け取れます。', close: '閉じる'
   },
   ko: {
     title: 'LetsMeetVerse · 세상을 더 가까이', about: '실제로 있는 도시에서 전 세계 사람들을 만나는 PC용 소셜 라이프 시뮬레이션 게임. 산타모니카와 홍콩 몽콕에서 곧 문을 열어요.', noscript: '사전 등록을 하려면 자바스크립트를 켜고 페이지를 새로고침해 주세요.',
@@ -93,7 +98,8 @@ const WORDS = {
     sending: '사전 등록 중…', done: '사전 등록이 완료됐어요. 초대장이 준비되면 이메일로 알려 드릴게요.', already: '이미 사전 등록을 마치셨어요. 초대장이 준비되면 이메일로 알려 드릴게요.',
     bad: '이메일 주소가 올바르지 않아요. 확인 후 다시 입력해 주세요.', wait: '시도 횟수가 너무 많아요. 몇 분 뒤에 다시 시도해 주세요.', net: '서버에 연결할 수 없어요. 인터넷 연결을 확인하고 다시 시도해 주세요.',
     preview: '미리 보기라서 입력한 정보는 전송되지 않았어요. 실제 페이지에서는 여기까지 하면 사전 등록이 완료돼요.',
-    last: '세상을 더 가까이. 세계에서 가장 큰 소셜 게임을 함께 만들어요.', diary: '개발 일지', early: '얼리 액세스', privacy: '개인정보 처리방침', terms: '이용약관', remove: '계정 삭제'
+    last: '세상을 더 가까이. 세계에서 가장 큰 소셜 게임을 함께 만들어요.', diary: '개발 일지', early: '얼리 액세스', privacy: '개인정보 처리방침', terms: '이용약관', remove: '계정 삭제',
+    giftWhen: '1/15 전에 사전 등록하면', gift: '유리 스케이트보드를 무료로 드려요.', giftLine: '하나하나 번호가 새겨진 한정판이고, 1/15 전에 등록한 분만 받을 수 있어요. 1/15부터 로그인하면 바로 받을 수 있어요.', giftEnds: '로스앤젤레스 시간으로 1월 14일 밤 11시 59분까지예요.', giftPic: '디자인 이미지', giftAlt: '밤의 눈 속에 서 있는 투명한 유리 스케이트보드. 네온 불빛이 유리를 통과해 빛난다.', giftShort: '1/15 전에 사전 등록하면 유리 스케이트보드를 무료로 드려요.', giftDone: '사전 등록이 완료됐어요. 1/15부터 로그인하면 유리 스케이트보드를 받을 수 있어요. 초대장은 이메일로 보내 드릴게요.', giftAlready: '이미 사전 등록을 마치셨으니 유리 스케이트보드도 받을 수 있어요. 1/15부터 로그인해 주세요.', close: '닫기'
   },
   ru: {
     title: 'LetsMeetVerse — мир становится ближе', about: 'Симулятор жизни на ПК, где можно знакомиться с людьми со всего мира на улицах реальных городов. Скоро откроются Санта-Моника и Монгкок.', noscript: 'Чтобы записаться, включите JavaScript и обновите страницу.',
@@ -111,7 +117,8 @@ const WORDS = {
     sending: 'Добавляем вас в список…', done: 'Вы в списке! Напишем вам, как только будет готово приглашение.', already: 'Вы уже в списке. Напишем вам, как только будет готово приглашение.',
     bad: 'Похоже, в адресе почты ошибка. Проверьте его и попробуйте ещё раз.', wait: 'Слишком много попыток. Попробуйте ещё раз через несколько минут.', net: 'Не удалось связаться с сервером. Проверьте подключение к интернету и попробуйте ещё раз.',
     preview: 'Это предварительный просмотр. Данные не отправлены. На сайте вы бы уже попали в список.',
-    last: 'Сделаем мир ближе. Создадим самую большую в мире игру для общения.', diary: 'Дневник разработчиков', early: 'Ранний доступ', privacy: 'Конфиденциальность', terms: 'Условия использования', remove: 'Удалить аккаунт'
+    last: 'Сделаем мир ближе. Создадим самую большую в мире игру для общения.', diary: 'Дневник разработчиков', early: 'Ранний доступ', privacy: 'Конфиденциальность', terms: 'Условия использования', remove: 'Удалить аккаунт',
+    giftWhen: 'Запишитесь до 15 января.', gift: 'Стеклянный скейтборд в подарок.', giftLine: 'Ограниченная серия, у каждой доски свой номер, только для тех, кто запишется до 15 января. Войдите в игру 15 января или позже: доска уже будет ждать вас.', giftEnds: 'До 14 января, 23:59 по времени Лос-Анджелеса.', giftPic: 'Дизайн-проект', giftAlt: 'Скейтборд из прозрачного стекла стоит в снегу ночью, сквозь него светятся неоновые вывески.', giftShort: 'Запишитесь до 15 января и получите стеклянный скейтборд в подарок.', giftDone: 'Вы в списке! Войдите в игру 15 января или позже: стеклянный скейтборд уже будет ждать вас. Приглашение придёт по электронной почте.', giftAlready: 'Вы уже были в списке, так что стеклянный скейтборд тоже ваш. Войдите в игру 15 января или позже.', close: 'Закрыть'
   },
   fr: {
     title: 'LetsMeetVerse · Le monde se rapproche', about: 'Un jeu de simulation de vie sociale sur PC. Faites de vraies rencontres dans des lieux qui existent. Ouverture prochaine à Santa Monica et à Mong Kok.', noscript: 'Pour vous inscrire, activez JavaScript puis rechargez la page.',
@@ -129,7 +136,8 @@ const WORDS = {
     sending: 'Inscription en cours…', done: 'Vous êtes sur la liste\u202f! Nous vous écrirons dès que votre invitation sera prête.', already: 'Vous êtes déjà sur la liste. Nous vous écrirons dès que votre invitation sera prête.',
     bad: 'Cette adresse e-mail semble incorrecte. Vérifiez-la et réessayez.', wait: 'Trop de tentatives. Patientez quelques minutes avant de réessayer.', net: 'Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.',
     preview: 'Ceci est un aperçu. Aucune donnée n’a été envoyée. Sur le site en ligne, vous seriez déjà sur la liste.',
-    last: 'Rapprochons le monde. Créons le plus grand jeu social au monde.', diary: 'Journal de développement', early: 'Accès anticipé', privacy: 'Confidentialité', terms: 'Conditions d’utilisation', remove: 'Supprimer mon compte'
+    last: 'Rapprochons le monde. Créons le plus grand jeu social au monde.', diary: 'Journal de développement', early: 'Accès anticipé', privacy: 'Confidentialité', terms: 'Conditions d’utilisation', remove: 'Supprimer mon compte',
+    giftWhen: 'Inscrivez-vous avant le 15/1.', gift: 'Un skateboard en verre offert.', giftLine: 'Édition limitée et numérotée, réservée aux personnes inscrites avant le 15 janvier. Connectez-vous à partir du 15 janvier, le vôtre vous attend.', giftEnds: 'Jusqu’au 14 janvier à 23 h 59, heure de Los Angeles.', giftPic: 'Image de conception', giftAlt: 'Un skateboard en verre transparent planté dans la neige, la nuit, traversé par la lumière des néons.', giftShort: 'Inscrivez-vous avant le 15 janvier et recevez un skateboard en verre offert.', giftDone: 'C’est fait ! Connectez-vous à partir du 15 janvier, votre skateboard en verre vous attend. Votre invitation arrivera par e-mail.', giftAlready: 'Vous étiez déjà sur la liste, un skateboard en verre vous attend donc aussi. Connectez-vous à partir du 15 janvier.', close: 'Fermer'
   }
 };
 const LANG = WORDS[document.documentElement.lang] ? document.documentElement.lang : 'en', T = WORDS[LANG];
@@ -146,34 +154,63 @@ if (menu) { addEventListener('click', e => { const a = e.target.closest && e.tar
 const PREVIEW = root.hasAttribute('data-preview');
 let API = 'https://play.letsmeetverse.com';
 if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { const a = new URLSearchParams(location.search).get('api'); if (a && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(a)) API = a; }
-// Only put a short campaign tag in the existing signup field. Never send the full query.
-const signupSource = () => {
+// Only put a short campaign tag in the existing signup field. Never send the full query. Without a tag: which form it was.
+const signupSource = form => {
+  const own = form.closest('.gift') ? 'popup' : 'site';
   const query = new URLSearchParams(location.search);
   const tags = query.getAll(query.has('src') ? 'src' : 'utm_source');
-  if (tags.length !== 1) return 'site';
+  if (tags.length !== 1) return own;
   const tag = tags[0];
   return /^[A-Za-z0-9][A-Za-z0-9_-]{0,23}$/.test(tag) && /[A-Za-z]/.test(tag) &&
-    !/(?:[0-9][_-]*){9}/.test(tag) ? tag : 'site';
+    !/(?:[0-9][_-]*){9}/.test(tag) ? tag : own;
 };
-const form = $('.join form'), mail = $('#mail'), msg = $('.join .msg'), send = $('.join button');
-const tell = (key, kind) => { msg.textContent = T[key]; msg.className = 'msg' + (kind ? ' ' + kind : ''); };
 let onJoin = () => {};
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  const email = mail.value.trim();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { mail.setAttribute('aria-invalid', 'true'); mail.focus(); return tell('bad', 'bad'); }
-  mail.removeAttribute('aria-invalid');
-  if (PREVIEW) { tell('preview', 'try'); onJoin(); return; }
-  send.disabled = true; tell('sending');
-  let j = {};
-  try {
-    const r = await fetch(API + '/api/prereg', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, lang: LANG === 'zh-Hans' ? 'zh' : LANG, news: form.elements.news.checked, website: form.elements.website.value, src: signupSource() }) });
-    j = await r.json().catch(() => ({}));
-  } catch (_) { j = {}; }
-  if (j.ok) { form.classList.add('ok'); tell(j.already ? 'already' : 'done', 'ok'); try { localStorage.setItem('lmv_prereg', '1'); } catch (_) {} onJoin(); }
-  else { send.disabled = false; tell(j.err === 'email' ? 'bad' : j.err === 'wait' ? 'wait' : 'net', 'bad'); }
-});
-mail.addEventListener('input', () => mail.removeAttribute('aria-invalid'));
+// two forms, one way in: the one at the end of the page and the one in the gift window
+const sign = form => {
+  const mail = $('[type=email]', form), msg = $('.msg', form), send = $('button', form);
+  const tell = (key, kind) => { msg.textContent = T[key]; msg.className = 'msg' + (kind ? ' ' + kind : ''); };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = mail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { mail.setAttribute('aria-invalid', 'true'); mail.focus(); return tell('bad', 'bad'); }
+    mail.removeAttribute('aria-invalid');
+    if (PREVIEW) { tell('preview', 'try'); onJoin(); return; }
+    send.disabled = true; tell('sending');
+    let j = {};
+    try {
+      const r = await fetch(API + '/api/prereg', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, lang: LANG === 'zh-Hans' ? 'zh' : LANG, news: !!form.elements.news?.checked, website: form.elements.website.value, src: signupSource(form) }) });
+      j = await r.json().catch(() => ({}));
+    } catch (_) { j = {}; }
+    if (j.ok) { form.classList.add('ok'); tell(GIFT ? j.already ? 'giftAlready' : 'giftDone' : j.already ? 'already' : 'done', 'ok'); try { localStorage.setItem('lmv_prereg', '1'); } catch (_) {} onJoin(); }
+    else { send.disabled = false; tell(j.err === 'email' ? 'bad' : j.err === 'wait' ? 'wait' : 'net', 'bad'); }
+  });
+  mail.addEventListener('input', () => mail.removeAttribute('aria-invalid'));
+};
+
+/* ---------------------------------------------------------------- the gift
+   Signed up before 15 January 2027, Los Angeles time: a glass skateboard. On that day every trace of it leaves the page by itself.
+   The window opens two seconds after the page, once per tab; not for people who signed up in this browser or came straight for the form. */
+const GIFT = Date.now() < Date.UTC(2027, 0, 15, 8), gift = $('.gift');
+const kept = (box, key) => { try { return window[box].getItem(key); } catch (_) { return null; } };
+if (GIFT) {
+  root.classList.add('gifting');
+  if (gift.showModal && location.hash !== '#signup' && !kept('localStorage', 'lmv_prereg') && !kept('sessionStorage', 'lmv_gift')) {
+    const pic = $('img', gift); pic.loading = 'eager';
+    setTimeout(async () => {
+      await Promise.race([pic.decode().catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
+      if (!/^(INPUT|SUMMARY)$/.test(document.activeElement.tagName)) { gift.showModal(); film(); }      // never over somebody who is typing or choosing a language
+    }, 2000);
+  }
+  // four seconds that never end, over the still; only once the window is there, and not where data or motion are to be spared
+  const film = () => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+    const v = $('video', gift); v.src = `/assets/home/gift/glass${matchMedia('(max-aspect-ratio: 85/100)').matches ? '-tall' : ''}.mp4`;
+    v.addEventListener('playing', () => v.classList.add('plays'), { once: true }); v.play().catch(() => {});
+  };
+  gift.addEventListener('click', e => { if (e.target === gift) gift.close(); });
+  gift.addEventListener('close', () => { $('video', gift).pause(); try { sessionStorage.setItem('lmv_gift', '1'); } catch (_) {} });
+}
+$$('form.sign').forEach(sign);
 
 /* ---------------------------------------------------------------- helpers and page parts */
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

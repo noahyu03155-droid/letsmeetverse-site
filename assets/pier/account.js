@@ -1,87 +1,64 @@
+// Log in, come in with a key, or set a new password. The same accounts as the game (server/pier-register.js).
 (() => {
-  const tabs = [...document.querySelectorAll('.account [role="tab"]')];
-  const panelFor = tab => document.getElementById(tab.getAttribute('aria-controls'));
-  const status = document.getElementById('account-status');
-  const signout = document.getElementById('account-signout');
-  const sessionKey = 'lmv_site_session';
-  const text = window.LMV.account;
-  let session;
+  const q = id => document.getElementById(id);
+  const tabs = [q('tab-login'), q('tab-invite')], panes = { '#login': q('pane-login'), '#invite': q('pane-invite'), '#forgot': q('pane-forgot') };
+  const status = q('account-status'), signout = q('account-signout'), text = window.LMV.account, sessionKey = 'lmv_site_session';
+  let api = 'https://pier-production-64eccb21.up.railway.app';
+  const local = new URLSearchParams(location.search).get('api') || '';
+  if (['localhost', '127.0.0.1'].includes(location.hostname) && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(local)) api = local;
+  let session, message, busy = false;
   try { session = sessionStorage.getItem(sessionKey); } catch {}
-  let message = session ? 'signed' : '';
-  let busy = false;
+  message = session ? 'signed' : '';
+
   function draw() {
+    const at = panes[location.hash] ? location.hash : '#login';
     status.textContent = text[message] || '';
     signout.hidden = !session;
+    for (const [hash, pane] of Object.entries(panes)) pane.hidden = !!session || hash !== at;
     for (const tab of tabs) {
+      const selected = (tab.id === 'tab-invite') === (at === '#invite');
       tab.disabled = busy || !!session;
-      const selected = tab.id === (location.hash === '#invite' ? 'tab-invite' : 'tab-login');
       tab.tabIndex = selected ? 0 : -1;
-      tab.setAttribute('aria-selected',String(selected));
-      panelFor(tab).hidden = !!session || !selected;
+      tab.setAttribute('aria-selected', String(selected));
     }
   }
-  function select(tab) {
-    if (busy || session) return;
-    history.replaceState(null,'',tab.id === 'tab-invite' ? '#invite' : '#login');
-    message = ''; draw(); tab.focus();
-  }
-  tabs.forEach((tab,index) => {
-    tab.addEventListener('click',() => select(tab));
-    tab.addEventListener('keydown',event => {
-      const next = ({ ArrowRight:(index+1)%tabs.length, ArrowLeft:(index+tabs.length-1)%tabs.length, Home:0, End:tabs.length-1 })[event.key];
-      if (next === undefined) return;
-      event.preventDefault(); select(tabs[next]);
+  tabs.forEach((tab, index) => {
+    const select = to => { if (busy || session) return; history.replaceState(null, '', to.id === 'tab-invite' ? '#invite' : '#login'); message = ''; draw(); to.focus(); };
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', event => {
+      const next = { ArrowRight: 1 - index, ArrowLeft: 1 - index, Home: 0, End: 1 }[event.key];
+      if (next !== undefined) { event.preventDefault(); select(tabs[next]); }
     });
   });
-  addEventListener('hashchange',draw);
-  document.addEventListener('lmv:lang',draw);
-  signout.addEventListener('click',() => {
+  addEventListener('hashchange', () => { if (!busy && !session) { message = ''; draw(); document.querySelector('.panel div[id]:not([hidden]) input')?.focus(); } });
+  signout.addEventListener('click', () => {
     session = null; message = '';
     try { sessionStorage.removeItem(sessionKey); } catch {}
-    draw(); tabs.find(tab => tab.tabIndex === 0).focus();
+    history.replaceState(null, '', '#login'); draw(); tabs[0].focus();
   });
-  let api = 'https://play.letsmeetverse.com';
-  const local = new URLSearchParams(location.search).get('api') || '';
-  if (['localhost','127.0.0.1'].includes(location.hostname) && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(local)) api = local;
-  for (const form of document.querySelectorAll('[data-account]')) {
-    form.addEventListener('submit',async event => {
-      event.preventDefault();
-      if (busy || session || !window.LMV.valid(form)) return;
-      const fields = new FormData(form);
-      const register = form.dataset.account === 'invite';
-      const details = document.getElementById('account-details');
-      if (register && details.disabled) {
-        details.hidden = false;
-        details.disabled = false;
-        details.querySelector('input').focus();
-        return;
+
+  for (const form of document.querySelectorAll('[data-account]')) form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (busy || session || !window.LMV.valid(form)) return;
+    const what = form.dataset.account, f = new FormData(form), name = String(f.get('name') ?? f.get('username')).trim(), password = f.get('password');
+    const body = what === 'login' ? { username: name, password } : { name, password, code: f.get('code').trim(), ...(what === 'register' ? { adult: f.has('adult') } : {}) };
+    const button = form.querySelector('[type=submit]');
+    busy = true; button.disabled = true; message = 'busy'; draw();
+    try {
+      const response = await fetch(api + '/api/' + what, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+        cache: 'no-store', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer'
+      });
+      const result = await response.json();
+      if (!response.ok || !result.token) message = response.status === 429 ? 'eawait' : Object.hasOwn(text, result.err) ? result.err : 'failed';
+      else {
+        session = result.token;
+        try { sessionStorage.setItem(sessionKey, session); } catch {}
+        form.reset(); message = { login: 'signed', register: 'created', reset: 'changed' }[what];
       }
-      const body = {username:fields.get('username').trim(),password:fields.get('password')};
-      if (register) {
-        body.email = fields.get('email').trim();
-        body.code = fields.get('code').trim();
-        body.name = fields.get('name').trim();
-        // These four indices are required by the Unity account protocol. Dating opt-in is separate.
-        body.look = { skin:1, hair:0, hairColor:4, body:0 };
-      }
-      const button = form.querySelector('button[type=submit]');
-      busy = true; button.disabled = true; message = 'busy'; draw();
-      try {
-        const response = await fetch(api + (register ? '/api/register' : '/api/login'), {
-          method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),
-          cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'
-        });
-        const result = await response.json();
-        if (!response.ok || !result.token) {
-          message = response.status === 429 ? 'eawait' : Object.hasOwn(text,result.err) ? result.err : 'failed';
-        } else {
-          session = result.token;
-          try { sessionStorage.setItem(sessionKey,session); } catch {}
-          form.reset(); details.disabled = details.hidden = true; message = register ? 'created' : 'signed';
-        }
-      } catch { message = 'failed'; }
-      finally { busy = false; button.disabled = false; draw(); if (session) signout.focus(); }
-    });
-  }
+    } catch { message = 'failed'; }
+    busy = false; button.disabled = false; draw();
+    if (session) signout.focus();
+  });
   draw();
 })();

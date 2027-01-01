@@ -11,7 +11,7 @@
     </ol>
     <p>Your account is deleted at once and you are signed out on every device. This cannot be undone.</p>
     <h2>If you can't sign in</h2>
-    <p>Email <a href="mailto:noahyu0315@gmail.com?subject=Delete%20my%20LetsMeetVerse%20account">noahyu0315@gmail.com</a> from the address on your account (or the one you pre-registered with), with the subject "Delete my LetsMeetVerse account", and tell us your username or character name. We may ask one question to make sure the account is yours, then delete it within 30 days and write back when it is done.</p>
+    <p>Email <a href="mailto:hello@letsmeetverse.com?subject=Delete%20my%20LetsMeetVerse%20account">hello@letsmeetverse.com</a> from the address on your account (or the one you pre-registered with), with the subject "Delete my LetsMeetVerse account", and tell us your username or character name. We may ask one question to make sure the account is yours, then delete it within 30 days and write back when it is done.</p>
     <h2>What is deleted</h2>
     <ul>
       <li>Your sign-in: username, password hash, sign-in tokens, and the link to Google (or Apple) if you used one.</li>

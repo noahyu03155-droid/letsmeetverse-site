@@ -37,9 +37,9 @@ for (const [i,l] of locales.entries()) {
  const t={...ui[l],...forms[l],...extras[l],base:route(l)};
  const root=route(l);
  const date=iso=>`<time datetime="${iso}">${new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(iso+'T12:00Z'))}</time>`;
- const account=Object.fromEntries(['busy','signed','created','bad','eacode','eawait','taken','emailtaken','nametaken','username','name','failed'].map(k=>[k,t[k]]));
+ const account=Object.fromEntries(['busy','signed','created','changed','bad','pierInvite','pierKey','eawait','nametaken','name','failed'].map(k=>[k,t[k]]));
  account.password=t.pwLength;
- const validity={missing:t.missing,email:t.invalid,username:t.username,name:t.name,password:t.pwLength,checkbox:t.check};
+ const validity={missing:t.missing,name:t.name,password:t.pwLength,checkbox:t.check};
  const brand=`<a class="brand" href="${root}">LetsMeetVerse</a>`;
  const login=`<a class="login" href="${root}login/">${t.login}</a>`;
  const enter=`<a class="button" href="${root}#preregister">${t.join}${svg('arrow')}</a>`;
@@ -75,7 +75,7 @@ ${item.film?`<figure><video preload="none" playsinline controls poster="${item.p
    let body;
 
    if (n===1) body=diary;
-   if (n===2) body=`<div class="account panorama">${scene('mong-kok',t.mk)}<div class="wrap">${read('tools/account.html.inc').replace(/\{\{(\w+)\}\}/g,(_,k)=>esc(t[k]))}</div></div>`;
+   if (n===2) body=`<div class="account panorama">${scene('mong-kok',t.mk)}<div class="wrap">${read('tools/account.html.inc').replace(/\{\{(\w+)\}\}/g,(_,k)=>esc(t[k])).replace(/\{(terms|privacy)\}/g,(_,k)=>`<a href="${root}${k}/">${esc(t[k])}</a>`)}</div></div>`;
    if (isLegal) body=`<div class="paper">
 <article class="prose legal">${policy}</article>
 <aside class="editions">

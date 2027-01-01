@@ -27,4 +27,4 @@
     <h2>Modificaciones</h2>
     <p>Publicaremos aquí cualquier versión nueva con su fecha. Si sigues jugando, aceptas los cambios.</p>
     <h2>Cómo contactar</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

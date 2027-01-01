@@ -11,7 +11,7 @@
     </ol>
     <p>계정이 즉시 삭제되고 모든 기기에서 로그아웃됩니다. 되돌릴 수 없습니다.</p>
     <h2>로그인할 수 없는 경우</h2>
-    <p>계정이나 사전 등록에 사용한 이메일로 <a href="mailto:noahyu0315@gmail.com?subject=Delete%20my%20LetsMeetVerse%20account">noahyu0315@gmail.com</a> 에 문의하세요. 제목은 ‘LetsMeetVerse 계정 삭제 요청’으로 하고 사용자 이름 또는 캐릭터 이름을 적어 주세요. 본인 확인을 위해 질문을 하나 드릴 수 있습니다. 30일 이내에 삭제하고 이메일로 알려 드립니다.</p>
+    <p>계정이나 사전 등록에 사용한 이메일로 <a href="mailto:hello@letsmeetverse.com?subject=Delete%20my%20LetsMeetVerse%20account">hello@letsmeetverse.com</a> 에 문의하세요. 제목은 ‘LetsMeetVerse 계정 삭제 요청’으로 하고 사용자 이름 또는 캐릭터 이름을 적어 주세요. 본인 확인을 위해 질문을 하나 드릴 수 있습니다. 30일 이내에 삭제하고 이메일로 알려 드립니다.</p>
     <h2>삭제되는 항목</h2>
     <ul>
       <li>사용자 이름, 비밀번호 해시값, 로그인 토큰과 Google 또는 Apple 계정 연결 정보.</li>

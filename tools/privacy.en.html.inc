@@ -23,10 +23,10 @@
     <h2>Who else handles it</h2>
     <p>Only the services the game runs on: Railway (game server and database), GitHub Pages (this website) and Google (only if you choose Google sign-in). We may also disclose information when the law requires it.</p>
     <h2>Removing your information</h2>
-    <p>You can delete your game account and its data yourself, at any time: in the game, open <strong>Settings → Delete account</strong>. It happens at once and cannot be undone. If you can't sign in any more, see <a href="../delete-account/">Delete your account</a>, or email <a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a> from the address you signed up with, and we will remove your pre-registration, or delete your game account and its data. You can also ask what we hold about you, or have it corrected.</p>
+    <p>You can delete your game account and its data yourself, at any time: in the game, open <strong>Settings → Delete account</strong>. It happens at once and cannot be undone. If you can't sign in any more, see <a href="../delete-account/">Delete your account</a>, or email <a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a> from the address you signed up with, and we will remove your pre-registration, or delete your game account and its data. You can also ask what we hold about you, or have it corrected.</p>
     <h2>Children</h2>
     <p>LetsMeetVerse is not directed to children under 13, and they should not create an account or pre-register. Some features are for adults only.</p>
     <h2>Changes</h2>
     <p>If this policy changes, the new version is posted here with a new date.</p>
     <h2>Contact</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

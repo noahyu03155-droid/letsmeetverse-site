@@ -27,4 +27,4 @@
     <h2>Changes</h2>
     <p>If these terms change, the new version is posted here with a new date. Continuing to play means you accept it.</p>
     <h2>Contact</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

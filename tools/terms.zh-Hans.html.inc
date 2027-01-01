@@ -26,4 +26,4 @@
     <h2>变更</h2>
     <p>本条款如有变更，新版本会连同新的日期发布在这里。继续游玩即表示你接受新版本。</p>
     <h2>联系方式</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

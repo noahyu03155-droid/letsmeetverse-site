@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"ru","account":{"busy":"Подождите…","signed":"Вы вошли в аккаунт. LetsMeetVerse в разработке.","created":"Аккаунт создан. Вы вошли в систему.","bad":"Проверьте адрес почты и пароль.","eacode":"Проверьте код приглашения и повторите попытку.","eawait":"Слишком много попыток. Попробуйте позже.","taken":"Это имя пользователя уже занято.","emailtaken":"Эта почта уже зарегистрирована. Перейдите на вкладку входа.","nametaken":"Это отображаемое имя уже занято.","username":"От 3 до 16 латинских букв, цифр или знаков подчёркивания.","name":"В отображаемом имени не более 12 символов.","failed":"Сервис недоступен. Попробуйте позже.","password":"Пароль должен содержать от 6 до 64 символов."},"validity":{"missing":"Заполните это поле.","email":"Укажите действительный адрес почты.","username":"От 3 до 16 латинских букв, цифр или знаков подчёркивания.","name":"В отображаемом имени не более 12 символов.","password":"Пароль должен содержать от 6 до 64 символов.","checkbox":"Примите правила сообщества, чтобы продолжить."}}</script>
+<script type="application/json" id="words">{"lang":"ru","account":{"busy":"Подождите…","signed":"Вы вошли. Улица скоро откроется здесь.","created":"Аккаунт готов, вы вошли. Улица скоро откроется здесь.","changed":"Пароль изменён. Вы вошли.","bad":"Неверное имя или пароль. Проверьте оба поля.","pierInvite":"Код неверен или уже использован. Если аккаунт у вас есть, нажмите «Войти».","pierKey":"Имя и код не подходят друг другу. Проверьте оба поля.","eawait":"Слишком много попыток. Попробуйте позже.","nametaken":"Это имя уже занято. Попробуйте другое.","name":"Проверьте имя. Нужно от 1 до 12 символов.","failed":"Сервис недоступен. Попробуйте позже.","password":"Пароль должен содержать от 6 до 64 символов."},"validity":{"missing":"Заполните это поле.","name":"Проверьте имя. Нужно от 1 до 12 символов.","password":"Пароль должен содержать от 6 до 64 символов.","checkbox":"Отметьте этот пункт, чтобы продолжить."}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -73,15 +73,15 @@
         <form method="post" novalidate data-account="login">
           <h1>С возвращением</h1>
           <div>
-            <label for="login-user">Электронная почта</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">Имя</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">Пароль</label>
-              <a href="mailto:noahyu0315@gmail.com">Забыли пароль?</a>
+              <a href="#forgot">Забыли пароль?</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">Войти</button>
           <p><a href="/ru/#preregister">Записаться бесплатно</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>Уже есть приглашение?</h1>
-          <p>Введите код раннего доступа, чтобы создать аккаунт LetsMeetVerse.</p>
+          <p>Код нужен один раз, чтобы создать аккаунт. Потом достаточно имени и пароля.</p>
           <div>
             <label for="register-code">Код приглашения</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">Электронная почта</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">Имя</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>Я принимаю правила сообщества. Свидания доступны только с 18 лет.</span></label>
-          <fieldset id="account-details" hidden disabled><legend>Данные аккаунта</legend>
-            <label for="register-user">Имя пользователя</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">От 3 до 16 латинских букв, цифр или знаков подчёркивания.</small>
-            <label for="register-name">Отображаемое имя</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">Пароль</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">Далее</span>
-            <span class="create">Создать аккаунт</span>
-          </button>
+          <div>
+            <label for="register-password">Пароль</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>Мне уже есть 13 лет. Я принимаю документы «<a href="/ru/terms/">Условия использования</a>» и «<a href="/ru/privacy/">Политика конфиденциальности</a>».</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>Мне есть 18 лет. Это нужно для голосового чата с теми, кто рядом.</span></label>
+          <button type="submit" class="button">Создать аккаунт</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>Новый пароль</h1>
+          <p>Введите код, с которым вы создали аккаунт. Он подтверждает, что аккаунт ваш.</p>
+          <div>
+            <label for="forgot-name">Имя</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">Код приглашения</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">Новый пароль</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">Сохранить пароль</button>
+          <p><a href="#login">Назад ко входу</a></p>
         </form>
       </div>
 

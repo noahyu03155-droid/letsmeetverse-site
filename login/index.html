@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"en","account":{"busy":"Please wait…","signed":"You’re signed in. LetsMeetVerse is in development.","created":"Account created. You’re signed in.","bad":"Check your email address and password.","eacode":"Check the invite code and try again.","eawait":"Too many attempts. Please try again later.","taken":"That username is taken.","emailtaken":"This email is registered. Use the login tab.","nametaken":"That display name is taken.","username":"Use 3–16 Latin letters, digits or underscores.","name":"Enter a display name of up to 12 characters.","failed":"The service is unavailable. Please try again later.","password":"Use a password of 6–64 characters."},"validity":{"missing":"Please complete this field.","email":"Enter a valid email address.","username":"Use 3–16 Latin letters, digits or underscores.","name":"Enter a display name of up to 12 characters.","password":"Use a password of 6–64 characters.","checkbox":"Please accept the community rules to continue."}}</script>
+<script type="application/json" id="words">{"lang":"en","account":{"busy":"Please wait…","signed":"You’re in. The street opens here soon.","created":"Your account is ready and you’re in. The street opens here soon.","changed":"Password changed. You’re in.","bad":"The name or password is wrong. Check both and try again.","pierInvite":"That key is wrong or already used. If you’ve been here before, use Log in.","pierKey":"That name and key don’t belong together. Check both.","eawait":"Too many attempts. Please try again later.","nametaken":"That name is taken. Try another.","name":"Check your name. Use 1–12 characters.","failed":"The service is unavailable. Please try again later.","password":"Use a password of 6–64 characters."},"validity":{"missing":"Please complete this field.","name":"Check your name. Use 1–12 characters.","password":"Use a password of 6–64 characters.","checkbox":"Tick this box to continue."}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -66,22 +66,22 @@
 <figcaption><svg aria-hidden="true" class="i i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10c0 5.2-7.5 12-7.5 12S4.5 15.2 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Mong Kok</figcaption></figure><div class="wrap"><div class="panel">
       <div class="tabs" role="tablist" aria-label="Account">
         <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0">Log in</button>
-        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">Invite code</button>
+        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">Invite key</button>
       </div>
 
       <div id="pane-login" role="tabpanel" aria-labelledby="tab-login">
         <form method="post" novalidate data-account="login">
           <h1>Welcome back</h1>
           <div>
-            <label for="login-user">Email address</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">Name</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">Password</label>
-              <a href="mailto:noahyu0315@gmail.com">Forgot your password?</a>
+              <a href="#forgot">Forgot your password?</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">Log in</button>
           <p><a href="/#preregister">Pre-register free</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>Got an invite?</h1>
-          <p>Enter your Early Access code to create a LetsMeetVerse account.</p>
+          <p>Your key opens an account, once. After that you only need your name and password.</p>
           <div>
-            <label for="register-code">Invite code</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <label for="register-code">Invite key</label>
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">Email address</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">Name</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>I agree to the community rules. Dating is restricted to players aged 18 and over.</span></label>
-          <fieldset id="account-details" hidden disabled><legend>Account details</legend>
-            <label for="register-user">Username</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">Use 3–16 Latin letters, digits or underscores.</small>
-            <label for="register-name">Display name</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">Password</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">Continue</span>
-            <span class="create">Create my account</span>
-          </button>
+          <div>
+            <label for="register-password">Password</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>I’m at least 13 and agree to the <a href="/terms/">Terms of Service</a> and <a href="/privacy/">Privacy Policy</a>.</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>I’m 18 or older. Voice chat with people nearby needs this.</span></label>
+          <button type="submit" class="button">Create my account</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>New password</h1>
+          <p>Use the key you first came in with. It shows the account is yours.</p>
+          <div>
+            <label for="forgot-name">Name</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">Invite key</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">New password</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">Save new password</button>
+          <p><a href="#login">Back to log in</a></p>
         </form>
       </div>
 

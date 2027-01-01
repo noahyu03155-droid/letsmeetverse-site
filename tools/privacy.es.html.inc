@@ -23,10 +23,10 @@
     <h2>Quién más trata tus datos</h2>
     <p>Solo los servicios que hacen posible el juego, como Railway para el servidor y la base de datos, GitHub Pages para este sitio y Google si eliges entrar con tu cuenta de Google. Podemos comunicar información si la ley lo exige.</p>
     <h2>Cómo eliminar tus datos</h2>
-    <p>En el juego, ve a Ajustes → Eliminar cuenta. El borrado es inmediato e irreversible. Si ya no puedes entrar, consulta <a href="../delete-account/">Eliminar la cuenta</a> o escribe desde la dirección registrada a <a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a> para cancelar tu prerregistro o borrar tu cuenta y sus datos. También puedes consultar qué datos tenemos y pedir que se corrijan.</p>
+    <p>En el juego, ve a Ajustes → Eliminar cuenta. El borrado es inmediato e irreversible. Si ya no puedes entrar, consulta <a href="../delete-account/">Eliminar la cuenta</a> o escribe desde la dirección registrada a <a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a> para cancelar tu prerregistro o borrar tu cuenta y sus datos. También puedes consultar qué datos tenemos y pedir que se corrijan.</p>
     <h2>Menores</h2>
     <p>LetsMeetVerse no está destinado a menores de 13 años, que no deben crear cuentas ni prerregistrarse. Algunas funciones son solo para adultos.</p>
     <h2>Modificaciones</h2>
     <p>Si cambia esta política, publicaremos aquí la nueva versión con su fecha.</p>
     <h2>Cómo contactar</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

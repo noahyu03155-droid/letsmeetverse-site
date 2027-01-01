@@ -27,4 +27,4 @@
     <h2>規約の変更</h2>
     <p>変更時は新しい日付とともに改訂版を掲載します。プレイを続けると変更に同意したことになります。</p>
     <h2>お問い合わせ</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

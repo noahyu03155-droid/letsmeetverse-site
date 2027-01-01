@@ -23,10 +23,10 @@
     <h2>Autres destinataires</h2>
     <p>Seuls nos prestataires interviennent. Railway héberge le serveur de jeu et la base de données, GitHub Pages héberge ce site et Google intervient si vous choisissez la connexion via Google. Nous pouvons également communiquer des données si la loi l’exige.</p>
     <h2>Suppression des données</h2>
-    <p>Vous pouvez supprimer votre compte de jeu et ses données dans Paramètres → Supprimer le compte. La suppression est immédiate et irréversible. Si vous ne pouvez plus vous connecter, consultez <a href="../delete-account/">Supprimer le compte</a> ou écrivez à <a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a> depuis l’adresse utilisée à l’inscription pour supprimer votre préinscription ou votre compte et ses données. Vous pouvez aussi demander à consulter ou à rectifier vos données.</p>
+    <p>Vous pouvez supprimer votre compte de jeu et ses données dans Paramètres → Supprimer le compte. La suppression est immédiate et irréversible. Si vous ne pouvez plus vous connecter, consultez <a href="../delete-account/">Supprimer le compte</a> ou écrivez à <a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a> depuis l’adresse utilisée à l’inscription pour supprimer votre préinscription ou votre compte et ses données. Vous pouvez aussi demander à consulter ou à rectifier vos données.</p>
     <h2>Enfants</h2>
     <p>LetsMeetVerse ne s’adresse pas aux moins de 13 ans. Ils ne doivent ni créer de compte ni se préinscrire. Certaines fonctions sont réservées aux adultes.</p>
     <h2>Modifications</h2>
     <p>En cas de changement, la nouvelle version sera publiée ici avec sa date.</p>
     <h2>Nous contacter</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

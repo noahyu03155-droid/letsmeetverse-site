@@ -11,7 +11,7 @@ export const names = [
  'LetsMeetVerse','Santa Monica','Hong Kong','Seabreeze Pier','Third Street','Mong Kok','Bellwater','Wonder Island','Bluff Park','Pearl Carousel','Finwake','Four Corners','LA Coin','Coastline Studios','Palm Fortune','Lucky Palms','Palm Motors','Home Shop','Jiwoo','Marcus','Lupe','Hank','Kiran','Layla','Keoni','Imani','Sungmin','Roxy','Nora Karaoke','Star Karaoke','Mirador','Form Space','Level Up Arcade','Side B Records','Curb Skate Supply','Sol Citrus','Side A Records','Stem & Story','Shift Cycle Works','Wilshire','Marquee','Coastline','Foundry','Silverwave Hall','Central Commons Market','Ironcourt','Jade Clock'
 ];
 // Hosting, sign-in providers, platform names and addresses may appear only in policy notices.
-export const disclosures = ['Google','Apple','Railway','GitHub Pages','iOS','Android','letsmeetverse.com','noahyu0315@gmail.com'];
+export const disclosures = ['Google','Apple','Railway','GitHub Pages','iOS','Android','letsmeetverse.com','hello@letsmeetverse.com'];
 const root=new URL('../',import.meta.url);
 const read=path=>readFileSync(new URL(path,root),'utf8');
 const value=s=>typeof s==='string'&&s.trim()!=='' && !/undefined|\{\{|\uFFFD/.test(s);
@@ -56,7 +56,7 @@ export function validate(){
    for(const [key,v] of Object.entries(localized)){
      assert(value(v),lang+' '+key+' empty');
      if(lang!=='en' && v.trim().normalize()===en[key].trim().normalize()){
-       const contact=/^(privacy|terms)\./.test(key) && v==='noahyu0315@gmail.com';
+       const contact=/^(privacy|terms)\./.test(key) && v==='hello@letsmeetverse.com';
        assert(names.includes(v)||contact,lang+' '+key+' identical: '+v);
        allowed.push([key,v]);
      }

@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"es","account":{"busy":"Un momento…","signed":"Has iniciado sesión. LetsMeetVerse está en desarrollo.","created":"Cuenta creada. Ya has iniciado sesión.","bad":"Revisa tu correo y tu contraseña.","eacode":"Revisa el código de invitación e inténtalo de nuevo.","eawait":"Demasiados intentos. Vuelve a intentarlo más tarde.","taken":"Ese nombre de usuario ya existe.","emailtaken":"Ese correo ya está registrado. Ve a Iniciar sesión.","nametaken":"Ese nombre visible ya existe.","username":"Usa de 3 a 16 letras latinas sin acentos, números o guiones bajos.","name":"El nombre visible admite hasta 12 caracteres.","failed":"El servicio no está disponible. Inténtalo más tarde.","password":"La contraseña debe tener entre 6 y 64 caracteres."},"validity":{"missing":"Completa este campo.","email":"Escribe una dirección de correo válida.","username":"Usa de 3 a 16 letras latinas sin acentos, números o guiones bajos.","name":"El nombre visible admite hasta 12 caracteres.","password":"La contraseña debe tener entre 6 y 64 caracteres.","checkbox":"Acepta las normas de la comunidad para continuar."}}</script>
+<script type="application/json" id="words">{"lang":"es","account":{"busy":"Un momento…","signed":"Ya has entrado. La calle se abrirá aquí muy pronto.","created":"Tu cuenta está lista y ya has entrado. La calle se abrirá aquí muy pronto.","changed":"Contraseña cambiada. Ya has entrado.","bad":"El nombre o la contraseña no coinciden. Revisa los dos datos.","pierInvite":"La clave no es válida o ya se usó. Si ya tienes cuenta, usa «Iniciar sesión».","pierKey":"Ese nombre y esa clave no van juntos. Revisa los dos datos.","eawait":"Demasiados intentos. Vuelve a intentarlo más tarde.","nametaken":"Ese nombre ya está en uso. Prueba con otro.","name":"Revisa tu nombre. Usa de 1 a 12 caracteres.","failed":"El servicio no está disponible. Inténtalo más tarde.","password":"La contraseña debe tener entre 6 y 64 caracteres."},"validity":{"missing":"Completa este campo.","name":"Revisa tu nombre. Usa de 1 a 12 caracteres.","password":"La contraseña debe tener entre 6 y 64 caracteres.","checkbox":"Marca esta casilla para continuar."}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -66,22 +66,22 @@
 <figcaption><svg aria-hidden="true" class="i i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10c0 5.2-7.5 12-7.5 12S4.5 15.2 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Mong Kok</figcaption></figure><div class="wrap"><div class="panel">
       <div class="tabs" role="tablist" aria-label="Cuenta">
         <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0">Iniciar sesión</button>
-        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">Código de invitación</button>
+        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">Clave de invitación</button>
       </div>
 
       <div id="pane-login" role="tabpanel" aria-labelledby="tab-login">
         <form method="post" novalidate data-account="login">
           <h1>Qué bien verte de nuevo</h1>
           <div>
-            <label for="login-user">Correo electrónico</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">Nombre</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">Contraseña</label>
-              <a href="mailto:noahyu0315@gmail.com">¿Olvidaste la contraseña?</a>
+              <a href="#forgot">¿Olvidaste la contraseña?</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">Iniciar sesión</button>
           <p><a href="/es/#preregister">Prerregistro gratis</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>¿Tienes una invitación?</h1>
-          <p>Introduce tu código de acceso anticipado para crear una cuenta de LetsMeetVerse.</p>
+          <p>Tu clave sirve una sola vez, para crear la cuenta. Después solo necesitas tu nombre y tu contraseña.</p>
           <div>
-            <label for="register-code">Código de invitación</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <label for="register-code">Clave de invitación</label>
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">Correo electrónico</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">Nombre</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>Acepto las normas de la comunidad. Las citas requieren tener 18 años o más.</span></label>
-          <fieldset id="account-details" hidden disabled><legend>Datos de tu cuenta</legend>
-            <label for="register-user">Nombre de usuario</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">Usa de 3 a 16 letras latinas sin acentos, números o guiones bajos.</small>
-            <label for="register-name">Nombre visible</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">Contraseña</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">Continuar</span>
-            <span class="create">Crear mi cuenta</span>
-          </button>
+          <div>
+            <label for="register-password">Contraseña</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>Tengo al menos 13 años y acepto los documentos «<a href="/es/terms/">Condiciones de uso</a>» y «<a href="/es/privacy/">Política de privacidad</a>».</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>Tengo 18 años o más. Hace falta para hablar por voz con quienes están cerca.</span></label>
+          <button type="submit" class="button">Crear mi cuenta</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>Contraseña nueva</h1>
+          <p>Usa la clave con la que creaste la cuenta. Así sabemos que es tuya.</p>
+          <div>
+            <label for="forgot-name">Nombre</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">Clave de invitación</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">Contraseña nueva</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">Guardar contraseña</button>
+          <p><a href="#login">Volver a iniciar sesión</a></p>
         </form>
       </div>
 

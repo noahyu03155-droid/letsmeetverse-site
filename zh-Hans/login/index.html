@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"zh-Hans","account":{"busy":"请稍候……","signed":"登录成功。LetsMeetVerse 正在开发中。","created":"账号已创建，登录成功。","bad":"请检查邮箱和密码。","eacode":"请检查邀请码后重试。","eawait":"尝试次数过多，请稍后再试。","taken":"该用户名已被使用。","emailtaken":"该邮箱已注册，请切换到登录。","nametaken":"该显示名称已被使用。","username":"请输入 3 至 16 个英文字母、数字或下划线。","name":"显示名称不能超过 12 个字符。","failed":"暂时无法连接服务，请稍后再试。","password":"密码长度为 6 至 64 个字符。"},"validity":{"missing":"请填写此项。","email":"请输入有效的邮箱地址。","username":"请输入 3 至 16 个英文字母、数字或下划线。","name":"显示名称不能超过 12 个字符。","password":"密码长度为 6 至 64 个字符。","checkbox":"请先同意社区守则。"}}</script>
+<script type="application/json" id="words">{"lang":"zh-Hans","account":{"busy":"请稍候……","signed":"登录成功。这条街很快就在这里开放。","created":"账号开好了，已登录。这条街很快就在这里开放。","changed":"密码已更改，登录成功。","bad":"名字或密码不对，请检查后重试。","pierInvite":"邀请码不对，或者已经用过。以前来过的话，请用“登录”。","pierKey":"名字和邀请码对不上，请检查两项。","eawait":"尝试次数过多，请稍后再试。","nametaken":"这个名字有人用了，换一个试试。","name":"请检查名字，长度为 1 至 12 个字符。","failed":"暂时无法连接服务，请稍后再试。","password":"密码长度为 6 至 64 个字符。"},"validity":{"missing":"请填写此项。","name":"请检查名字，长度为 1 至 12 个字符。","password":"密码长度为 6 至 64 个字符。","checkbox":"请先勾选同意。"}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -73,15 +73,15 @@
         <form method="post" novalidate data-account="login">
           <h1>欢迎回来</h1>
           <div>
-            <label for="login-user">电子邮箱</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">名字</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">密码</label>
-              <a href="mailto:noahyu0315@gmail.com">忘记密码了？</a>
+              <a href="#forgot">忘记密码了？</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">登录</button>
           <p><a href="/zh-Hans/#preregister">免费预约</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>收到邀请了？</h1>
-          <p>输入抢先体验邀请码，创建 LetsMeetVerse 账号。</p>
+          <p>邀请码只用一次，用来开账号。以后只要名字和密码。</p>
           <div>
             <label for="register-code">邀请码</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">电子邮箱</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">名字</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>我同意遵守社区守则。约会功能仅限年满 18 岁的玩家。</span></label>
-          <fieldset id="account-details" hidden disabled><legend>账号信息</legend>
-            <label for="register-user">用户名</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">请输入 3 至 16 个英文字母、数字或下划线。</small>
-            <label for="register-name">显示名称</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">密码</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">继续</span>
-            <span class="create">创建账号</span>
-          </button>
+          <div>
+            <label for="register-password">密码</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>我已满 13 岁，同意《<a href="/zh-Hans/terms/">服务条款</a>》和《<a href="/zh-Hans/privacy/">隐私政策</a>》。</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>我已满 18 岁。和附近的人语音聊天需要勾选。</span></label>
+          <button type="submit" class="button">创建账号</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>新密码</h1>
+          <p>填你第一次进来时用的邀请码，证明账号是你的。</p>
+          <div>
+            <label for="forgot-name">名字</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">邀请码</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">新密码</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">保存新密码</button>
+          <p><a href="#login">返回登录</a></p>
         </form>
       </div>
 

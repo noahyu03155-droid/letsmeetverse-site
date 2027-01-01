@@ -22,10 +22,10 @@
     <h2>还有谁会接触到</h2>
     <p>只有游戏运行所依赖的服务：Railway（游戏服务器和数据库）、GitHub Pages（官网）和 Google（仅当你选择 Google 登录时）。法律要求时我们也可能披露信息。</p>
     <h2>删除你的信息</h2>
-    <p>你可以随时自己删除游戏账号及其数据：在游戏里打开 <strong>设置 → 删除账号</strong>，立即生效，无法恢复。如果已经无法登录，请看 <a href="../delete-account/">删除账号</a> 页面，或用你注册时的邮箱发信到 <a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a>，我们会删除你的预约记录，或删除你的游戏账号及其数据。你也可以询问我们保存了哪些信息，或要求更正。</p>
+    <p>你可以随时自己删除游戏账号及其数据：在游戏里打开 <strong>设置 → 删除账号</strong>，立即生效，无法恢复。如果已经无法登录，请看 <a href="../delete-account/">删除账号</a> 页面，或用你注册时的邮箱发信到 <a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a>，我们会删除你的预约记录，或删除你的游戏账号及其数据。你也可以询问我们保存了哪些信息，或要求更正。</p>
     <h2>儿童</h2>
     <p>LetsMeetVerse 不面向 13 岁以下儿童，他们不应注册账号或预约。部分功能仅限成年人使用。</p>
     <h2>变更</h2>
     <p>本政策如有变更，新版本会连同新的日期发布在这里。</p>
     <h2>联系方式</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

@@ -27,4 +27,4 @@
     <h2>약관 변경</h2>
     <p>약관 변경 시 새 날짜와 함께 여기에 게시합니다. 계속 플레이하면 변경에 동의한 것으로 봅니다.</p>
     <h2>문의처</h2>
-    <p><a href="mailto:noahyu0315@gmail.com">noahyu0315@gmail.com</a></p>
+    <p><a href="mailto:hello@letsmeetverse.com">hello@letsmeetverse.com</a></p>

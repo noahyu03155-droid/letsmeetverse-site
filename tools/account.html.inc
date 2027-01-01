@@ -8,15 +8,15 @@
         <form method="post" novalidate data-account="login">
           <h1>{{welcome}}</h1>
           <div>
-            <label for="login-user">{{email}}</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">{{player}}</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">{{password}}</label>
-              <a href="mailto:noahyu0315@gmail.com">{{forgot}}</a>
+              <a href="#forgot">{{forgot}}</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">{{login}}</button>
           <p><a href="{{base}}#preregister">{{join}}</a></p>
@@ -24,27 +24,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>{{got}}</h1>
-          <p>{{instructions}}</p>
+          <p>{{keyOnce}}</p>
           <div>
             <label for="register-code">{{code}}</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">{{email}}</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">{{player}}</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>{{rules}}</span></label>
-          <fieldset id="account-details" hidden disabled><legend>{{details}}</legend>
-            <label for="register-user">{{user}}</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">{{username}}</small>
-            <label for="register-name">{{display}}</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">{{password}}</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">{{nextStep}}</span>
-            <span class="create">{{create}}</span>
-          </button>
+          <div>
+            <label for="register-password">{{password}}</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>{{consent}}</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>{{adult}}</span></label>
+          <button type="submit" class="button">{{create}}</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>{{newPass}}</h1>
+          <p>{{proof}}</p>
+          <div>
+            <label for="forgot-name">{{player}}</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">{{code}}</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">{{newPass}}</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">{{setNew}}</button>
+          <p><a href="#login">{{toLogin}}</a></p>
         </form>
       </div>
 

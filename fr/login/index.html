@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"fr","account":{"busy":"Veuillez patienter…","signed":"Vous êtes connecté. LetsMeetVerse est en développement.","created":"Votre compte est créé et la session est ouverte.","bad":"Vérifiez votre adresse e-mail et votre mot de passe.","eacode":"Vérifiez le code d’invitation et réessayez.","eawait":"Trop de tentatives. Réessayez plus tard.","taken":"Ce nom d’utilisateur est déjà pris.","emailtaken":"Cette adresse est déjà enregistrée. Ouvrez l’onglet de connexion.","nametaken":"Ce nom affiché est déjà pris.","username":"Utilisez de 3 à 16 lettres latines sans accent, chiffres ou traits de soulignement.","name":"Le nom affiché est limité à 12 caractères.","failed":"Service indisponible. Réessayez plus tard.","password":"Le mot de passe doit comporter entre 6 et 64 caractères."},"validity":{"missing":"Remplissez ce champ.","email":"Saisissez une adresse e-mail valide.","username":"Utilisez de 3 à 16 lettres latines sans accent, chiffres ou traits de soulignement.","name":"Le nom affiché est limité à 12 caractères.","password":"Le mot de passe doit comporter entre 6 et 64 caractères.","checkbox":"Acceptez les règles de la communauté pour continuer."}}</script>
+<script type="application/json" id="words">{"lang":"fr","account":{"busy":"Veuillez patienter…","signed":"Vous êtes connecté. La rue ouvrira bientôt ici.","created":"Votre compte est prêt et vous êtes connecté. La rue ouvrira bientôt ici.","changed":"Mot de passe modifié. Vous êtes connecté.","bad":"Nom ou mot de passe incorrect. Vérifiez les deux champs.","pierInvite":"Ce code est incorrect ou déjà utilisé. Si vous avez un compte, choisissez « Connexion ».","pierKey":"Ce nom et ce code ne vont pas ensemble. Vérifiez les deux.","eawait":"Trop de tentatives. Réessayez plus tard.","nametaken":"Ce nom est déjà pris. Essayez-en un autre.","name":"Vérifiez votre nom. Utilisez de 1 à 12 caractères.","failed":"Service indisponible. Réessayez plus tard.","password":"Le mot de passe doit comporter entre 6 et 64 caractères."},"validity":{"missing":"Remplissez ce champ.","name":"Vérifiez votre nom. Utilisez de 1 à 12 caractères.","password":"Le mot de passe doit comporter entre 6 et 64 caractères.","checkbox":"Cochez cette case pour continuer."}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -73,15 +73,15 @@
         <form method="post" novalidate data-account="login">
           <h1>Bon retour parmi nous</h1>
           <div>
-            <label for="login-user">Adresse e-mail</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">Nom</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">Mot de passe</label>
-              <a href="mailto:noahyu0315@gmail.com">Mot de passe oublié ?</a>
+              <a href="#forgot">Mot de passe oublié ?</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">Connexion</button>
           <p><a href="/fr/#preregister">Se préinscrire gratuitement</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>Vous avez une invitation ?</h1>
-          <p>Saisissez votre code d’accès anticipé pour créer un compte LetsMeetVerse.</p>
+          <p>Votre code sert une seule fois, pour créer le compte. Ensuite, votre nom et votre mot de passe suffisent.</p>
           <div>
             <label for="register-code">Code d’invitation</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">Adresse e-mail</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">Nom</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>J’accepte les règles de la communauté. Les rencontres amoureuses sont réservées aux personnes de 18 ans et plus.</span></label>
-          <fieldset id="account-details" hidden disabled><legend>Informations du compte</legend>
-            <label for="register-user">Nom d’utilisateur</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">Utilisez de 3 à 16 lettres latines sans accent, chiffres ou traits de soulignement.</small>
-            <label for="register-name">Nom affiché</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">Mot de passe</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">Poursuivre</span>
-            <span class="create">Créer mon compte</span>
-          </button>
+          <div>
+            <label for="register-password">Mot de passe</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>J’ai au moins 13 ans et j’accepte les documents « <a href="/fr/terms/">Conditions d’utilisation</a> » et « <a href="/fr/privacy/">Politique de confidentialité</a> ».</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>J’ai 18 ans ou plus. C’est nécessaire pour parler de vive voix aux personnes proches.</span></label>
+          <button type="submit" class="button">Créer mon compte</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>Nouveau mot de passe</h1>
+          <p>Saisissez le code utilisé pour créer le compte. Il prouve que le compte est à vous.</p>
+          <div>
+            <label for="forgot-name">Nom</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">Code d’invitation</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">Nouveau mot de passe</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">Enregistrer</button>
+          <p><a href="#login">Retour à la connexion</a></p>
         </form>
       </div>
 

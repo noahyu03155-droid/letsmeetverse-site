@@ -39,7 +39,7 @@
 <script src="/assets/pier/site.js"></script>
 <link rel="stylesheet" href="/fonts/cjk.css">
 <link rel="stylesheet" href="/night.css">
-<script type="application/json" id="words">{"lang":"ja","account":{"busy":"お待ちください…","signed":"ログインしました。LetsMeetVerse は開発中です。","created":"アカウントを作成し、ログインしました。","bad":"メールアドレスとパスワードをご確認ください。","eacode":"招待コードを確認して、もう一度お試しください。","eawait":"試行回数が上限に達しました。しばらくしてからお試しください。","taken":"このユーザー名は使用されています。","emailtaken":"このメールアドレスは登録済みです。ログイン画面にお進みください。","nametaken":"この表示名は使用されています。","username":"半角英数字とアンダースコアで3～16文字にしてください。","name":"表示名は12文字以内で入力してください。","failed":"現在サービスを利用できません。後ほどお試しください。","password":"パスワードは6～64文字で入力してください。"},"validity":{"missing":"この項目を入力してください。","email":"正しいメールアドレスを入力してください。","username":"半角英数字とアンダースコアで3～16文字にしてください。","name":"表示名は12文字以内で入力してください。","password":"パスワードは6～64文字で入力してください。","checkbox":"コミュニティ規約への同意が必要です。"}}</script>
+<script type="application/json" id="words">{"lang":"ja","account":{"busy":"お待ちください…","signed":"ログインしました。通りはまもなくここで開きます。","created":"アカウントができました。ログイン済みです。通りはまもなくここで開きます。","changed":"パスワードを変更し、ログインしました。","bad":"名前またはパスワードが違います。両方を確認してください。","pierInvite":"招待キーが違うか、すでに使われています。アカウントがある方は「ログイン」からどうぞ。","pierKey":"名前と招待キーの組み合わせが違います。両方を確認してください。","eawait":"試行回数が上限に達しました。しばらくしてからお試しください。","nametaken":"その名前は使われています。別の名前をお試しください。","name":"名前を確認してください。1～12文字で入力できます。","failed":"現在サービスを利用できません。後ほどお試しください。","password":"パスワードは6～64文字で入力してください。"},"validity":{"missing":"この項目を入力してください。","name":"名前を確認してください。1～12文字で入力できます。","password":"パスワードは6～64文字で入力してください。","checkbox":"同意にチェックを入れてください。"}}</script>
 <script defer src="/assets/pier/coast.js"></script>
 <script defer src="/assets/pier/account.js"></script>
 <script defer src="/hit.js"></script>
@@ -66,22 +66,22 @@
 <figcaption><svg aria-hidden="true" class="i i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10c0 5.2-7.5 12-7.5 12S4.5 15.2 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>旺角</figcaption></figure><div class="wrap"><div class="panel">
       <div class="tabs" role="tablist" aria-label="アカウント">
         <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="pane-login" tabindex="0">ログイン</button>
-        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">招待コード</button>
+        <button type="button" role="tab" id="tab-invite" aria-selected="false" aria-controls="pane-invite" tabindex="-1">招待キー</button>
       </div>
 
       <div id="pane-login" role="tabpanel" aria-labelledby="tab-login">
         <form method="post" novalidate data-account="login">
           <h1>おかえりなさい</h1>
           <div>
-            <label for="login-user">メールアドレス</label>
-            <input id="login-user" class="fld" type="email" autocomplete="email" name="username" required="required">
+            <label for="login-user">名前</label>
+            <input id="login-user" class="fld" name="username" autocomplete="username" maxlength="32" required>
           </div>
           <div>
             <div class="password-row">
               <label for="login-password">パスワード</label>
-              <a href="mailto:noahyu0315@gmail.com">パスワードをお忘れですか？</a>
+              <a href="#forgot">パスワードをお忘れですか？</a>
             </div>
-            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" required="required">
+            <input id="login-password" class="fld" type="password" autocomplete="current-password" name="password" maxlength="64" required>
           </div>
           <button type="submit" class="button">ログイン</button>
           <p><a href="/ja/#preregister">無料で事前登録</a></p>
@@ -89,27 +89,45 @@
       </div>
 
       <div id="pane-invite" hidden role="tabpanel" aria-labelledby="tab-invite">
-        <form method="post" novalidate data-account="invite">
+        <form method="post" novalidate data-account="register">
           <h1>招待が届きましたか？</h1>
-          <p>早期アクセスの招待コードで LetsMeetVerse のアカウントを作成できます。</p>
+          <p>招待キーはアカウントを作るときに一度だけ使います。次からは名前とパスワードで入れます。</p>
           <div>
-            <label for="register-code">招待コード</label>
-            <input id="register-code" class="fld" type="text" name="code" required="required" maxlength="64">
+            <label for="register-code">招待キー</label>
+            <input id="register-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
           </div>
           <div>
-            <label for="register-email">メールアドレス</label>
-            <input id="register-email" class="fld" type="email" autocomplete="email" name="email" required="required" maxlength="160">
+            <label for="register-name">名前</label>
+            <input id="register-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
           </div>
-          <label class="consent"><input type="checkbox" required="required"> <span>コミュニティ規約に同意します。デート機能は18歳以上の方に限られます。</span></label>
-          <fieldset id="account-details" hidden disabled><legend>アカウント情報</legend>
-            <label for="register-user">ユーザー名</label><input class="fld" id="register-user" name="username" autocomplete="username" required minlength="3" maxlength="16" pattern="[a-zA-Z0-9_]{3,16}" aria-describedby="username-help"><small id="username-help">半角英数字とアンダースコアで3～16文字にしてください。</small>
-            <label for="register-name">表示名</label><input class="fld" id="register-name" name="name" autocomplete="nickname" maxlength="12" required>
-            <label for="register-password">パスワード</label><input class="fld" id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="64" required>
-          </fieldset>
-          <button type="submit" class="button">
-            <span class="continue">次へ</span>
-            <span class="create">アカウントを作成</span>
-          </button>
+          <div>
+            <label for="register-password">パスワード</label>
+            <input id="register-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <label class="consent"><input type="checkbox" name="agree" required> <span>私は13歳以上で、<a href="/ja/terms/">利用規約</a>と<a href="/ja/privacy/">プライバシーポリシー</a>に同意します。</span></label>
+          <label class="consent"><input type="checkbox" name="adult"> <span>18歳以上です。近くの人とのボイスチャットに必要です。</span></label>
+          <button type="submit" class="button">アカウントを作成</button>
+        </form>
+      </div>
+
+      <div id="pane-forgot" hidden>
+        <form method="post" novalidate data-account="reset">
+          <h1>新しいパスワード</h1>
+          <p>アカウントを作ったときの招待キーを入力してください。ご本人の確認に使います。</p>
+          <div>
+            <label for="forgot-name">名前</label>
+            <input id="forgot-name" class="fld" name="name" autocomplete="username" maxlength="12" required>
+          </div>
+          <div>
+            <label for="forgot-code">招待キー</label>
+            <input id="forgot-code" class="fld" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="64" required>
+          </div>
+          <div>
+            <label for="forgot-password">新しいパスワード</label>
+            <input id="forgot-password" class="fld" type="password" autocomplete="new-password" name="password" minlength="6" maxlength="64" required>
+          </div>
+          <button type="submit" class="button">パスワードを変更</button>
+          <p><a href="#login">ログインに戻る</a></p>
         </form>
       </div>
 

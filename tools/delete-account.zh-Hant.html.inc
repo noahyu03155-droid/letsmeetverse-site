@@ -9,7 +9,7 @@
     </ol>
     <p>帳號會立即刪除，所有裝置都會登出。刪除後無法恢復。</p>
     <h2>無法登入時</h2>
-    <p>請用帳號綁定的電子信箱（或預約時用的電子信箱）發信到 <a href="mailto:noahyu0315@gmail.com?subject=Delete%20my%20LetsMeetVerse%20account">noahyu0315@gmail.com</a>，標題寫“刪除我的 LetsMeetVerse 帳號”，並告訴我們你的使用者名稱或角色名。我們可能會問一個問題來確認帳號屬於你，然後在 30 天內刪除，完成後回信告知。</p>
+    <p>請用帳號綁定的電子信箱（或預約時用的電子信箱）發信到 <a href="mailto:hello@letsmeetverse.com?subject=Delete%20my%20LetsMeetVerse%20account">hello@letsmeetverse.com</a>，標題寫“刪除我的 LetsMeetVerse 帳號”，並告訴我們你的使用者名稱或角色名。我們可能會問一個問題來確認帳號屬於你，然後在 30 天內刪除，完成後回信告知。</p>
     <h2>會刪除哪些內容</h2>
     <ul>
       <li>你的登入資訊：使用者名稱、密碼雜湊、登入權杖，以及綁定的 Google（或 Apple）帳號。</li>

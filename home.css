@@ -256,6 +256,15 @@ html[lang=ru] .in h2{font-size:clamp(32px,min(6.7vw,13vh),104px)}
   html[lang=ru] .row{display:grid;grid-template-columns:minmax(0,1fr)}
   html[lang=ru] .row button{padding-block:15px}
 }
+/* the Dev Diary keeps its place in the bar wherever its name is short enough */
+@media (max-width:900px){html:is([lang=es],[lang=fr],[lang=ru]) .bar .diary{display:none}}
+@media (min-width:360px) and (max-width:540px){
+  html:is([lang=en],[lang|=zh],[lang=ja],[lang=ko]) .bar .diary{display:inline;white-space:nowrap}
+  html:is([lang=en],[lang|=zh]) :is(.bar,.bar nav){gap:12px}
+  html:is([lang=en],[lang|=zh]) .mark{font-size:22px}
+  html:is([lang=en],[lang|=zh]) .bar nav{font-size:15px}
+  html:is([lang=en],[lang|=zh]) .bar .go{white-space:nowrap;font-size:17px;padding:9px 11px 10px}
+}
 @media (max-width:360px){
   html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .mark{font-size:22px}
   html:is([lang=es],[lang=fr],[lang=ja],[lang=ko],[lang=ru]) .bar .go{padding-inline:9px}

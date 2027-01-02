@@ -105,6 +105,39 @@
     </div>
   </section>
 
+  <!-- what you do there: nine windows, the last one dark. A new thing in the game is a new window: a line here, a word in home.js, two films and two pictures in assets/home/wall/ (1280 x 720 and 648 x 1152, silent, a few seconds that loop) -->
+  <section class="wall" id="wall" aria-labelledby="h-wall">
+    <div class="stage">
+      <h2 id="h-wall" data-w="wall">¿Y qué haces allí?</h2>
+      <ul>
+        <li class="win" data-film="fish"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/fish-tall.webp" width="648" height="1152"><img src="/assets/home/wall/fish.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wFish">Nada, si quieres.</p></li>
+        <li class="win" data-film="street"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/street-tall.webp" width="648" height="1152"><img src="/assets/home/wall/street.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wStreet">Cruzar un océano y volver para cenar.</p></li>
+        <li class="win" data-film="rink"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/rink-tall.webp" width="648" height="1152"><img src="/assets/home/wall/rink.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRink">Patinar.</p></li>
+        <li class="win" data-film="board"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/board-tall.webp" width="648" height="1152"><img src="/assets/home/wall/board.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wBoard">O patinar sobre ruedas.</p></li>
+        <li class="win" data-film="coaster"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/coaster-tall.webp" width="648" height="1152"><img src="/assets/home/wall/coaster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wCoaster">Gritar. O no.</p></li>
+        <li class="win" data-film="club"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/club-tall.webp" width="648" height="1152"><img src="/assets/home/wall/club.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wClub">Cantar fatal. Nadie se va.</p></li>
+        <li class="win" data-film="house"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/house-tall.webp" width="648" height="1152"><img src="/assets/home/wall/house.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wHouse">Hay un edificio sin nombre. No entres.</p></li>
+        <li class="win" data-film="room"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/room-tall.webp" width="648" height="1152"><img src="/assets/home/wall/room.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRoom">Volver a casa. Comprar la lámpara fea.</p></li>
+        <li class="win none"><div class="pane"></div><p data-w="wNone">Esta está vacía.</p><a class="bring" href="#signup" data-w="wWho">¿A quién vas a traer?</a></li>
+      </ul>
+    </div>
+  </section>
+  <p class="made" data-w="wNote">Todo está grabado dentro del juego, que seguimos construyendo. Cada novedad enciende otra ventana.</p>
+
+  <!-- Ga La Uncle hides in the picture, somewhere else every time. Found: one ticket, one draw (the window "won" at the end of the page) -->
+  <section class="find" id="uncle" aria-labelledby="h-find">
+    <div class="scene">
+      <picture class="back"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/uncle/street-tall.webp" width="1080" height="1920"><img src="/assets/home/uncle/street.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Una calle del mercado de Mong Kok en una noche de nieve. Ga La Uncle se esconde en algún rincón." data-alt="findAlt"></picture>
+      <button type="button" class="him" data-label="him" aria-label="Ga La Uncle"><img alt=""><span data-w="psst">pst…</span></button>
+    </div>
+    <div class="torch" aria-hidden="true"></div>
+    <div class="tell">
+      <h2 id="h-find" data-w="find">Nadie invitó a Ga&nbsp;La&nbsp;Uncle.</h2>
+      <p data-w="findLine">En el juego se esconde cada vez en un sitio distinto. Encuéntralo y te da un boleto. Un boleto, un sorteo, cincuenta premios.</p>
+      <p class="now" data-w="findNow">Ahora mismo está escondido en esta imagen.</p>
+    </div>
+  </section>
+
   <!-- the world, lights going on -->
   <section class="world" aria-labelledby="h-world">
     <div class="stage back"><h2 class="rise" id="h-world" data-w="world">Y pronto, más ciudades.</h2></div>
@@ -170,6 +203,23 @@
     <p class="note"><span id="ends" data-w="giftEnds">Hasta el 14 de enero a las 23:59, hora de Los Ángeles.</span> <a href="/es/privacy/" data-w="privacyMore">Cómo usamos tu correo</a></p>
   </div>
   <p class="c" data-w="giftPic">Imagen de diseño</p>
+</dialog>
+
+<!-- Ga La Uncle is found: a ticket, a draw, a prize -->
+<dialog class="gift won" aria-labelledby="h-won">
+  <div class="look"><img src="/assets/home/uncle/wah.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Ga La Uncle, un señor mayor con gorro de lana naranja y un palillo en la boca, grita de sorpresa." data-alt="wonAlt"></div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label="Cerrar"></button></form>
+  <div class="give">
+    <h2 id="h-won" tabindex="-1" autofocus data-w="won">¡UAH! ¿Cómo me has encontrado?</h2>
+    <p data-w="wonLine">Bueno, va. UN boleto. Un sorteo.</p>
+    <button type="button" class="ticket"><i aria-hidden="true"></i><b data-w="draw">Probar suerte</b></button>
+    <div class="prize" hidden>
+      <div class="reel" aria-hidden="true"><div></div></div>
+      <div><p class="got" role="status"></p><p data-w="wonBag">Esto es solo un ensayo. En el juego te lo quedas.</p></div>
+    </div>
+    <p class="then" hidden><a class="go" href="#signup" data-w="signup">Apuntarme</a><button type="button" class="more" data-w="again">Buscarlo otra vez</button></p>
+    <p class="note" data-w="odds">Los boletos no se venden. En seis de cada diez salen 50 monedas.</p>
+  </div>
 </dialog>
 
 </body>

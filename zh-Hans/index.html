@@ -105,6 +105,39 @@
     </div>
   </section>
 
+  <!-- what you do there: nine windows, the last one dark. A new thing in the game is a new window: a line here, a word in home.js, two films and two pictures in assets/home/wall/ (1280 x 720 and 648 x 1152, silent, a few seconds that loop) -->
+  <section class="wall" id="wall" aria-labelledby="h-wall">
+    <div class="stage">
+      <h2 id="h-wall" data-w="wall">在里面​可以做什么？</h2>
+      <ul>
+        <li class="win" data-film="fish"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/fish-tall.webp" width="648" height="1152"><img src="/assets/home/wall/fish.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wFish">什么都不做​也可以。</p></li>
+        <li class="win" data-film="street"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/street-tall.webp" width="648" height="1152"><img src="/assets/home/wall/street.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wStreet">越过一个​太平洋，赶得回来​吃晚饭。</p></li>
+        <li class="win" data-film="rink"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/rink-tall.webp" width="648" height="1152"><img src="/assets/home/wall/rink.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRink">溜冰。</p></li>
+        <li class="win" data-film="board"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/board-tall.webp" width="648" height="1152"><img src="/assets/home/wall/board.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wBoard">或者溜滑板。</p></li>
+        <li class="win" data-film="coaster"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/coaster-tall.webp" width="648" height="1152"><img src="/assets/home/wall/coaster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wCoaster">尖叫。不叫也行。</p></li>
+        <li class="win" data-film="club"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/club-tall.webp" width="648" height="1152"><img src="/assets/home/wall/club.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wClub">唱跑调了，也没人离场。</p></li>
+        <li class="win" data-film="house"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/house-tall.webp" width="648" height="1152"><img src="/assets/home/wall/house.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wHouse">有一栋楼​没有名字。别进去。</p></li>
+        <li class="win" data-film="room"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/room-tall.webp" width="648" height="1152"><img src="/assets/home/wall/room.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRoom">回家，买一盏​最丑的灯。</p></li>
+        <li class="win none"><div class="pane"></div><p data-w="wNone">这一格是空的。</p><a class="bring" href="#signup" data-w="wWho">你会带​谁来？</a></li>
+      </ul>
+    </div>
+  </section>
+  <p class="made" data-w="wNote">全部在游戏里实拍，我们还在做。每放进一样新东西，就多亮一格。</p>
+
+  <!-- Ga La Uncle hides in the picture, somewhere else every time. Found: one ticket, one draw (the window "won" at the end of the page) -->
+  <section class="find" id="uncle" aria-labelledby="h-find">
+    <div class="scene">
+      <picture class="back"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/uncle/street-tall.webp" width="1080" height="1920"><img src="/assets/home/uncle/street.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="下雪的夜晚，旺角一条市集街，Ga La Uncle 躲在里面某个地方。" data-alt="findAlt"></picture>
+      <button type="button" class="him" data-label="him" aria-label="Ga La Uncle"><img alt=""><span data-w="psst">嘘……</span></button>
+    </div>
+    <div class="torch" aria-hidden="true"></div>
+    <div class="tell">
+      <h2 id="h-find" data-w="find">没人请 Ga&nbsp;La&nbsp;Uncle 来。</h2>
+      <p data-w="findLine">在游戏里，他每次都躲在不同的地方。找到他，他就给你一张抽奖券。一张券，抽一次，五十样奖品。</p>
+      <p class="now" data-w="findNow">他现在就躲在这张图里。</p>
+    </div>
+  </section>
+
   <!-- the world, lights going on -->
   <section class="world" aria-labelledby="h-world">
     <div class="stage back"><h2 class="rise" id="h-world" data-w="world">更多城市，陆续登场</h2></div>
@@ -170,6 +203,23 @@
     <p class="note"><span id="ends" data-w="giftEnds">截止：洛杉矶时间 1 月 14 日晚上 11:59。</span> <a href="/zh-Hans/privacy/" data-w="privacyMore">我们怎样使用你的邮箱</a></p>
   </div>
   <p class="c" data-w="giftPic">设计图</p>
+</dialog>
+
+<!-- Ga La Uncle is found: a ticket, a draw, a prize -->
+<dialog class="gift won" aria-labelledby="h-won">
+  <div class="look"><img src="/assets/home/uncle/wah.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Ga La Uncle，戴橙色毛线帽、咬着牙签的大叔，吓得大叫。" data-alt="wonAlt"></div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label="关闭"></button></form>
+  <div class="give">
+    <h2 id="h-won" tabindex="-1" autofocus data-w="won">哇！你怎么找到我的？！</h2>
+    <p data-w="wonLine">好啦好啦。一张券，抽一次。</p>
+    <button type="button" class="ticket"><i aria-hidden="true"></i><b data-w="draw">抽奖</b></button>
+    <div class="prize" hidden>
+      <div class="reel" aria-hidden="true"><div></div></div>
+      <div><p class="got" role="status"></p><p data-w="wonBag">这次只是练习。在游戏里抽到，就是你的。</p></div>
+    </div>
+    <p class="then" hidden><a class="go" href="#signup" data-w="signup">预约</a><button type="button" class="more" data-w="again">再找他一次</button></p>
+    <p class="note" data-w="odds">抽奖券不卖。十张里有六张是 50 游戏币。</p>
+  </div>
 </dialog>
 
 </body>

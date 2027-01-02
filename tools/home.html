@@ -97,6 +97,39 @@
     </div>
   </section>
 
+  <!-- what you do there: nine windows, the last one dark. A new thing in the game is a new window: a line here, a word in home.js, two films and two pictures in assets/home/wall/ (1280 x 720 and 648 x 1152, silent, a few seconds that loop) -->
+  <section class="wall" id="wall" aria-labelledby="h-wall">
+    <div class="stage">
+      <h2 id="h-wall" data-w="wall"></h2>
+      <ul>
+        <li class="win" data-film="fish"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/fish-tall.webp" width="648" height="1152"><img src="/assets/home/wall/fish.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wFish"></p></li>
+        <li class="win" data-film="street"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/street-tall.webp" width="648" height="1152"><img src="/assets/home/wall/street.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wStreet"></p></li>
+        <li class="win" data-film="rink"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/rink-tall.webp" width="648" height="1152"><img src="/assets/home/wall/rink.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRink"></p></li>
+        <li class="win" data-film="board"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/board-tall.webp" width="648" height="1152"><img src="/assets/home/wall/board.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wBoard"></p></li>
+        <li class="win" data-film="coaster"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/coaster-tall.webp" width="648" height="1152"><img src="/assets/home/wall/coaster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wCoaster"></p></li>
+        <li class="win" data-film="club"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/club-tall.webp" width="648" height="1152"><img src="/assets/home/wall/club.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wClub"></p></li>
+        <li class="win" data-film="house"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/house-tall.webp" width="648" height="1152"><img src="/assets/home/wall/house.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wHouse"></p></li>
+        <li class="win" data-film="room"><div class="pane"><picture><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/wall/room-tall.webp" width="648" height="1152"><img src="/assets/home/wall/room.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""></picture></div><p data-w="wRoom"></p></li>
+        <li class="win none"><div class="pane"></div><p data-w="wNone"></p><a class="bring" href="#signup" data-w="wWho"></a></li>
+      </ul>
+    </div>
+  </section>
+  <p class="made" data-w="wNote"></p>
+
+  <!-- Ga La Uncle hides in the picture, somewhere else every time. Found: one ticket, one draw (the window "won" at the end of the page) -->
+  <section class="find" id="uncle" aria-labelledby="h-find">
+    <div class="scene">
+      <picture class="back"><source media="(max-aspect-ratio: 85/100)" srcset="/assets/home/uncle/street-tall.webp" width="1080" height="1920"><img src="/assets/home/uncle/street.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="" data-alt="findAlt"></picture>
+      <button type="button" class="him" data-label="him" aria-label=""><img alt=""><span data-w="psst"></span></button>
+    </div>
+    <div class="torch" aria-hidden="true"></div>
+    <div class="tell">
+      <h2 id="h-find" data-w="find"></h2>
+      <p data-w="findLine"></p>
+      <p class="now" data-w="findNow"></p>
+    </div>
+  </section>
+
   <!-- the world, lights going on -->
   <section class="world" aria-labelledby="h-world">
     <div class="stage back"><h2 class="rise" id="h-world" data-w="world"></h2></div>
@@ -162,6 +195,23 @@
     <p class="note"><span id="ends" data-w="giftEnds"></span> <a href="{{root}}privacy/" data-w="privacyMore"></a></p>
   </div>
   <p class="c" data-w="giftPic"></p>
+</dialog>
+
+<!-- Ga La Uncle is found: a ticket, a draw, a prize -->
+<dialog class="gift won" aria-labelledby="h-won">
+  <div class="look"><img src="/assets/home/uncle/wah.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="" data-alt="wonAlt"></div>
+  <form method="dialog"><button class="shut" data-label="close" aria-label=""></button></form>
+  <div class="give">
+    <h2 id="h-won" tabindex="-1" autofocus data-w="won"></h2>
+    <p data-w="wonLine"></p>
+    <button type="button" class="ticket"><i aria-hidden="true"></i><b data-w="draw"></b></button>
+    <div class="prize" hidden>
+      <div class="reel" aria-hidden="true"><div></div></div>
+      <div><p class="got" role="status"></p><p data-w="wonBag"></p></div>
+    </div>
+    <p class="then" hidden><a class="go" href="#signup" data-w="signup"></a><button type="button" class="more" data-w="again"></button></p>
+    <p class="note" data-w="odds"></p>
+  </div>
 </dialog>
 
 </body>

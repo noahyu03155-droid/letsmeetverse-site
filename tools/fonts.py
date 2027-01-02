@@ -1,5 +1,5 @@
 """Build subsets from local OFL sources or check glyphs in the shipped web fonts."""
-import argparse, json, logging, sys
+import argparse, json, logging, subprocess, sys
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -17,6 +17,7 @@ def strings(node):
         for v in node.values():yield from strings(v)
     elif isinstance(node,list):
         for v in node:yield from strings(v)
+words=json.loads(subprocess.check_output(['node','-e',"const s=require('fs').readFileSync('home.js','utf8');const a=s.indexOf('const WORDS = '),b=s.indexOf('};\\nconst LANG');console.log(JSON.stringify(new Function('return '+s.slice(a+14,b+1))()))"],cwd=root))
 class Reader(HTMLParser):
     def __init__(self):
         super().__init__();self.text='';self.script=False
@@ -39,6 +40,7 @@ def collect(locale):
     for p in paths:
         text=p.read_text(encoding='utf8')
         if '/home.css' not in text or locale in ('ja','ko'):r.feed(text)   # the front page brings its own fonts, but shares these two
+    if locale in ('ja','ko'):r.feed(''.join(words[locale].values()))   # also what the front page says later: answers, prizes
     return {ord(c) for c in r.text if not c.isspace() and c not in '\u200b\ufeff'}
 sets={l:collect(l) for l in ['en',*cjk,'es','fr','ru']}
 if args.sources:

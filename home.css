@@ -4,8 +4,8 @@
 @font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(assets/home/fonts/barlow-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(assets/home/fonts/barlow-latin-600-normal.woff2) format("woff2")}
 /* Chinese: the same heavy slanted voice, only the signs that are used (made from Noto Sans CJK Black) */
-@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2?v=gift0101) format("woff2")}
-@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2?v=gift0101) format("woff2")}
+@font-face{font-family:"LMV Voice TC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-tc.woff2?v=wall0102) format("woff2")}
+@font-face{font-family:"LMV Voice SC";font-style:italic;font-weight:800;font-display:swap;src:url(assets/home/fonts/voice-sc.woff2?v=wall0102) format("woff2")}
 :root{--night:#121026;--snow:#fff;--dusk:#ffa370;--neon:#99b0ff;--soft:#c3bde0;--side:max(clamp(20px,4vw,64px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--top:env(safe-area-inset-top,0px);--voice:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--read:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 :lang(zh-Hant){--voice:"Barlow Condensed","LMV Voice TC","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;--read:"Barlow","PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
@@ -89,6 +89,80 @@ body::after{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;opac
 .line{right:var(--side);bottom:clamp(30px,6vh,64px);max-width:15em;text-align:right}
 .first{left:var(--side);bottom:clamp(30px,6vh,64px);max-width:9em}
 
+/* what you do there. By itself a wall of pictures, each with its line. With .fly (home.js, where motion is welcome) the camera goes from window to window */
+.wall{position:relative;z-index:1}
+.wall .stage{position:relative;height:auto;overflow:visible;padding:14vh var(--side)}
+.wall h2,.find h2{font:italic 800 clamp(46px,min(7.4vw,14vh),132px)/.93 var(--voice);letter-spacing:-.016em;text-wrap:balance}
+.wall ul{list-style:none;margin:6vh 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1vw,16px)}
+.win{position:relative;aspect-ratio:16/9}
+.pane{position:absolute;inset:0;overflow:hidden;background:#0b0919}
+.pane img,.pane video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pane video{opacity:0}.pane .plays{opacity:1}
+.pane::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 46%,#0c0a1cd0)}
+.win p{position:absolute;left:5%;right:5%;bottom:7%;font:italic 800 clamp(19px,2.3vw,38px)/.98 var(--voice);text-wrap:balance}
+.none .pane{box-shadow:inset 0 0 0 2px var(--dusk)}.none .pane::after{display:none}
+.none p{top:11%;bottom:auto}
+.bring{position:absolute;left:5%;right:5%;bottom:8%;font:italic 800 clamp(24px,3.4vw,62px)/.95 var(--voice);color:var(--dusk);text-wrap:balance}
+.made{position:relative;z-index:3;margin:7vh auto;max-width:36em;padding:0 var(--side);text-align:center;color:var(--soft);text-wrap:balance}
+.wall.fly{height:calc(100vh + 460vh)}
+.fly .stage{position:sticky;height:100vh;height:100svh;overflow:hidden;padding:0}
+.fly h2{position:absolute;z-index:3;left:var(--side);right:var(--side);top:50%;transform:translateY(-50%);text-align:center;font-size:clamp(60px,min(11vw,25vh),210px);transition:opacity .4s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.fly.asked h2{opacity:0;transform:translateY(-62%)}
+.fly ul{position:absolute;inset:0;margin:0;display:block}
+.fly .win{position:static}
+.fly .pane{inset:auto;left:0;top:0;width:60vw;height:60vh;height:60svh;transform-origin:0 0;will-change:transform}
+.fly .pane picture{opacity:.05;transition:opacity .8s}.fly .on picture{opacity:1}
+.fly .pane video{transition:none;visibility:hidden}.fly .on video{visibility:visible}
+.fly .pane::after{opacity:0;transition:opacity .4s}.fly .now .pane::after{opacity:1}
+.fly .win:not(.on,.none) .pane{box-shadow:inset 0 0 0 1px #ffffff12}
+.fly .win p{z-index:2;left:calc(5vw + clamp(16px,2.6vw,44px));right:auto;bottom:calc(5vh + clamp(18px,4vh,44px));max-width:min(11em,80vw);font-size:clamp(46px,min(7vw,14.5vh),128px);line-height:.92;letter-spacing:-.014em;opacity:0;transform:translateY(.28em);transition:opacity .28s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.fly .now p{opacity:1;transform:none}
+.fly .none p{left:10vw;right:10vw;bottom:auto;top:50%;max-width:none;text-align:center;transform:translateY(-36%)}.fly .none.now p{transform:translateY(-50%)}
+.fly .bring{z-index:3;left:34.8vw;right:34.8vw;top:50%;bottom:auto;text-align:center;font-size:clamp(30px,min(4.7vw,9.6vh),92px);line-height:.92;text-decoration-thickness:2px;opacity:0;visibility:hidden;transform:translateY(-44%);transition:opacity .4s,transform .6s cubic-bezier(.2,.8,.2,1),visibility .4s}
+.fly.back .bring{opacity:1;visibility:visible;transform:translateY(-50%)}
+
+/* Ga La Uncle hides in the picture */
+.find{position:relative;z-index:1;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--night)}
+.find picture,.find picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find .back::after{display:none}
+.him{position:absolute;padding:0;border:0;border-radius:0;background:none;cursor:inherit;display:none}
+.him:hover{background:none}.him.there{display:block}
+.him img{display:block;width:100%;height:100%}
+.him::before{content:"";position:absolute;inset:-12px}                      /* a finger is wider than his face */
+.him:focus-visible{outline-offset:0}
+.him span{position:absolute;left:50%;bottom:100%;font:italic 800 24px/1 var(--voice);color:var(--snow);white-space:nowrap;text-shadow:0 0 5px #000,0 0 12px #000;opacity:0;transform:translate(-50%,6px);transition:opacity .5s,transform .5s}
+.psst .him span{opacity:1;transform:translate(-50%,-4px)}
+.torch{position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0c0a1ce6,#0c0a1c8c 34%,transparent 62%)}
+.tell{position:absolute;left:var(--side);top:clamp(84px,13vh,140px);width:min(33em,100% - 2*var(--side));pointer-events:none}
+.find h2{font-size:clamp(44px,min(6vw,11.5vh),108px)}
+.tell p{margin-top:.8em;font-size:clamp(17px,1.35vw,21px);line-height:1.45;text-wrap:pretty;text-shadow:0 0 10px #0c0a1c}
+.tell .now{font-weight:600;color:var(--dusk)}
+@media (hover:hover) and (min-aspect-ratio:85/100){
+  /* a dark street; the visitor carries the light */
+  .torch{background:linear-gradient(100deg,#0c0a1ce0 8%,#0c0a1c70 40%,transparent 58%),#0c0a1c8f}
+  .lit .torch{background:linear-gradient(100deg,#0c0a1cb8 6%,#0c0a1c40 38%,transparent 54%),radial-gradient(circle at var(--x) var(--y),transparent 7vmax,#0c0a1cc7 21vmax)}
+}
+
+/* found: his face, a ticket, a draw */
+.gift.won{background:#0a1210}
+.won .look::before{background:linear-gradient(270deg,#0a1210 44%,#0a1210a8 54%,transparent 68%)}
+.won .look img{width:56%;object-position:50% 30%}
+.won .give{margin-left:auto;padding:var(--pad) var(--pad) var(--pad) 0;width:min(50%,540px)}
+.won .note{margin-top:20px}
+.ticket{position:relative;display:flex;align-items:stretch;margin-top:26px;padding:0;width:min(360px,100%);height:124px;background:#f6efe0;color:#1c1712;border-radius:4px;font-size:46px;overflow:visible;transition:transform .25s cubic-bezier(.2,.8,.2,1);-webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat}
+.ticket:hover{background:#fff8ea;transform:rotate(-1.4deg) scale(1.02)}
+.ticket i{flex:0 0 88px;background:repeating-linear-gradient(90deg,#d6302a 0 9px,#f6efe0 9px 14px,#2a55b0 14px 23px,#f6efe0 23px 28px);border-right:3px dotted #1c171299;transition:transform .5s cubic-bezier(.5,0,.8,.5),opacity .5s;border-radius:4px 0 0 4px}
+.ticket b{flex:1;align-self:center;text-align:center;font-weight:inherit;transition:opacity .4s}
+.torn i{transform:translate(-34px,60px) rotate(-24deg);opacity:0}.torn b{opacity:0}.ticket.torn{background:#f6efe000}
+.prize{display:flex;align-items:center;gap:22px;margin-top:20px;min-height:170px}.prize[hidden],.then[hidden],.ticket[hidden]{display:none}
+.reel{flex:0 0 170px;height:170px;overflow:hidden;-webkit-mask:linear-gradient(#0000,#000 9% 91%,#0000);mask:linear-gradient(#0000,#000 9% 91%,#0000)}
+.reel i{display:block;width:170px;height:170px;background:url(assets/home/uncle/prizes.webp) 0 0/800% 500%}
+.got{min-height:1em;font:italic 800 clamp(28px,3vw,42px)/1 var(--voice);text-wrap:balance}
+.got~p{margin-top:10px;font-size:16px;line-height:1.4;color:var(--soft);opacity:0;transition:opacity .4s}.won-it .got~p{opacity:1}
+.then{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.then .go{background:var(--dusk);font-size:25px;padding:13px 24px 14px}.then .go:hover{background:#ffb88f}
+.more{background:none;color:inherit;font:600 17px/1.3 var(--read);padding:10px 0;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}.more:hover{background:none;text-decoration-thickness:2px}
+
 /* the world */
 .rise{position:absolute;left:0;right:0;bottom:50.5%;padding:0 var(--side);text-align:center;font:italic 800 min(11vw,28vh)/.92 var(--voice);letter-spacing:-.016em;will-change:transform}
 .under{position:absolute;left:0;right:0;bottom:clamp(40px,11vh,120px);padding:0 var(--side);text-align:center;font:700 clamp(23px,2.5vw,42px)/1.15 var(--voice);text-wrap:balance;text-shadow:0 0 6px var(--night),0 0 22px var(--night)}
@@ -145,6 +219,14 @@ form.ok~.code{text-align:center}
   .mk .name{top:9.5%;font-size:min(33vw,20vh)}
   .line{left:var(--side);right:auto;text-align:left;max-width:12.5em;bottom:clamp(28px,5vh,56px)}
   .first{bottom:calc(clamp(28px,5vh,56px) + 2.75em);max-width:none}
+  .wall ul{grid-template-columns:1fr 1fr}.win{aspect-ratio:9/16}.win p{font-size:min(6.6vw,30px)}.none{grid-column:1/-1;aspect-ratio:16/9}
+  .wall.fly{height:calc(100vh + 440vh)}
+  .fly h2{font-size:min(22vw,14vh)}
+  .fly .win p{font-size:min(16vw,9.6vh);bottom:calc(5vh + 26px)}
+  .fly .bring{left:35.2vw;right:35.2vw;font-size:min(8.2vw,5vh)}
+  .find h2{font-size:min(13.6vw,8vh)}
+  .tell{top:clamp(76px,10.5vh,110px)}.tell p{margin-top:.6em;font-size:16px;line-height:1.4}
+  .ticket{margin-top:18px;height:104px;width:100%}.prize{min-height:140px;gap:16px;margin-top:14px}.reel,.reel i{width:140px;height:140px;flex-basis:140px}
   .rise{font-size:min(20.5vw,14vh);bottom:51.5%}
   .in h2{margin:0 -10vw;font-size:min(19vw,12vh)}
   .join{min-height:100vh;padding:13vh var(--side) 15vh}
@@ -174,6 +256,22 @@ form.ok~.code{text-align:center}
   :lang(zh) .rise{font-size:min(17.5vw,11vh);bottom:52%}
   :lang(zh) .first{bottom:calc(clamp(28px,5vh,56px) + 3.1em)}
   :lang(zh) .line,:lang(zh) .mk .line{max-width:15em}
+}
+
+:is(:lang(zh),:lang(ja)) :is(.wall h2,.find h2,.win p,.bring,.won h2){letter-spacing:0;word-break:keep-all;overflow-wrap:anywhere;line-height:1.1}
+:lang(zh) .wall h2{font-size:clamp(40px,min(6.4vw,12vh),112px)}:lang(zh) .fly h2{font-size:clamp(46px,min(9vw,20vh),170px)}
+:lang(zh) .find h2{font-size:clamp(36px,min(4.6vw,9vh),84px)}
+:lang(zh) .fly .win p{font-size:clamp(36px,min(5.4vw,11vh),98px)}
+html:is([lang=ja],[lang=ko],[lang=ru]) .fly h2{font-size:clamp(44px,min(8.4vw,18vh),160px)}html:is([lang=ja],[lang=ko],[lang=ru]) .find h2{font-size:clamp(34px,min(4.3vw,8.6vh),78px)}
+html:is([lang=ja],[lang=ko],[lang=ru]) .fly .win p{font-size:clamp(34px,min(5vw,10.4vh),92px);line-height:1.06}html:is([lang=ja],[lang=ko],[lang=ru]) .fly .bring{font-size:clamp(20px,min(3.5vw,7.4vh),70px);line-height:1.1}
+:lang(zh) .ticket{font-size:42px}html:is([lang=es],[lang=fr],[lang=ja]) .ticket{font-size:36px}
+:lang(zh) .fly .bring{font-size:clamp(24px,min(3.9vw,8vh),76px);line-height:1.15}
+:lang(zh) .got,html:is([lang=ja],[lang=ko]) .got{font-family:var(--read);font-style:normal;font-weight:700;font-size:clamp(22px,2.2vw,32px);line-height:1.25}
+@media (max-aspect-ratio:85/100){
+  :lang(zh) .fly h2{font-size:min(13.6vw,9vh)}:lang(zh) .find h2{font-size:min(10.6vw,6.4vh)}
+  :lang(zh) .fly .win p{font-size:min(11.4vw,7vh)}:lang(zh) .fly .bring{font-size:min(7.2vw,4.6vh)}
+  html:is([lang=ja],[lang=ko],[lang=ru]) .fly h2{font-size:min(14vw,9vh)}html:is([lang=ja],[lang=ko],[lang=ru]) .find h2{font-size:min(10.2vw,6.2vh)}
+  html:is([lang=ja],[lang=ko],[lang=ru]) .fly .win p{font-size:min(10.8vw,6.6vh)}html:is([lang=ja],[lang=ko]) .fly .bring{font-size:min(6.4vw,4.2vh)}html[lang=ru] .fly .bring{font-size:min(5.5vw,3.7vh)}
 }
 
 /* the gift: a free glass skateboard for signing up before 15 January 2027. html.gifting is set by home.js until that day */
@@ -216,6 +314,11 @@ html:has(.gift[open]){overflow:hidden;scrollbar-gutter:stable}
   .gift form{margin-top:14px}
   .gift .c{top:14px;right:auto;left:16px;bottom:auto}
 }
+@media (max-aspect-ratio:85/100){
+  .won .look{aspect-ratio:1080/1350}.won .look img{width:100%}
+  .won .look::before{background:linear-gradient(transparent 56%,#0a1210c4 74%,#0a1210 88%)}
+  .won .give{width:auto;padding:min(96%,43vh) var(--pad) var(--pad)}
+}
 /* one entrance: the window comes up, the picture settles, light runs once along the glass */
 @media (prefers-reduced-motion:no-preference){
   .gift[open]{animation:gift-up .6s cubic-bezier(.2,.8,.2,1)}
@@ -232,7 +335,7 @@ html:has(.gift[open]){overflow:hidden;scrollbar-gutter:stable}
 @media (prefers-reduced-motion:reduce){.hero{height:230vh}.places{height:220vh}.world{height:100vh}.say,.what,.pull,.who,.bar,.ring{transition:none}}
 
 /* no script, or no WebGL: the same words, still pictures */
-html:not(.js) #dots,.flat #dots,html:not(.js) .ring,.flat .ring,html:not(.js) .pull,.flat .pull{display:none}
+html:not(.js) .tell .now,html:not(.js) #dots,.flat #dots,html:not(.js) .ring,.flat .ring,html:not(.js) .pull,.flat .pull{display:none}
 html:not(.js) .hero,.flat .hero,html:not(.js) .world,.flat .world{height:auto}
 html:not(.js) .places,.flat .places{height:auto;display:block}
 html:not(.js) .places .stage,.flat .places .stage{position:relative;height:auto}

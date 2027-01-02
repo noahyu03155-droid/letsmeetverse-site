@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 export const names = [
  'Citrus Moon','Ember Kernel','Cloud Drift',
  'Brine & Bread','Tidelark','Kite Arcade','Surf Club','Ocean Avenue',
- 'Heron & Ember',
+ 'Heron & Ember','Ga La Uncle',
  'LetsMeetVerse','Santa Monica','Hong Kong','Seabreeze Pier','Third Street','Mong Kok','Bellwater','Wonder Island','Bluff Park','Pearl Carousel','Finwake','Four Corners','LA Coin','Coastline Studios','Palm Fortune','Lucky Palms','Palm Motors','Home Shop','Jiwoo','Marcus','Lupe','Hank','Kiran','Layla','Keoni','Imani','Sungmin','Roxy','Nora Karaoke','Star Karaoke','Mirador','Form Space','Level Up Arcade','Side B Records','Curb Skate Supply','Sol Citrus','Side A Records','Stem & Story','Shift Cycle Works','Wilshire','Marquee','Coastline','Foundry','Silverwave Hall','Central Commons Market','Ironcourt','Jade Clock'
 ];
 // Hosting, sign-in providers, platform names and addresses may appear only in policy notices.

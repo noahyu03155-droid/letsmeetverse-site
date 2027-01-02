@@ -1,5 +1,70 @@
 [
   {
+    "date": "2027-01-02",
+    "title": {
+      "en": "One ticket, fifty prizes",
+      "zh-Hans": "一张券，五十样奖品",
+      "zh-Hant": "一張券，五十樣獎品",
+      "es": "Un boleto, cincuenta premios",
+      "ja": "券は1枚、賞品は50種類",
+      "ko": "뽑기권 한 장, 상품 50가지",
+      "ru": "Один билет, пятьдесят призов",
+      "fr": "Un ticket, cinquante lots"
+    },
+    "body": {
+      "en": [
+        "We’ve decided what happens when you find Ga La Uncle. He gives you a ticket. One ticket, one draw, fifty prizes: curry fish balls, a rice cooker, his own gaming chair.",
+        "He’ll hide somewhere new every time. Tickets won’t be for sale. The only way to get one is to find him.",
+        "You can try it on the front page today. He’s hiding in the market street there, and whatever you draw is only practice.",
+        "Just above him are nine windows with things to do in the game. One is still dark. That one’s for whoever you bring."
+      ],
+      "zh-Hans": [
+        "找到 Ga La Uncle 之后会怎样，我们决定好了。他会给你一张抽奖券。一张券，抽一次，五十样奖品：咖喱鱼蛋、电饭煲、他自己那张电竞椅。",
+        "他每次都会躲在不同的地方。券不卖，要拿到，只能把他找出来。",
+        "今天就可以在首页试试看。他躲在那条市集街里，抽到的只是练习。",
+        "再往上一点，有九格窗，是在游戏里可以做的事。有一格还是暗的，留给你带来的那个人。"
+      ],
+      "zh-Hant": [
+        "找到 Ga La Uncle 之後會怎樣，我們決定好了。他會給你一張抽獎券。一張券，抽一次，五十樣獎品：咖喱魚蛋、電飯煲、他自己那張電競椅。",
+        "他每次都會躲在不同的地方。券不賣，要拿到，只能把他找出來。",
+        "今天就可以在首頁試試看。他躲在那條市集街裡，抽到的只是練習。",
+        "再往上一點，有九格窗，是在遊戲裡可以做的事。有一格還是暗的，留給你帶來的那個人。"
+      ],
+      "es": [
+        "Ya hemos decidido qué pasa cuando encuentras a Ga La Uncle. Te da un boleto. Un boleto, un sorteo, cincuenta premios: bolitas de pescado al curri, una arrocera o su propia silla de jugar.",
+        "Se esconderá cada vez en un sitio distinto. Los boletos no estarán a la venta: solo se consiguen encontrándolo.",
+        "Hoy ya puedes probarlo en la portada. Está escondido en la calle del mercado, y lo que te toque allí es solo un ensayo.",
+        "Un poco más arriba hay nueve ventanas con cosas que hacer en el juego. Una sigue a oscuras. Es para la persona que traigas."
+      ],
+      "ja": [
+        "Ga La Uncle を見つけたら何が起こるか、決まりました。くじ引き券を1枚くれます。1枚で1回、賞品は50種類。カレー魚団子に炊飯器、おじさん自身のゲーミングチェアまであります。",
+        "隠れる場所は、毎回ちがいます。券は売りません。手に入れるには、おじさんを見つけるしかありません。",
+        "今日から、トップページで試せます。市場の通りに隠れています。そこで引いたものは、練習用です。",
+        "その少し上には、ゲームの中でできることを映した窓が九つ。ひとつだけ、まだ暗いままです。あなたが連れてくる人のための窓です。"
+      ],
+      "ko": [
+        "Ga La Uncle을 찾으면 어떻게 되는지 정했어요. 뽑기권을 한 장 줘요. 한 장에 한 번, 상품은 50가지예요. 카레 어묵볼도 있고, 전기밥솥도 있고, 아저씨가 쓰던 게이밍 의자도 있어요.",
+        "아저씨는 매번 다른 곳에 숨어요. 뽑기권은 팔지 않을 거예요. 아저씨를 찾아야만 받을 수 있어요.",
+        "오늘부터 첫 페이지에서 해 볼 수 있어요. 시장 거리에 숨어 있어요. 거기서 뽑은 건 연습이에요.",
+        "그 바로 위에는 게임에서 할 수 있는 일을 담은 창문이 아홉 개 있어요. 하나는 아직 어두워요. 여러분이 데려올 사람을 위한 자리예요."
+      ],
+      "ru": [
+        "Мы решили, что будет, когда вы найдёте Ga La Uncle. Он даст вам билет. Один билет, одна попытка, пятьдесят призов: рыбные шарики карри, рисоварка или его собственное игровое кресло.",
+        "Каждый раз он будет прятаться в новом месте. Продавать билеты мы не будем: чтобы получить билет, нужно найти его самого.",
+        "Попробовать можно уже сегодня, на главной странице. Он прячется на рыночной улице, а то, что вы там вытянете, только тренировка.",
+        "Чуть выше есть девять окон: это то, чем можно заняться в игре. Одно пока тёмное. Оно для того, кого вы приведёте."
+      ],
+      "fr": [
+        "Nous avons décidé ce qui se passe quand vous trouvez Ga La Uncle. Il vous donne un ticket. Un ticket, un tirage, cinquante lots : des boulettes de poisson au curry, un cuiseur à riz ou son propre fauteuil de jeu.",
+        "Il se cachera chaque fois ailleurs. Les tickets ne seront pas à vendre : pour en avoir un, il faut le trouver.",
+        "Vous pouvez essayer dès aujourd’hui sur la page d’accueil. Il se cache dans la rue du marché, et ce que vous tirez là-bas, c’est pour s’entraîner.",
+        "Juste au-dessus, neuf fenêtres montrent ce qu’on peut faire dans le jeu. L’une est encore éteinte. Elle est pour la personne que vous amènerez."
+      ]
+    },
+    "film": "nine-windows",
+    "poster": true
+  },
+  {
     "date": "2027-01-01",
     "title": {
       "en": "The tea shop on the corner",

@@ -12,7 +12,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 root = Path(__file__).resolve().parents[1]
 args = argparse.ArgumentParser(); args.add_argument('--sources', type=Path, required=True); args = args.parse_args()
 # every word that stands in the headline voice
-KEYS = 'h1 cityA cityB meetA meetB meetFull world join last signup login giftWhen gift'.split()
+KEYS = 'h1 cityA cityB meetA meetB meetFull world join last signup login giftWhen gift wall wFish wStreet wRink wBoard wCoaster wClub wHouse wRoom wNone wWho find psst won draw'.split()
 js = "const s=require('fs').readFileSync('home.js','utf8');const a=s.indexOf('const WORDS = '),b=s.indexOf('};\\nconst LANG');console.log(JSON.stringify(new Function('return '+s.slice(a+14,b+1))()))"
 words = json.loads(subprocess.check_output(['node', '-e', js], cwd=root))
 SLANT = 8.5

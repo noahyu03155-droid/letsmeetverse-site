@@ -1,5 +1,62 @@
 [
   {
+    "date": "2027-01-01",
+    "title": {
+      "en": "The tea shop on the corner",
+      "zh-Hans": "街角的凉茶铺",
+      "zh-Hant": "街角的涼茶舖",
+      "es": "La tienda de té de la esquina",
+      "ja": "角の涼茶屋さん",
+      "ko": "모퉁이 약차 가게",
+      "ru": "Чайная на углу",
+      "fr": "La boutique de tisanes du coin"
+    },
+    "body": {
+      "en": [
+        "Every street in Mong Kok needs a herbal tea shop, so today we built one. Two copper urns on the counter, a wall of glass jars behind them, and the prices written by hand on little cards.",
+        "If you’re brave, order the one with twenty-four herbs. It’s exactly as bitter as your grandmother says.",
+        "Happy New Year. The lights are on and it’s snowing outside, so come in."
+      ],
+      "zh-Hans": [
+        "旺角每条街都该有一家凉茶铺，所以今天我们盖了一家。柜台上两个铜壶，后面一整面玻璃药罐，价钱是手写在小牌子上的。",
+        "胆子大的话，来一杯廿四味。跟外婆说的一样苦。",
+        "新年快乐。灯亮着，外面在下雪，进来坐。"
+      ],
+      "zh-Hant": [
+        "旺角每條街都該有一間涼茶舖，所以今天我們蓋了一間。櫃檯上兩個銅壺，後面一整面玻璃藥罐，價錢是手寫在小牌子上的。",
+        "膽子大的話，來一杯廿四味。跟外婆說的一樣苦。",
+        "新年快樂。燈亮著，外面在下雪，進來坐。"
+      ],
+      "es": [
+        "Toda calle de Mong Kok necesita una tienda de té de hierbas, así que hoy hemos construido una. Dos urnas de cobre en el mostrador, una pared de tarros de cristal detrás y los precios escritos a mano en tarjetitas.",
+        "Si te atreves, pide el de veinticuatro hierbas. Amarga tanto como dice tu abuela.",
+        "Feliz Año Nuevo. La luz está encendida y fuera nieva, así que pasa."
+      ],
+      "ja": [
+        "旺角の通りには、どこにも涼茶屋さんがあってほしい。だから今日、一軒つくりました。カウンターには銅のポットがふたつ、後ろの棚にはガラス瓶がずらり。値段は小さな札に手書きです。",
+        "勇気があるなら、二十四味をどうぞ。おばあちゃんの言うとおり、ちゃんと苦いです。",
+        "あけましておめでとうございます。明かりはついています。外は雪なので、中へどうぞ。"
+      ],
+      "ko": [
+        "몽콕 거리마다 약차 가게가 하나씩은 있어야 하죠. 그래서 오늘 한 곳을 지었어요. 카운터에는 구리 항아리 두 개, 뒤에는 유리병으로 가득한 벽, 가격은 작은 카드에 손으로 썼어요.",
+        "용기가 있다면 스물네 가지 약초로 달인 차를 주문해 보세요. 할머니 말씀대로 정말 써요.",
+        "새해 복 많이 받으세요. 불은 켜져 있고 밖에는 눈이 오니, 들어오세요."
+      ],
+      "ru": [
+        "На каждой улице Монгкока должна быть лавка с травяным чаем, поэтому сегодня мы построили такую. На прилавке два медных чана, за ними стена стеклянных банок, а цены написаны от руки на маленьких карточках.",
+        "Если не боитесь, возьмите чай из двадцати четырёх трав. Он ровно такой горький, как говорит бабушка.",
+        "С Новым годом! Свет горит, на улице снег, так что заходите."
+      ],
+      "fr": [
+        "Chaque rue de Mong Kok a besoin de sa boutique de tisanes, alors aujourd’hui nous en avons construit une. Deux urnes en cuivre sur le comptoir, un mur de bocaux en verre derrière, et les prix écrits à la main sur de petites cartes.",
+        "Si vous êtes courageux, prenez celle aux vingt-quatre plantes. Elle est exactement aussi amère que le dit votre grand-mère.",
+        "Bonne année. La lumière est allumée et il neige dehors, alors entrez."
+      ]
+    },
+    "film": "the-tea-shop",
+    "poster": true
+  },
+  {
     "date": "2026-12-31",
     "title": {
       "en": "Two cities, one snowfall",
